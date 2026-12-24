@@ -222,3 +222,17 @@ def test_a_repo_that_cannot_be_opened_is_one_clear_line(tmp_path, capsys):
     with pytest.raises(SystemExit) as e:
         cli.main(["review", "--resume", str(tmp_path / "r.md"), "--posting", str(tmp_path / "p.txt"), "--repo", "not a repo"])
     assert e.value.code == 2 and "could not open a repository" in capsys.readouterr().err
+
+
+def test_a_saved_clone_is_refreshed_before_a_second_review(tmp_path, monkeypatch):
+    import subprocess
+    real = subprocess.run
+    # Only https is allowed in real use. The test's source is a local folder.
+    monkeypatch.setattr(subprocess, "run", lambda cmd, **k: real([c.replace("protocol.https", "protocol.file") for c in cmd], **k))
+    src, cache = tmp_path / "src", tmp_path / "cache"
+    def git(*a, cwd=src): subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.com", *a], cwd=cwd, check=True, capture_output=True)
+    src.mkdir(); cache.mkdir(); git("init", "-q")
+    (src / "README.md").write_text("44 of 60"); git("add", "README.md"); git("commit", "-qm", "one")
+    git("clone", "-q", "--bare", "--single-branch", str(src), str(cache / "dana__loop.git"), cwd=tmp_path)
+    (src / "README.md").write_text("41 of 60"); git("commit", "-qam", "two")
+    assert Repo.open("https://github.com/dana/loop", cache).text("README.md") == "41 of 60"

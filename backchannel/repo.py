@@ -48,6 +48,9 @@ class Repo:
                 cache.mkdir(parents=True, exist_ok=True)
                 _git(None, "clone", "-q", "--bare", "--no-tags", "--single-branch",
                      f"https://github.com/{owner}/{name}.git", str(path), timeout=300)
+            elif commit == "HEAD":  # a saved clone is from an earlier review: read today's code, not that day's
+                branch = _git(path, "symbolic-ref", "HEAD").strip()
+                _git(path, "fetch", "-q", "--no-tags", "origin", f"+HEAD:{branch}", timeout=300)
         else:
             path, owner = Path(where).expanduser().resolve(), ""
             name = path.name
