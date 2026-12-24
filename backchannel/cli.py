@@ -9,7 +9,7 @@ from . import posting, report, resume
 from .llm import AnthropicAPI, ClaudeCLI
 from .log import EventLog
 from .panel import Panel
-from .repo import Repo
+from .repo import Repo, RepoError
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -34,8 +34,11 @@ def main(argv: list[str] | None = None) -> int:
     paper = resume.load(a.resume, a.name)
     paper.github = a.github or paper.github
     job = posting.load(a.posting)
-    repos = [Repo.open(u, Path("runs/repos")) for u in a.repo]
-    extra = [Repo.open(u, Path("runs/repos")) for u in a.also]
+    try:
+        repos = [Repo.open(u, Path("runs/repos")) for u in a.repo]
+        extra = [Repo.open(u, Path("runs/repos")) for u in a.also]
+    except RepoError as e:
+        ap.error(f"could not open a repository. An employer cannot open a private one either. {e}")
     names = [x.name for x in repos + extra]
     if len(set(names)) != len(names):
         ap.error("two repositories have the same name")

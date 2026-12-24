@@ -213,3 +213,12 @@ def test_log_cannot_be_edited(tmp_path):
     f = tmp_path / "l.jsonl"; f.write_text(f.read_text().replace('"v": 1', '"v": 9'))
     with pytest.raises(TamperedLog):
         EventLog(f)
+
+
+def test_a_repo_that_cannot_be_opened_is_one_clear_line(tmp_path, capsys):
+    from backchannel import cli
+    (tmp_path / "r.md").write_text(RESUME)
+    (tmp_path / "p.txt").write_text("Engineer\n\n" + JOB)
+    with pytest.raises(SystemExit) as e:
+        cli.main(["review", "--resume", str(tmp_path / "r.md"), "--posting", str(tmp_path / "p.txt"), "--repo", "not a repo"])
+    assert e.value.code == 2 and "could not open a repository" in capsys.readouterr().err
