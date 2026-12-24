@@ -47,4 +47,6 @@ Also reported: false claims called contradicted (the strict version of a catch),
 
 ## Changes after freezing
 
-None yet.
+Nothing changed during the runs. All 360 finished.
+
+After scoring: the panel's lead over the same money includes zero (2.1 points, 0.0 to 4.4), so by the rule above it is not shown to be better. The default review now uses one investigator per repository. `--second-look` turns the skeptic and the arbiter back on.

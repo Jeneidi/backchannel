@@ -26,6 +26,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--out", default="runs/review", help="folder for the report, the data and the log")
     r.add_argument("--model", default="claude-opus-5-6")
     r.add_argument("--api", nargs=2, type=float, metavar=("IN", "OUT"), help="use ANTHROPIC_API_KEY, at these prices per million tokens")
+    r.add_argument("--second-look", action="store_true", help="have a skeptic recheck every claim, and an arbiter settle what they disagree on")
     r.add_argument("--budget", type=float, default=10.0, help="US dollars at list price")
     a = ap.parse_args(argv)
 
@@ -39,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
     if len(set(names)) != len(names):
         ap.error("two repositories have the same name")
     model = AnthropicAPI(a.model, *a.api) if a.api else ClaudeCLI(a.model)
-    panel = Panel(EventLog(out / "log.jsonl"), model, budget=a.budget)
+    panel = Panel(EventLog(out / "log.jsonl"), model, budget=a.budget, second_look=a.second_look)
     result = panel.review(job, paper, repos, a.about, extra)
     (out / "result.json").write_text(json.dumps(result, indent=1, ensure_ascii=False), encoding="utf-8")
     urls = {x.name: f"https://github.com/{x.owner}/{x.name}/blob/{x.commit}" for x in repos + extra if x.owner}

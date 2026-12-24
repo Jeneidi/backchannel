@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Backchannel">
+  <!-- A phone handset over a check mark: call the reference, then believe the claim. -->
+  <path d="M6 30C6 2 58 2 58 30v3H42v-9q-10-4-20 0v9H6z" fill="#CC785C"/>
+  <path d="M19 48l9 10 17-17" fill="none" stroke="#A65F3F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

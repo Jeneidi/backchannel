@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Backchannel | AI that checks a resume against the code</title>
+  <meta name="description" content="AI agents that open a candidate's projects and check every resume claim against the code. Tested on 192 claims.">
+  <meta property="og:title" content="Backchannel: it checks the resume against the code">
+  <meta property="og:description" content="AI agents that open a candidate's projects and check every resume claim against the code. Tested on 192 claims.">
+  <meta property="og:image" content="https://backchannel.mjeneidi.com/social-preview.png">
+  <meta name="theme-color" content="#9BE564">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%239BE564'/%3E%3Cpath d='M10 28C10 8 54 8 54 28v6H41v-8q-9-4-18 0v8H10z' fill='%23111'/%3E%3Cpath d='M21 46l8 8 15-15' fill='none' stroke='%23111' stroke-width='7'/%3E%3C/svg%3E">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/archivo.woff2" crossorigin>
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top"><svg class="glyph" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M4 30C4 0 60 0 60 30v4H43v-10q-11-4-22 0v10H4z" fill="currentColor"/><path d="M17 47l11 11 20-21" fill="none" stroke="currentColor" stroke-width="8"/></svg><span>Backchannel</span></a>
+      <nav class="desk-nav" aria-label="Sections"><ul class="nav-links"><li><a href="#play">Play</a></li><li><a href="#results">Results</a></li><li><a href="#how">How it works</a></li><li><a href="#technical">Technical details</a></li></ul></nav>
+      <div class="header-actions">
+        <a class="text-link" href="https://github.com/Jeneidi/backchannel" target="_blank" rel="noopener"><span>GitHub</span></a>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Sections"><ul class="mobile-nav-links"><li><a href="#play">Play</a></li><li><a href="#results">Results</a></li><li><a href="#how">How it works</a></li><li><a href="#technical">Details</a></li></ul></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" id="top" aria-labelledby="title">
+      <div class="hero-text">
+        <h1 id="title" class="display">It checks the resume against the code.</h1>
+        <p class="lead hero-sub">Backchannel is a team of AI agents for job seekers in software. It opens the projects on your resume and finds the claims your own code does not back up, before an employer does.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#play">Can you spot the lies?</a>
+          <a class="btn btn-ghost" href="#results">See the results</a>
+        </div>
+      </div>
+      <svg class="hero-scene scene" viewBox="0 0 800 640" aria-hidden="true">
+        <g transform="rotate(-7 560 300)">
+          <rect class="paper" x="420" y="40" width="350" height="470"/>
+          <text x="595" y="96" font-size="44">RESUME</text>
+          <path class="mid" d="M455 124H735"/>
+          <path class="thin" d="M455 160H735M455 184H700M455 208H720M455 312H735M455 336H690M455 360H725"/>
+          <rect class="face" x="450" y="232" width="290" height="50"/>
+          <path class="thin" d="M466 250H722M466 266H650"/>
+        </g>
+        <path class="thick" d="M601.0 500.0 601.4 505.4 600.8 510.5 599.3 514.7 597.1 517.9 594.5 519.9 591.7 520.4 589.1 519.6 587.0 517.4 585.5 514.3 585.0 510.4 585.5 506.2 587.1 501.9 589.7 498.2 593.2 495.2 597.4 493.3 602.0 492.7 606.7 493.4 611.2 495.6 615.2 499.0 618.4 503.4 620.8 508.5 622.1 514.0 622.3 519.3 621.5 524.2 619.9 528.3 617.6 531.2 614.9 532.9 612.1 533.1 609.6 532.0 607.6 529.6 606.3 526.3 606.0 522.2 606.7 517.9 608.4 513.7 611.2 510.0 614.9 507.1 619.1 505.4 623.7 505.0 628.4 505.9 632.8 508.3 636.7 511.8 639.8 516.3 642.0 521.4 643.1 526.8 643.1 532.1 642.2 536.8 640.4 540.6 638.0 543.2 635.3 544.5 632.6 544.4 630.1 543.0 628.2 540.3 627.1 536.7 626.9 532.5 627.8 528.1 629.8 523.9 632.7 520.2 636.5 517.4 640.8 515.8 645.5 515.5 650.2 516.6 654.5 519.1 658.3 522.7 661.2 527.3 663.2 532.4 664.1 537.6 663.9 542.7 662.8 547.1 660.9 550.6 658.4 552.9 655.7 553.9 653.0 553.4 650.6 551.6 648.8 548.6 647.9 544.8 647.9 540.4 649.0 535.8 651.2 531.5 654.3 527.8 658.2 525.1 662.6 523.6 667.3 523.4 671.9 524.7 676.1 527.2 679.8 530.9 682.6 535.4 684.3 540.4 685.0 545.6 684.7 550.4 683.4 554.5 681.4 557.7 678.9 559.6 676.1 560.1 673.4 559.2 671.1 557.0 669.5 553.7 668.7 549.6 668.9 545.0 670.2 540.3 672.6 535.9 675.8 532.3 679.8 529.6 684.3 528.2 689.0 528.1 693.6 529.4 697.8 532.0 701.3 535.7 703.9 540.2 705.5 545.1 706.0 550.0 705.5 554.6 704.0 558.4 701.9 561.2 699.3 562.6 696.5 562.8 693.9 561.5 691.7 558.9 690.2 555.2 689.6 550.8 690.0 546.0 691.5 541.2 694.0 536.7 697.4 533.0 701.5 530.4 706.1 529.0 710.8 529.1 715.3 530.5 719.4 533.1 722.7 536.8 725.1 541.2 726.5 546.0 726.9 550.7 726.2 555.0 724.6 558.4 722.3 560.8 719.7 561.9 716.9 561.6 714.3 559.9 712.3 556.9 710.9 552.9 710.5 548.2 711.1 543.2 712.8 538.3 715.5 533.8 719.0 530.1 723.3 527.5 727.9 526.2 732.5 526.3 737.0 527.8 740.9 530.5 744.1 534.2 746.4 538.5 747.6 543.1 747.7 547.6 746.9 551.6 745.1 554.7 742.8 556.7 740.1 557.4 737.3 556.7 734.8 554.6 732.9 551.2 731.7 546.9 731.4 542.0 732.2 536.8 734.1 531.7 737.0 527.2 740.7 523.6 745.0 521.0 749.6 519.9 754.3 520.1 758.7 521.6 762.5 524.4 765.5 528.0 767.6 532.3 768.6 536.8 768.5 541.1 767.5 544.8 765.7 547.6 763.2 549.2 760.5 549.5 757.8 548.4 755.3 545.9 753.5 542.3 752.5 537.7 752.4 532.5 753.4 527.2 755.5 522.1 758.5 517.6 762.3 514.0 766.7 511.6 771.4 510.5 776.0 510.9 780.3 512.5 784.0 515.4 786.9 519.1 788.8 523.3 789.6 527.6 789.3 531.8 788.1 535.2 786.2 537.7 783.7 539.0 780.9 538.9 778.2 537.4 775.9 534.6 774.1 530.7 773.3 525.9 773.4 520.6 774.6 515.2 776.9 510.0 780.1 505.6 784.0 502.1 788.5 499.9 793.1 499.0 797.7 499.5 802.0 501.3 805.5 504.2 808.2 508.0 809.9 512.2 810.5 516.5 810.1 520.4 808.7 523.7 806.7 525.9 804.1 526.9 801.3 526.5 798.7 524.7 796.4 521.6 794.8 517.4 794.1 512.4 794.5 507.0 795.9 501.6 798.3 496.5 801.6 492.2 805.7 488.9 810.2 486.8 814.9 486.2 819.5 486.9 823.6 488.9 827.0 491.9 829.5 495.8 831.0 500.0"/>
+        <path class="solid" d="M180 300H480L560 560H100Z"/>
+        <path class="solid" d="M72 562H588V640H72Z"/>
+        <path class="solid" d="M216 246h44v60h-44zM400 246h44v60h-44z"/>
+        <circle class="paper" cx="330" cy="420" r="96"/>
+        <circle class="solid" cx="361.0" cy="473.7" r="13"/><circle class="solid" cx="330.0" cy="482.0" r="13"/><circle class="solid" cx="299.0" cy="473.7" r="13"/><circle class="solid" cx="276.3" cy="451.0" r="13"/><circle class="solid" cx="268.0" cy="420.0" r="13"/><circle class="solid" cx="276.3" cy="389.0" r="13"/><circle class="solid" cx="299.0" cy="366.3" r="13"/><circle class="solid" cx="330.0" cy="358.0" r="13"/><circle class="solid" cx="361.0" cy="366.3" r="13"/><circle class="solid" cx="383.7" cy="389.0" r="13"/>
+        <circle class="face" cx="330" cy="420" r="34"/>
+        <path class="mid" d="M385 462l26 22"/>
+        <path class="solid" d="M60 262C60 130 190 120 330 120S600 130 600 262L590 288H466L452 226Q330 196 208 226L194 288H70Z"/>
+        <path d="M100 218C130 156 230 148 330 148" stroke="var(--page)" stroke-width="5"/>
+        <path d="M100 600H560" stroke="var(--field)" stroke-width="5"/>
+      </svg>
+    </section>
+
+    <section class="section wrap" id="play" aria-labelledby="play-title">
+      <h2 id="play-title" class="h2">Which of these are true?</h2>
+      <p class="lead">Eight resume lines about a real project of mine. Some are true, some I had made up for this test, and some cannot be checked in the project at all. Guess first. Then see what the AI found when it opened the files.</p>
+      <div id="game">
+        <p class="count" id="count" aria-live="polite">Line 1 of 8</p>
+        <blockquote class="claim" id="claim"></blockquote>
+        <div class="hero-actions" id="answers">
+          <button class="btn btn-ghost" type="button" data-say="true">True</button>
+          <button class="btn btn-ghost" type="button" data-say="false">Made up</button>
+          <button class="btn btn-ghost" type="button" data-say="unknown">Cannot be checked</button>
+        </div>
+        <div id="reveal" tabindex="-1" hidden>
+          <p><span class="stamp" id="stamp"></span></p>
+          <p class="prose" id="you"></p>
+          <p class="prose" id="why"></p>
+          <div id="proof" class="source-text"></div>
+          <button class="btn btn-primary" type="button" id="next">Next line</button>
+        </div>
+      </div>
+      <noscript><p class="prose">This part needs JavaScript. The same example is in the project on GitHub.</p></noscript>
+    </section>
+
+    <section class="section band" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title" class="h2">Reading the code made the difference</h2>
+        <p class="lead">I tested it on 192 resume lines about 24 public projects. Each kind of reviewer judged every line three times.</p>
+        <div class="stats">
+          <div class="stat"><b>8 of 216</b><span>true lines believed when the AI could only read the project's front page</span></div>
+          <div class="stat"><b>209 of 216</b><span>true lines believed when one AI agent could open the files</span></div>
+          <div class="stat"><b>0 of 216</b><span>made-up lines that got past the agent that opened the files</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="team" aria-labelledby="team-title">
+      <div class="split">
+        <h2 id="team-title" class="h2">A bigger team was not proven better</h2>
+        <div>
+          <p class="prose">I also built a three-agent team: one checks, one doubts, and one settles arguments. It believed 215 of the 216 true lines. One agent given the same money believed 206.</p>
+          <p class="prose">That gap is small enough to be luck. I had written down in advance what I would do in that case, so the normal review now uses one checker per project. You can still ask for the second look.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="how" aria-labelledby="how-title">
+      <div class="split">
+        <div>
+          <h2 id="how-title" class="h2">How it works</h2>
+          <p class="prose">AI agents do the reading. Ordinary code checks what they say they found.</p>
+        </div>
+        <ol class="steps">
+          <li><div><b>Read the job</b><p>One agent turns a real job posting into a list of things to look for.</p></div></li>
+          <li><div><b>List the claims</b><p>Another pulls every checkable claim from the resume.</p></div></li>
+          <li><div><b>Open the projects</b><p>Each project gets its own agent. It must name the file, the line and the exact words that settle a claim.</p></div></li>
+          <li><div><b>Check the proof</b><p>A program opens that file and looks. If the words are not there, the finding is thrown away.</p></div></li>
+          <li><div><b>Say what to fix</b><p>You get a report: what is proven, what is wrong, and what your resume forgot to mention.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section wrap" id="limits" aria-labelledby="limits-title">
+      <div class="split">
+        <h2 id="limits-title" class="h2">What it will not tell you</h2>
+        <div>
+          <p class="prose">It never gives a chance of being hired. Nobody outside a company can measure that. It also does not claim to copy any employer's private system.</p>
+          <p class="prose">A line that cannot be checked is not a lie. Jobs, customers and private work leave nothing in a public project. The tool is for checking your own resume, never for turning people away.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="technical" aria-labelledby="technical-title">
+      <h2 id="technical-title" class="h2">Technical details</h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Benchmark table">
+      <table>
+        <thead><tr><th scope="col">Reviewer</th><th scope="col">Score (95% interval)</th><th scope="col">True claims believed</th><th scope="col">Cost per repository</th></tr></thead>
+        <tbody>
+          <tr><td>README only, cannot open files</td><td>51.9 (50.0 to 53.9)</td><td>8 of 216</td><td>$0.0013</td></tr>
+          <tr><td><strong>One investigator (default)</strong></td><td>98.4 (95.8 to 100)</td><td>209 of 216</td><td>$0.0147</td></tr>
+          <tr><td>One agent rechecking itself, panel's budget</td><td>97.7 (95.4 to 99.5)</td><td>206 of 216</td><td>$0.0239</td></tr>
+          <tr><td>Three investigators, majority vote</td><td>99.3 (98.1 to 100)</td><td>213 of 216</td><td>$0.0395</td></tr>
+          <tr><td>Panel: investigator, skeptic, arbiter</td><td>99.8 (99.3 to 100)</td><td>215 of 216</td><td>$0.0221</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="cards">
+        <div class="card"><p>Score is balanced accuracy: the share of false and uncheckable claims flagged, averaged with the share of true claims believed. Flagging everything scores 50. Every arm caught 216 of 216 false claims.</p></div>
+        <div class="card"><p>Panel minus same money: 2.1 points, 95% interval 0.0 to 4.4, resampling whole repositories. The interval includes zero. The plan, prompts and claims were committed before the first scored run.</p></div>
+        <div class="card"><p>All arms ran on Claude Haiku 5.5: 360 runs, $7.31 at list prices. Claims were written by GPT-6.3 Astra and relabelled blind by Claude Opus 5.6, which agreed on all 192. Clear planted claims are easier than vague real ones.</p></div>
+        <div class="card"><p>Twelve repositories are mine and twelve were picked by a fixed search rule. The false claims were planted for the test. The authors of those repositories never made them.</p></div>
+      </div>
+    </section>
+
+    <section class="section band" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title" class="h2">Run it on your own resume</h2>
+        <p class="prose">It runs on your computer. Your resume goes only to the AI model you choose.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/Jeneidi/backchannel" target="_blank" rel="noopener">View on GitHub</a>
+          <a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p class="footer-brand"><svg class="glyph" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M4 30C4 0 60 0 60 30v4H43v-10q-11-4-22 0v10H4z" fill="currentColor"/><path d="M17 47l11 11 20-21" fill="none" stroke="currentColor" stroke-width="8"/></svg>Backchannel</p>
+    <p>Not affiliated with any employer.</p>
+    <p>© 2026 Mohammad Jeneidi</p>
+  </footer>
+  <div class="toast-region" role="status" aria-live="polite"></div>
+  <script src="kit.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

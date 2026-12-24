@@ -6,7 +6,7 @@
       screener x3    criteria from the resume alone, the way an applicant system sees it
       recruiter      a 30 second read
       per repository:
-        investigator -> skeptic -> arbiter (only what the two disagree on)
+        investigator   checks every claim (with second_look: -> skeptic -> arbiter, only for what those two disagree on)
         engineer     what the code says about the criteria
     assessor x3 -> criteria with everything on the table
     chair       -> what to do next
@@ -149,6 +149,7 @@ class Panel:
     budget: float = 5.0  # US dollars at list price. No call starts once this is spent
     rounds: int = 5  # how many times an agent may ask for files
     repeats: int = 3
+    second_look: bool = False  # a skeptic and an arbiter too. The benchmark did not show they are worth the money
     spent: float = 0.0
     dropped: Counter = field(default_factory=Counter)  # quotes that were not where the agent said
     gaps: list[str] = field(default_factory=list)  # parts of the review that did not finish
@@ -289,7 +290,7 @@ class Panel:
         for r in repos:
             mine = [c for c in claims if c.project == r.name]
             if mine:
-                jobs[f"claims in {r.name}"] = lambda r=r, mine=mine: self.check(r, mine, resume.github)
+                jobs[f"claims in {r.name}"] = lambda r=r, mine=mine: self.check(r, mine, resume.github, self.second_look)
         for r in repos + extra_repos:
             jobs[f"engineer:{r.name}"] = lambda r=r: engineers.__setitem__(r.name, self._engineer(r, asked, {k.id for k in criteria}, resume.github))
         done = self._all(jobs)

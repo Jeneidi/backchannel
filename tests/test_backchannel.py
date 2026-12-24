@@ -165,7 +165,7 @@ def run(tmp_path, repo, model, **kw):
 
 
 def test_full_review(tmp_path, repo):
-    p, r = run(tmp_path, repo, cast())
+    p, r = run(tmp_path, repo, cast(), second_look=True)
     assert r["unfinished"] == []
     assert [c["status"] for c in r["claims"]] == ["contradicted", "not_shown"] and r["claims"][0]["disputed"]
     k1, k2 = r["criteria"]
@@ -175,8 +175,14 @@ def test_full_review(tmp_path, repo):
     page = report.render(r, {})
     assert "LIMIT = 3" in page and "Contradicted" in page and "<script" not in page
     calls = p.model.calls
-    p2, again = run(tmp_path, repo, cast())  # same log: nothing is paid for twice
+    p2, again = run(tmp_path, repo, cast(), second_look=True)  # same log: nothing is paid for twice
     assert p2.model.calls == 0 and again["claims"] == r["claims"] and calls > 10
+
+
+def test_second_look_is_off_unless_asked(tmp_path, repo):
+    p, r = run(tmp_path, repo, cast())
+    seats = {e["role"] for e in map(json.loads, (tmp_path / "log.jsonl").read_text().splitlines()) if "role" in e}
+    assert "investigator" in seats and not seats & {"skeptic", "arbiter"} and r["unfinished"] == []
 
 
 def test_invented_evidence_does_not_count(tmp_path, repo):

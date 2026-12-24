@@ -1,0 +1,23 @@
+:root { --field: #9BE564; }
+#game { margin-top: 2.5rem; padding-top: 1.1rem; border-top: 5px solid var(--ink); }
+.count { font-weight: 700; }
+.claim { max-width: 22em; min-height: 4.2em; margin-top: 1rem; font-size: clamp(1.6rem, 1.35rem + 0.9vw, 2.2rem); font-weight: 650; line-height: 1.2; text-wrap: balance; }
+#answers .btn[aria-pressed="true"] { background: var(--ink); color: var(--page); opacity: 1; }
+#reveal { margin-top: 2rem; padding-top: 1.5rem; border-top: var(--rule); }
+#reveal:focus { outline: none; }
+#reveal > * + * { margin-top: 1rem; }
+#reveal .stamp { font-size: clamp(1.6rem, 1.35rem + 0.9vw, 2.2rem); }
+#proof figure + figure { margin-top: 0.75rem; }
+#proof figcaption { margin-bottom: 0.4rem; font-weight: 700; overflow-wrap: anywhere; }
+#proof .code { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1rem; }
+.stat b { font-size: clamp(2.5rem, 19cqi, 5rem); text-transform: none; }
+.scroll { margin-top: 2rem; overflow-x: auto; }
+.scroll table { min-width: 44rem; }
+@media (max-width: 899px) {
+  .hero-text, .section, .split > *, .stat, .card { text-align: center; }
+  .hero-sub, .lead, .prose, .h2, .claim, .stat span { margin-inline: auto; }
+  .hero-actions { justify-content: center; }
+  .steps li, table, #proof { text-align: start; }
+  .site-footer { flex-direction: column; align-items: center; text-align: center; }
+}
+@media (max-width: 1023px) { .header-row { justify-content: space-between; } }

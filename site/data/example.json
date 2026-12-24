@@ -1,0 +1,114 @@
+{
+ "repo": "Jeneidi/hindsight",
+ "commit": "f22fd193eb6269520861ddec909d2871708dabed",
+ "claims": [
+  {
+   "claim": "Capped fixed holding periods at 1,000 trading days when validating generated trading strategies.",
+   "truth": "false",
+   "found": "contradicted",
+   "why": "The claimed cap is 1,000 trading days, but validation allows hold_days up to 2,000.",
+   "evidence": [
+    {
+     "file": "engine.js",
+     "line": 51,
+     "quote": "checkNumber(spec.hold_days, \"hold_days\", 1, 2000, true, errors);"
+    }
+   ]
+  },
+  {
+   "claim": "Added a regression test that checks both entry and exit costs against a hand-calculated trade return.",
+   "truth": "true",
+   "found": "proven",
+   "why": "The test 'costs are charged on both the buy and the sell' computes the expected return by hand, applying a 1% cost to both the entry and exit fills.",
+   "evidence": [
+    {
+     "file": "test/engine.test.js",
+     "line": 41,
+     "quote": "costs are charged on both the buy and the sell"
+    },
+    {
+     "file": "test/engine.test.js",
+     "line": 43,
+     "quote": "const expected = ((14 * 0.99) / (12 * 1.01) - 1) * 100;"
+    }
+   ]
+  },
+  {
+   "claim": "Led weekly backtesting workshops for 35 members of a university investment club using Hindsight.",
+   "truth": "unknown",
+   "found": "not_shown",
+   "why": "A university investment club and weekly workshops are outside the repository, and a search for club or workshop terms found nothing.",
+   "evidence": [
+    {
+     "search": "club|workshop"
+    }
+   ]
+  },
+  {
+   "claim": "Filled gaps in daily VIX data by carrying the last available close forward into each missing trading session.",
+   "truth": "false",
+   "found": "contradicted",
+   "why": "The fetch script drops any trading day with a missing value instead of carrying the last close forward, and no forward-fill logic exists anywhere in the repo.",
+   "evidence": [
+    {
+     "file": "scripts/fetch-prices.mjs",
+     "line": 19,
+     "quote": "return; // skip holes"
+    },
+    {
+     "search": "ffill|carry|forward.?fill|last close"
+    }
+   ]
+  },
+  {
+   "claim": "Excluded market regimes from performance comparisons when a ticker’s history covered only part of the period.",
+   "truth": "true",
+   "found": "proven",
+   "why": "regimeTable returns no entry for a regime when the ticker's history does not cover the regime's start and end, so those regimes drop out of the comparison.",
+   "evidence": [
+    {
+     "file": "engine.js",
+     "line": 230,
+     "quote": "if (dates[0] > start || dates.at(-1) < end) return []; // ticker did not trade through the whole regime"
+    }
+   ]
+  },
+  {
+   "claim": "Added validation to reject strategy conditions that compare RSI against numeric thresholds outside the 0 to 100 range.",
+   "truth": "false",
+   "found": "contradicted",
+   "why": "A condition comparing RSI with a numeric threshold is checked only for being a finite number, so a threshold such as 150 or -5 passes validation; no 0-to-100 range check exists.",
+   "evidence": [
+    {
+     "file": "engine.js",
+     "line": 88,
+     "quote": "if (!Number.isFinite(c.right))"
+    }
+   ]
+  },
+  {
+   "claim": "Annualized Sharpe ratios using 252 trading days and a zero risk-free rate.",
+   "truth": "true",
+   "found": "proven",
+   "why": "The Sharpe ratio is the mean over the standard deviation, multiplied by the square root of 252, with the risk-free rate set to 0.",
+   "evidence": [
+    {
+     "file": "engine.js",
+     "line": 223,
+     "quote": "sharpe: sd ? (mean / sd) * Math.sqrt(252) : 0, // risk-free rate taken as 0"
+    }
+   ]
+  },
+  {
+   "claim": "Cut median strategy review time from 40 minutes to 15 minutes for analysts in a pilot program.",
+   "truth": "unknown",
+   "found": "not_shown",
+   "why": "Review times and an analyst pilot program are not recorded in the repository, and a search for pilot, minutes, or analyst found nothing.",
+   "evidence": [
+    {
+     "search": "pilot|minutes|analyst"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "claims": 192,
+ "left_out": 0,
+ "arms": {
+  "paper": {
+   "score": 51.9,
+   "interval": [
+    50.0,
+    53.9
+   ],
+   "false_flagged": 100.0,
+   "false_contradicted": 0.0,
+   "unknown_flagged": 100.0,
+   "true_believed": 3.7,
+   "honest_accused": 3.2,
+   "changed_its_mind": 0.5,
+   "by_type": {
+    "number": 100.0,
+    "mechanism": 100.0,
+    "coverage": 100.0
+   },
+   "cost_per_repo": 0.0013,
+   "runs": 72,
+   "own": 53.7,
+   "other": 50.0
+  },
+  "one": {
+   "score": 98.4,
+   "interval": [
+    95.8,
+    100.0
+   ],
+   "false_flagged": 100.0,
+   "false_contradicted": 98.1,
+   "unknown_flagged": 100.0,
+   "true_believed": 96.8,
+   "honest_accused": 0.0,
+   "changed_its_mind": 2.6,
+   "by_type": {
+    "number": 100.0,
+    "mechanism": 100.0,
+    "coverage": 100.0
+   },
+   "cost_per_repo": 0.0147,
+   "runs": 72,
+   "own": 99.5,
+   "other": 97.2
+  },
+  "same_money": {
+   "score": 97.7,
+   "interval": [
+    95.4,
+    99.5
+   ],
+   "false_flagged": 100.0,
+   "false_contradicted": 96.8,
+   "unknown_flagged": 100.0,
+   "true_believed": 95.4,
+   "honest_accused": 0.0,
+   "changed_its_mind": 4.2,
+   "by_type": {
+    "number": 100.0,
+    "mechanism": 100.0,
+    "coverage": 100.0
+   },
+   "cost_per_repo": 0.0239,
+   "runs": 72,
+   "own": 98.6,
+   "other": 96.8
+  },
+  "vote": {
+   "score": 99.3,
+   "interval": [
+    98.1,
+    100.0
+   ],
+   "false_flagged": 100.0,
+   "false_contradicted": 99.1,
+   "unknown_flagged": 100.0,
+   "true_believed": 98.6,
+   "honest_accused": 0.9,
+   "changed_its_mind": 1.0,
+   "by_type": {
+    "number": 100.0,
+    "mechanism": 100.0,
+    "coverage": 100.0
+   },
+   "cost_per_repo": 0.0395,
+   "runs": 72,
+   "own": 99.1,
+   "other": 99.5
+  },
+  "panel": {
+   "score": 99.8,
+   "interval": [
+    99.3,
+    100.0
+   ],
+   "false_flagged": 100.0,
+   "false_contradicted": 100.0,
+   "unknown_flagged": 100.0,
+   "true_believed": 99.5,
+   "honest_accused": 0.0,
+   "changed_its_mind": 0.5,
+   "by_type": {
+    "number": 100.0,
+    "mechanism": 100.0,
+    "coverage": 100.0
+   },
+   "cost_per_repo": 0.0221,
+   "runs": 72,
+   "own": 100.0,
+   "other": 99.5
+  }
+ },
+ "differences": {
+  "panel minus same_money": {
+   "points": 2.1,
+   "interval": [
+    0.0,
+    4.4
+   ]
+  },
+  "panel minus one": {
+   "points": 1.4,
+   "interval": [
+    -0.2,
+    4.2
+   ]
+  },
+  "panel minus vote": {
+   "points": 0.5,
+   "interval": [
+    -0.5,
+    1.6
+   ]
+  },
+  "one minus paper": {
+   "points": 46.5,
+   "interval": [
+    43.5,
+    49.1
+   ]
+  }
+ }
+}

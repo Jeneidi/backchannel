@@ -1,0 +1,236 @@
+/* Project Site Kit v2: "poster". One real object, one loud flat colour, one heavy typeface, black rules.
+   The old look is in v1/ and under the git tag design-v1 in every project. */
+
+@font-face {
+  font-family: "Archivo"; src: url("fonts/archivo.woff2") format("woff2");
+  font-weight: 400 900; font-stretch: 62% 125%; font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --field: #FFD60A;      /* the project's one colour. Set it per site, black text must reach 7:1 on it */
+  --ink: #111111;
+  --page: #FFFFFF;
+  --concrete: #EFEEEA;
+  --grey: #5E5E5A;
+  --red: #C8201A;        /* only for something that is wrong */
+  --green: #0B6B34;      /* only for something that passed */
+
+  /* v1 names, kept so every project's own stylesheet and charts follow the new look. */
+  --color-teal: var(--page); --color-booth: var(--page); --color-rule: var(--ink); --rule-hover: var(--ink);
+  --color-tungsten: var(--ink); --accent-hover: #333330; --color-ivory: var(--ink); --color-haze: var(--grey);
+  --color-alert: var(--red); --soft: #2C2C2A; --band-line: var(--ink); --panel: var(--concrete);
+  --deep: var(--page); --mid: var(--page); --low: var(--page); --glow: 255 255 255; --shade: 255 255 255;
+
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-sans);
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --header: 72px;
+  --r: 0px;
+  --rule: 2px solid var(--ink);
+  --side: max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --gutter: max(clamp(1rem, 4.5vw, 3rem), calc((100vw - 76rem) / 2), calc(0.75rem + var(--side)));
+  --bar: 0px;            /* height of the phone bottom bar */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+[hidden] { display: none !important; }
+img, svg, video, canvas { display: block; max-width: 100%; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; background: transparent; border-radius: 0; }
+button { cursor: pointer; }
+h1, h2, h3, h4 { font-size: inherit; font-weight: inherit; }
+
+html {
+  background: var(--page); scroll-behavior: smooth; -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header) + 1rem); scroll-padding-bottom: calc(var(--bar) + 1rem);
+}
+body {
+  min-height: 100svh; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom, 0px)); overflow-x: clip;
+  background: var(--page); color: var(--ink); font-family: var(--font-sans);
+  font-size: 1.0625rem; font-weight: 450; line-height: 1.45; overflow-wrap: break-word;
+}
+::selection { background: var(--ink); color: var(--field); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+[tabindex="-1"]:focus { outline: none; }
+.wrap { padding-inline: var(--gutter); }
+.wrap .wrap { padding-inline: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip {
+  position: fixed; top: 0; left: 0; z-index: 100; padding: 1rem; background: var(--ink); color: var(--field);
+  font-weight: 700; transform: translateY(-110%);
+}
+.skip:focus { transform: none; }
+
+/* Type: one family. Condensed and heavy for headings, plain for reading. */
+.display, .h2, .h3, .stat b, .steps li::before, .btn {
+  font-stretch: 68%; font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; word-spacing: 0.06em;
+}
+.display { font-size: clamp(3.4rem, 1.9rem + 5.4vw, 6.9rem); line-height: 0.9; letter-spacing: -0.025em; }
+.h2 { max-width: 16em; font-size: clamp(2.3rem, 1.5rem + 3vw, 4.25rem); line-height: 0.94; text-wrap: balance; }
+.h3 { font-size: clamp(1.6rem, 1.35rem + 0.9vw, 2.2rem); line-height: 1; text-wrap: balance; }
+.lead { max-width: 34em; font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem); line-height: 1.4; text-wrap: pretty; }
+.prose { max-width: 36em; font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem); line-height: 1.5; text-wrap: pretty; }
+.h2 + .lead, .h2 + .prose, .h3 + .prose, .prose + .prose, .lead + .prose { margin-top: 1.25rem; }
+.prose a, .inline-link { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.prose a:hover, .inline-link:hover { background: var(--field); }
+.eyebrow { display: none; } /* small labels above headings are the first thing that reads as a template */
+.mono { font-family: var(--font-mono); font-size: 0.9375em; }
+
+/* Header: sits on the project's colour, gets a rule once the page moves. */
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header); background: var(--field); border-bottom: 2px solid transparent; }
+:root[data-scrolled] .site-header { border-bottom-color: var(--ink); }
+.header-row { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2.25rem); height: 100%; }
+.desk-nav { margin-left: auto; }
+.header-actions { display: flex; align-items: center; gap: 1.25rem; }
+.brand, .footer-brand { display: inline-flex; align-items: center; gap: 0.55rem; font-weight: 750; letter-spacing: -0.01em; white-space: nowrap; }
+.brand { font-size: 1.3125rem; }
+.glyph { flex: none; }
+.nav-links { position: relative; display: flex; gap: clamp(1rem, 2vw, 1.9rem); }
+.nav-links a, .text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.0625rem; font-weight: 650; font-stretch: 88%; white-space: nowrap; }
+.nav-links a { box-shadow: inset 0 0 0 var(--ink); }
+.nav-links a:hover, .nav-links a[aria-current="true"], .text-link:hover { box-shadow: inset 0 -4px 0 var(--ink); }
+.nav-underline { display: none; }
+.text-link svg { display: none; }
+.menu-btn { display: none; }
+.mobile-nav { display: none; }
+
+/* Buttons: flat blocks that swap colours. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 56px; padding: 0.5rem 1.5rem;
+  border: var(--rule); font-size: 1.3125rem; line-height: 1; letter-spacing: 0; text-align: center;
+}
+.btn-primary { background: var(--ink); color: var(--field); }
+.btn-primary:hover { background: var(--page); color: var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--page); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.header-cta { min-height: 44px; padding-inline: 1.1rem; font-size: 1.125rem; }
+
+/* Hero: words on the left, the project's one object drawn on the right, running off the edge. */
+.hero { position: relative; background: var(--field); border-bottom: var(--rule); overflow: clip; }
+.hero-text { padding-block: clamp(2rem, 6vh, 4.5rem) clamp(2.25rem, 7vh, 4.5rem); }
+.line, .line > span { display: block; }
+.hero-sub { max-width: 27em; margin-top: 1.5rem; font-weight: 500; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.hero-scene { align-self: end; width: calc(100% + 2 * var(--gutter)); max-width: none; margin-inline: calc(-1 * var(--gutter)); height: auto; }
+.hero-note { margin-top: 1.5rem; font-size: 0.9375rem; font-weight: 550; }
+
+/* Scene drawing kit. Three line weights, solid black objects, white or field-colour faces. No other colours. */
+.scene { fill: none; stroke: var(--ink); stroke-linejoin: miter; stroke-linecap: butt; }
+.scene .thin { stroke-width: 2.5; }
+.scene .mid { stroke-width: 4; }
+.scene .thick { stroke-width: 7; }
+.scene .solid { fill: var(--ink); stroke: none; }
+.scene .paper { fill: var(--page); stroke-width: 4; }
+.scene .face { fill: var(--field); stroke-width: 4; }
+.scene text { fill: var(--ink); stroke: none; font-family: var(--font-sans); font-stretch: 68%; font-weight: 800; text-anchor: middle; }
+.scene .rev { fill: var(--page); }
+
+/* Sections: a black rule between each, no boxes. */
+.section { padding-block: clamp(3rem, 6.5vw, 6rem); }
+.section + .section { border-top: var(--rule); }
+.hero + .section { border-top: 0; }
+.center { text-align: start; }
+.band { background: var(--concrete); }
+.band:has(> .stats, > .wrap > .stats) { background: var(--field); } /* results get the loud colour */
+.band:has(> .stats, > .wrap > .stats) .btn-primary { color: var(--field); }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: clamp(2rem, 5vw, 5rem); row-gap: 2rem; align-items: start; }
+.split + .split { margin-top: clamp(3rem, 6vw, 5.5rem); padding-top: clamp(3rem, 6vw, 5.5rem); border-top: var(--rule); margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+.media { width: 100%; border: var(--rule); background: var(--concrete); }
+.media img, .media video { width: 100%; object-fit: cover; }
+
+/* What v1 called cards: columns under a heavy rule. */
+.card { padding-top: 1.1rem; border-top: 5px solid var(--ink); }
+.cards { display: grid; gap: 2.5rem clamp(1.5rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); margin-top: clamp(2rem, 4vw, 3rem); }
+.card .h3 + p, .card p + p { margin-top: 0.75rem; }
+
+/* Results: the number is the picture. */
+.stats { display: grid; gap: 2rem clamp(1.5rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr)); margin-top: clamp(2rem, 4vw, 3.25rem); }
+.stat { container-type: inline-size; padding-top: 0.75rem; border-top: 5px solid var(--ink); }
+.stat b { display: block; font-size: clamp(2.5rem, 29cqi, 6.75rem); line-height: 0.86; letter-spacing: -0.03em; font-variant-numeric: lining-nums; white-space: nowrap; }
+.stat span { display: block; max-width: 17em; margin-top: 0.75rem; font-size: 1.0625rem; font-weight: 550; line-height: 1.3; }
+
+/* Steps: real order, so real numbers, large. */
+.steps { counter-reset: step; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: clamp(3.25rem, 7vw, 5.5rem) 1fr; gap: 1rem; align-items: start; padding-block: 1.25rem; border-top: var(--rule); }
+.steps li:last-child { border-bottom: var(--rule); }
+.steps li::before { content: counter(step); font-size: clamp(3.75rem, 7vw, 5.5rem); line-height: 0.8; padding-top: 0.06em; }
+.steps b { display: block; font-size: 1.3125rem; font-weight: 750; line-height: 1.15; font-stretch: 88%; }
+.steps p { margin-top: 0.35rem; }
+
+/* Chain: what turns into what, in big type. */
+.chain li { padding-block: 0.85rem; border-top: var(--rule); font-stretch: 68%; font-weight: 800; text-transform: uppercase; font-size: clamp(1.9rem, 1.4rem + 1.9vw, 3.1rem); line-height: 0.95; letter-spacing: -0.015em; }
+.chain li:last-child { padding: 0.75rem 0.9rem 0.65rem; border-top: 0; background: var(--ink); color: var(--field); }
+.chain small { display: block; margin-top: 0.4rem; font-size: 1rem; font-weight: 500; font-stretch: 100%; line-height: 1.35; letter-spacing: 0; text-transform: none; }
+
+/* Forms */
+.label { display: block; margin-bottom: 0.4rem; font-weight: 700; font-stretch: 88%; }
+.control { display: block; width: 100%; min-height: 54px; padding: 0.75rem 0.9rem; border: var(--rule); background: var(--page); color: var(--ink); font-size: 1.0625rem; line-height: 1.4; }
+.control:focus { outline: 3px solid var(--ink); outline-offset: 2px; }
+.control::placeholder { color: var(--grey); opacity: 1; }
+select.control { appearance: none; padding-right: 2.75rem; background: var(--page) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M0 0h14L7 9z' fill='%23111'/%3E%3C/svg%3E") no-repeat right 1rem center / 14px 9px; }
+textarea.control { min-height: 7rem; max-height: 22rem; field-sizing: content; resize: vertical; }
+input[type="range"] { accent-color: var(--ink); min-height: 44px; }
+input:is([type="checkbox"], [type="radio"]) { width: 22px; height: 22px; accent-color: var(--ink); }
+.hint { margin-top: 0.45rem; font-size: 0.9375rem; color: var(--grey); }
+.error { margin-top: 0.45rem; font-weight: 650; color: var(--red); }
+
+/* Tables and code */
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--ink); text-align: start; vertical-align: top; }
+th { border-bottom-width: 4px; font-weight: 750; font-stretch: 80%; line-height: 1.15; vertical-align: bottom; }
+.code { padding: 1.1rem 1.25rem; border: 0; background: var(--ink); color: #fff; font-family: var(--font-mono); font-size: 0.9rem; line-height: 1.6; overflow-x: auto; white-space: pre; }
+
+/* Stamp: the verdict mark. Black for passed, red for failed. Never decoration. */
+.stamp { display: inline-block; padding: 0.3em 0.55em 0.25em; background: var(--ink); color: var(--field); font-stretch: 68%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.stamp.bad { background: var(--red); color: #fff; }
+
+.toast-region { position: fixed; inset-inline: 0; bottom: calc(var(--bar) + 1.25rem + env(safe-area-inset-bottom, 0px)); z-index: 80; display: flex; justify-content: center; pointer-events: none; }
+.toast { padding: 0.9rem 1.25rem; background: var(--ink); color: var(--field); font-weight: 700; }
+.toast-icon { display: none; }
+
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 2rem; border-top: var(--rule); }
+.footer-brand { font-size: 1.1875rem; }
+.site-footer ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.site-footer a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.site-footer a:hover { background: var(--field); }
+
+@media (min-width: 900px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); column-gap: 1.5rem; min-height: min(calc(100svh - var(--header)), 47rem); }
+  .hero-text { align-self: center; }
+  .hero-scene { width: calc(100% + var(--gutter)); margin-inline: 0 calc(-1 * var(--gutter)); max-height: calc(100svh - var(--header)); }
+  .split { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .split.flip { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+}
+@media (max-width: 899px) {
+  .split.flip > :last-child { order: -1; } /* words before their picture */
+  .hero-scene { margin-top: -0.5rem; }
+}
+/* No card shadows, fades or hover lifts, even from a project's own stylesheet. */
+.card, .btn, .control { box-shadow: none; }
+/* Sections nested inside a .wrap still run edge to edge. */
+.wrap :is(.section, .band) { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
+
+/* Phones and small tablets: the section links become a solid bar at the bottom, like an app. */
+@media (max-width: 1023px) {
+  :root { --header: 60px; --bar: 60px; }
+  .desk-nav, .header-cta { display: none; }
+  .header-row { justify-content: space-between; }
+  .mobile-nav { position: fixed; inset: auto 0 0; z-index: 40; display: block; padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--ink); }
+  .mobile-nav-links { display: flex; }
+  .mobile-nav-links li { flex: 1 1 0; min-width: 0; }
+  .mobile-nav-links li:has(> a:not([href^="#"])), .btn.mobile-nav-cta { display: none; }
+  .mobile-nav-links a { display: grid; place-items: center; height: var(--bar); padding: 0 0.2rem; color: var(--page); font-size: 0.9375rem; font-weight: 700; font-stretch: 76%; line-height: 1.05; text-align: center; }
+  .mobile-nav-links a[aria-current="true"] { background: var(--field); color: var(--ink); }
+}
+@media (max-width: 639px) {
+  .hero-actions, .actions-stack { flex-direction: column; align-items: stretch; }
+  .site-footer { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
