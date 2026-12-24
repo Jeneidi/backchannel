@@ -67,7 +67,14 @@ at the same time
 
 ## Where the idea came from
 
-I read the code of open resume checkers first. The best known is HackerRank's open source [hiring-agent](https://github.com/interviewstreet/hiring-agent) (read at commit `e0ece80`), which scores open source work, projects, production experience and skills. It adds GitHub profile data. I found no step in it that opens the candidate's code to check a claim. HackerRank says it built this to rank its own intern applications, that it is not a product for its customers, and that the public setup is a demo version. I did not find that step in the other tools I read either, so that is the part I built.
+I read the code of open resume checkers first. The best known is HackerRank's open source [hiring-agent](https://github.com/interviewstreet/hiring-agent) (read at commit `e0ece80`), which scores open source work, projects, production experience and skills. It adds GitHub profile data. I found no step in it that opens the candidate's code to check a claim. HackerRank says it built this to rank its own intern applications, that it is not a product for its customers, and that the public setup is a demo version. I did not find that step in the other tools I read either, so that is the part I built:
+
+- [Resume-Matcher](https://github.com/srbhr/Resume-Matcher/tree/d7ec192) scores keywords, skills and layout with plain code.
+- [career-ops](https://github.com/career-ops-hq/career-ops/tree/af0fcae) comes closest. It matches skills to a candidate's repositories, but reads file names, READMEs and package lists, not the code itself.
+- [HirePanel](https://github.com/punit2911/Hirepanel/tree/ec23f20) has two AI scorers and a judge, and removes links before any of them reads the resume.
+- [resume-job-matcher](https://github.com/sliday/resume-job-matcher/tree/9c06bb1), [AI-Recruitment-Agent](https://github.com/Ancastal/AI-Recruitment-Agent/tree/15cd50a), [Resume-Screening-RAG-Pipeline](https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline/tree/7ebf3e6) and [CVAurum](https://github.com/akhil-dara/CVAurum/tree/1bd4c75) work from the resume text.
+
+This covers only these versions. Other tools, including closed ones, may check code.
 
 ## Run it
 
