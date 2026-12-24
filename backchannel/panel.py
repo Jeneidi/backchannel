@@ -170,7 +170,8 @@ class Panel:
         event = self.log.done.get(key)
         if event is None:
             with self._lock:
-                if self.spent + self._running * self._dearest >= self.budget:
+                # Until one call has a price, assume a tenth of the budget each, so a first burst cannot blow through it.
+                if self.spent + self._running * (self._dearest or self.budget / 10) >= self.budget:
                     raise OutOfBudget
                 self._running += 1
             cost = 0.0
@@ -277,7 +278,7 @@ class Panel:
                       repos={r.name: r.commit for r in repos + extra_repos})
         paper = f"# Resume\n<data>\n{_fence(resume.text)}\n</data>" + (f"\n\n# What the candidate says about availability\n<data>\n{_fence(about)}\n</data>" if about else "")
         with ThreadPoolExecutor(2) as pool:
-            a = pool.submit(self.answer, "analyst", f"# Posting: {posting.title}\n{posting.text}", lambda d: self._criteria(d, posting))
+            a = pool.submit(self.answer, "analyst", f"# Posting\n<data>\n{_fence(posting.title)}\n{_fence(posting.text)}\n</data>", lambda d: self._criteria(d, posting))
             b = pool.submit(self.answer, "clerk", f"{paper}\n\n# Linked repositories\n" + ("\n".join(r.name for r in repos) or "none"),
                             lambda d: self._claims(d, resume, {r.name for r in repos}))
             criteria, claims = a.result(), b.result()
