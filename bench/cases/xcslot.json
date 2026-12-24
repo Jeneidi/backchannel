@@ -1,0 +1,284 @@
+[
+  {
+    "claim": "Prioritized build slots last synced from the current worktree before ranking other warm slots by changed file count.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/slot/sync.ts",
+        "line": 264,
+        "quote": "    state.source = top;"
+      },
+      {
+        "file": "src/slot/select.ts",
+        "line": 18,
+        "quote": "    if (state.source === worktree) return [-1, 0];"
+      },
+      {
+        "file": "src/slot/select.ts",
+        "line": 19,
+        "quote": "    if (state.head === undefined) return [Number.MAX_SAFE_INTEGER, 0];"
+      },
+      {
+        "file": "src/slot/select.ts",
+        "line": 20,
+        "quote": "    return [filesBetween(state.head) ?? Number.MAX_SAFE_INTEGER - 1, state.usedAt ?? 0];"
+      },
+      {
+        "file": "src/slot/select.ts",
+        "line": 24,
+        "quote": "    .sort((a, b) => a.rank[0] - b.rank[0] || a.rank[1] - b.rank[1] || a.n - b.n)"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 74,
+        "quote": "    const order = orderSlots(candidates, repo.worktree, (slotHead) =>"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 75,
+        "quote": "      gitList(repo.worktree, \"diff\", \"--name-only\", slotHead, head).match("
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 76,
+        "quote": "        (files) => files.length,"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 80,
+        "quote": "    for (const n of order) {"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 83,
+        "quote": "      if (tryLock(slot.lock, label, env)) return slot;"
+      }
+    ],
+    "note": "A matching worktree gets rank minus one while other warm slots use the number of paths returned by Git diff."
+  },
+  {
+    "claim": "Extended write-back to propagate tracked file deletions from a build slot to an unchanged source worktree.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "src/slot/sync.ts",
+        "line": 287,
+        "quote": "export function writeBack(slotSrc: string, state: SlotState): Result<WriteBack, XcslotError> {"
+      },
+      {
+        "file": "src/slot/sync.ts",
+        "line": 290,
+        "quote": "  const listed = gitList(slotSrc, \"ls-files\", \"-co\", \"--exclude-standard\", \"--deduplicate\");"
+      },
+      {
+        "file": "src/slot/sync.ts",
+        "line": 295,
+        "quote": "    for (const path of entriesOnly(listed.value)) {"
+      },
+      {
+        "file": "src/slot/sync.ts",
+        "line": 296,
+        "quote": "      const inSlot = lstat(join(slotSrc, path));"
+      },
+      {
+        "file": "src/slot/sync.ts",
+        "line": 297,
+        "quote": "      if (!inSlot || inSlot.isDirectory()) continue;"
+      },
+      {
+        "file": "src/slot/sync.ts",
+        "line": 308,
+        "quote": "        copyEntry(join(slotSrc, path), inSlot, join(top, path));"
+      }
+    ],
+    "note": "Write-back skips missing slot entries and only copies files that still exist in the slot."
+  },
+  {
+    "claim": "Rolled out shared Xcode build slots to 32 iOS developers across four product teams.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no adoption records identifying developers or teams."
+  },
+  {
+    "claim": "Set a 30-second grace period before treating build slot locks without owner metadata as stale.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/slot/lock.ts",
+        "line": 25,
+        "quote": "const OWNERLESS_GRACE_MS = 10_000;"
+      },
+      {
+        "file": "src/slot/lock.ts",
+        "line": 47,
+        "quote": "  if (readOwner(dir)) return holderOf(dir, env) === undefined;"
+      },
+      {
+        "file": "src/slot/lock.ts",
+        "line": 49,
+        "quote": "    return env.now() - statSync(dir).mtimeMs > OWNERLESS_GRACE_MS;"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 119,
+        "quote": "  mkdirSync(dir);"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 122,
+        "quote": "  expect(tryLock(dir, \"new\", env)).toBe(false);"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 123,
+        "quote": "  clock.now += 11_000;"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 124,
+        "quote": "  expect(tryLock(dir, \"new\", env)).toBe(true);"
+      }
+    ],
+    "note": "The stale check compares directory age against a 10,000 millisecond threshold and the test permits takeover after 11 seconds."
+  },
+  {
+    "claim": "Tested that a third build can acquire a permit after one of two active holders releases its permit.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "test/slot.test.ts",
+        "line": 130,
+        "quote": "  const one = tryPermit(permits, 2, \"one\", lockEnvFor(1, processes));"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 131,
+        "quote": "  expect(one).toBeDefined();"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 132,
+        "quote": "  expect(tryPermit(permits, 2, \"two\", lockEnvFor(2, processes))).toBeDefined();"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 133,
+        "quote": "  expect(tryPermit(permits, 2, \"three\", lockEnvFor(3, processes))).toBeUndefined();"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 134,
+        "quote": "  unlock(one as string, lockEnvFor(1, processes));"
+      },
+      {
+        "file": "test/slot.test.ts",
+        "line": 135,
+        "quote": "  expect(tryPermit(permits, 2, \"three\", lockEnvFor(3, processes))).toBeDefined();"
+      }
+    ],
+    "note": "The test fills both permits, checks that the third attempt fails, releases one permit and checks that the third caller succeeds."
+  },
+  {
+    "claim": "Built preparation cache keys with SHA-1 over command arguments, sorted input paths and file contents.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 30,
+        "quote": "export function keyOf(step: PrepareStep): string {"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 31,
+        "quote": "  const hash = createHash(\"sha256\")"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 32,
+        "quote": "    .update(step.argv.join(\"\\0\"))"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 34,
+        "quote": "  for (const path of [...step.inputs].sort()) {"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 35,
+        "quote": "    hash.update(path).update(\"\\0\");"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 36,
+        "quote": "    if (existsSync(path)) hash.update(readFileSync(path));"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 84,
+        "quote": "    const given = keyOf(step);"
+      },
+      {
+        "file": "src/slot/prepare.ts",
+        "line": 85,
+        "quote": "    if (ran.length === 0 && state.prepared[step.name]?.includes(given) && present) continue;"
+      }
+    ],
+    "note": "The preparation key hashes those inputs with SHA-256."
+  },
+  {
+    "claim": "Saved the mobile team 14 engineering hours per week by reusing warm builds across Git worktrees.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "Build benchmarks cannot establish weekly time savings for a particular team."
+  },
+  {
+    "claim": "Configured a two-second polling interval for commands waiting on a build slot or a machine-wide permit.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 16,
+        "quote": "const POLL_MS = 2000;"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 31,
+        "quote": "async function waitFor<Got>("
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 59,
+        "quote": "    await wait.deps.sleep(POLL_MS);"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 92,
+        "quote": "  return waitFor(wait, \"build slot\", attempt, holders);"
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 95,
+        "quote": "export function acquirePermit("
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 102,
+        "quote": "  return waitFor("
+      },
+      {
+        "file": "src/slot/acquire.ts",
+        "line": 105,
+        "quote": "    () => tryPermit(permitsDir(root), max, label, env),"
+      }
+    ],
+    "note": "Both acquisition paths use the same wait loop with a sleep interval of 2,000 milliseconds."
+  }
+]

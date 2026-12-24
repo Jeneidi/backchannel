@@ -1,0 +1,90 @@
+[
+  {
+    "claim": "Added a regression test that checks both entry and exit costs against a hand-calculated trade return.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {"file": "test/engine.test.js", "line": 42, "quote": "const { trades } = backtest(toy, buyOnDay1, { costPct: 1 });"},
+      {"file": "test/engine.test.js", "line": 43, "quote": "const expected = ((14 * 0.99) / (12 * 1.01) - 1) * 100;"},
+      {"file": "test/engine.test.js", "line": 44, "quote": "assert.ok(Math.abs(trades[0].returnPct - expected) < 1e-9);"}
+    ],
+    "note": "The test applies a 1% markup on entry and a 1% discount on exit when computing the expected return."
+  },
+  {
+    "claim": "Filled gaps in daily VIX data by carrying the last available close forward into each missing trading session.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {"file": "app.js", "line": 26, "quote": "if (!vixByDate) { const v = await loadFile(\"VIX\"); vixByDate = Object.fromEntries(v.dates.map((d, i) => [d, v.close[i]])); }"},
+      {"file": "app.js", "line": 27, "quote": "data.vix = vixByDate;"},
+      {"file": "engine.js", "line": 129, "quote": "} else if (ind.ind === \"vix\") {"},
+      {"file": "engine.js", "line": 130, "quote": "data.dates.forEach((d, i) => { out[i] = data.vix?.[d] ?? null; });"},
+      {"file": "scripts/fetch-prices.mjs", "line": 19, "quote": "if (q.open[i] == null || q.close[i] == null || adj[i] == null) return; // skip holes"}
+    ],
+    "note": "The app indexes closes by date and the indicator returns null for a missing date."
+  },
+  {
+    "claim": "Led weekly backtesting workshops for 35 members of a university investment club using Hindsight.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "Workshop leadership and attendance require records outside the repository."
+  },
+  {
+    "claim": "Capped fixed holding periods at 1,000 trading days when validating generated trading strategies.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {"file": "engine.js", "line": 51, "quote": "checkNumber(spec.hold_days, \"hold_days\", 1, 2000, true, errors);"},
+      {"file": "engine.js", "line": 63, "quote": "function checkNumber(value, name, low, high, wholeNumber, errors) {"},
+      {"file": "engine.js", "line": 65, "quote": "if (typeof value !== \"number\" || !Number.isFinite(value) || value < low || value > high || (wholeNumber && !Number.isInteger(value))) {"}
+    ],
+    "note": "The validator allows whole numbers through 2,000 trading days for hold_days."
+  },
+  {
+    "claim": "Annualized Sharpe ratios using 252 trading days and a zero risk-free rate.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {"file": "engine.js", "line": 212, "quote": "for (let i = 0; i < n; i++) returns.push(equity[i] / (i ? equity[i - 1] : 1) - 1);"},
+      {"file": "engine.js", "line": 213, "quote": "const mean = returns.reduce((a, b) => a + b, 0) / returns.length;"},
+      {"file": "engine.js", "line": 214, "quote": "const sd = Math.sqrt(returns.reduce((a, b) => a + (b - mean) ** 2, 0) / returns.length);"},
+      {"file": "engine.js", "line": 223, "quote": "sharpe: sd ? (mean / sd) * Math.sqrt(252) : 0, // risk-free rate taken as 0"}
+    ],
+    "note": "The calculation divides mean daily return by its standard deviation and scales by the square root of 252."
+  },
+  {
+    "claim": "Excluded market regimes from performance comparisons when a ticker’s history covered only part of the period.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {"file": "engine.js", "line": 228, "quote": "export function regimeTable(dates, equity, benchmark) {"},
+      {"file": "engine.js", "line": 229, "quote": "return REGIMES.flatMap(([name, start, end]) => {"},
+      {"file": "engine.js", "line": 230, "quote": "if (dates[0] > start || dates.at(-1) < end) return []; // ticker did not trade through the whole regime"},
+      {"file": "engine.js", "line": 284, "quote": "const regimes = regimeTable(data.dates, run.equity, holdEquity);"}
+    ],
+    "note": "The regime table drops periods that start before the price history or end after it."
+  },
+  {
+    "claim": "Added validation to reject strategy conditions that compare RSI against numeric thresholds outside the 0 to 100 range.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {"file": "engine.js", "line": 11, "quote": "rsi: { days: true, about: \"RSI momentum gauge from 0 to 100 (under 30 = oversold, over 70 = overbought), usually 14 days\" },"},
+      {"file": "engine.js", "line": 74, "quote": "if (!Number.isInteger(x.days) || x.days < 1 || x.days > 252) errors.push(`${where}: \"${x.ind}\" needs \"days\", a whole number from 1 to 252.`);"},
+      {"file": "engine.js", "line": 83, "quote": "checkIndicator(c.left, `${where}.left`, errors);"},
+      {"file": "engine.js", "line": 87, "quote": "} else if (typeof c.right === \"number\") {"},
+      {"file": "engine.js", "line": 88, "quote": "if (!Number.isFinite(c.right)) errors.push(`${where}: \"right\" must be a finite number.`);"},
+      {"file": "engine.js", "line": 94, "quote": "const isLevel = (x) => x?.ind === \"price\" || x?.ind === \"sma\";"},
+      {"file": "engine.js", "line": 95, "quote": "if (c.op !== \"in\" && (isLevel(c.left) || isLevel(c.right)) && !(isLevel(c.left) && isLevel(c.right))) {"}
+    ],
+    "note": "RSI validation checks the lookback period, while the numeric operand check accepts any finite threshold for RSI."
+  },
+  {
+    "claim": "Cut median strategy review time from 40 minutes to 15 minutes for analysts in a pilot program.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no timing study of analysts reviewing strategies."
+  }
+]

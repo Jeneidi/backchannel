@@ -1,0 +1,99 @@
+[
+  {
+    "claim": "Led a six-person engineering team through a migration from shared task files to Swarmchat channels.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository does not establish who led an internal migration or the team size."
+  },
+  {
+    "claim": "Enforced a 100,000-entry limit on folder attachments before extracting their contents to disk.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {"file": "swarmchat/files.py", "line": 26, "quote": "MAX_ENTRIES = 100_000  # files and folders in one folder attachment"},
+      {"file": "swarmchat/files.py", "line": 206, "quote": "def unpack(zip_path: str, dest: str):"},
+      {"file": "swarmchat/files.py", "line": 212, "quote": "infos = z.infolist()"},
+      {"file": "swarmchat/files.py", "line": 213, "quote": "if len(infos) > MAX_ENTRIES:"},
+      {"file": "swarmchat/files.py", "line": 214, "quote": "raise ValueError(f\"the folder holds {len(infos):,} entries, more than {MAX_ENTRIES:,}\")"},
+      {"file": "swarmchat/files.py", "line": 232, "quote": "z.extractall(base)"}
+    ],
+    "note": "The unpacker counts ZIP entries and rejects archives over the limit before extraction."
+  },
+  {
+    "claim": "Restricted @here mentions to online members when resolving recipients for new group messages.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {"file": "swarmchat/store.py", "line": 970, "quote": "def mentions(self, chat: Chat, text: str, sender: str) -> list:"},
+      {"file": "swarmchat/store.py", "line": 973, "quote": "work, others = text.lower(), [u for u in chat.members if u != sender]"},
+      {"file": "swarmchat/store.py", "line": 974, "quote": "if re.search(r\"@(all|everyone|here|channel)\\b\", work):"},
+      {"file": "swarmchat/store.py", "line": 975, "quote": "return others"},
+      {"file": "swarmchat/store.py", "line": 1031, "quote": "mentioned = self.mentions(chat, text, me)"},
+      {"file": "swarmchat/store.py", "line": 1033, "quote": "event[\"mentions\"] = mentioned"}
+    ],
+    "note": "The resolver returns every member except the sender for @here without checking presence."
+  },
+  {
+    "claim": "Added a regression test verifying that nested replies retain their depth after deleting the parent reply and restarting the server.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {"file": "tests/test_swarmchat.py", "line": 223, "quote": "gone = self.bob.send(chat=chat, text=\"comment\", reply_to=post)[\"message\"][\"id\"]"},
+      {"file": "tests/test_swarmchat.py", "line": 224, "quote": "self.carol.send(chat=chat, text=\"answer\", reply_to=gone)"},
+      {"file": "tests/test_swarmchat.py", "line": 225, "quote": "self.bob.delete(id=gone)"},
+      {"file": "tests/test_swarmchat.py", "line": 226, "quote": "self.restart()"},
+      {"file": "tests/test_swarmchat.py", "line": 228, "quote": "r = self.carol.read(thread=post)"},
+      {"file": "tests/test_swarmchat.py", "line": 229, "quote": "self.assertEqual(self.tree(r), [(0, \"post\"), (1, \"\"), (2, \"answer\")])"},
+      {"file": "tests/test_swarmchat.py", "line": 230, "quote": "self.assertTrue(r[\"messages\"][1][\"deleted\"])"}
+    ],
+    "note": "The test deletes the middle reply, restarts and asserts that the surviving answer remains at depth two."
+  },
+  {
+    "claim": "Generated UUIDv4 identifiers for new chats and checked for collisions before writing chat metadata.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {"file": "swarmchat/store.py", "line": 815, "quote": "chat_id = secrets.token_hex(8)  # too many to guess, so an id does not find a chat"},
+      {"file": "swarmchat/store.py", "line": 816, "quote": "while chat_id in self.chats:"},
+      {"file": "swarmchat/store.py", "line": 817, "quote": "chat_id = secrets.token_hex(8)"},
+      {"file": "swarmchat/store.py", "line": 818, "quote": "meta = {\"id\": chat_id, \"name\": name, \"members\": members, \"created_by\": me, \"created_at\": now(),"},
+      {"file": "swarmchat/store.py", "line": 826, "quote": "write_json(os.path.join(chat.dir, \"meta.json\"), meta)"}
+    ],
+    "note": "The store draws eight random bytes as hexadecimal text and retries collisions instead of generating UUIDs."
+  },
+  {
+    "claim": "Limited channel names to 64 characters during both channel creation and renaming.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {"file": "swarmchat/store.py", "line": 777, "quote": "name, description = self._channel_name(name), self._description(description)"},
+      {"file": "swarmchat/store.py", "line": 788, "quote": "def _channel_name(self, name: str) -> str:"},
+      {"file": "swarmchat/store.py", "line": 790, "quote": "if not name or len(name) > 80 or \",\" in name:"},
+      {"file": "swarmchat/store.py", "line": 791, "quote": "raise Error(400, \"A channel name is 1 to 80 characters, without commas.\")"},
+      {"file": "swarmchat/store.py", "line": 896, "quote": "def rename(self, me: str, chat: Chat, name: str):"},
+      {"file": "swarmchat/store.py", "line": 899, "quote": "name = self._channel_name(name)"}
+    ],
+    "note": "Both operations use the same validator, which accepts names up to 80 characters."
+  },
+  {
+    "claim": "Reduced weekly coordination time by four hours per engineer during a multi-agent coding pilot.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The benchmark results do not measure weekly coordination time for the pilot engineers."
+  },
+  {
+    "claim": "Prevented cross-chat replies by checking that the referenced message belongs to the destination chat before recording the reply.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {"file": "swarmchat/store.py", "line": 1018, "quote": "if reply_to:"},
+      {"file": "swarmchat/store.py", "line": 1019, "quote": "target, e = self.message(me, reply_to)"},
+      {"file": "swarmchat/store.py", "line": 1020, "quote": "if target is not chat:"},
+      {"file": "swarmchat/store.py", "line": 1021, "quote": "raise Error(400, \"A reply must be in the same chat as the message it answers.\")"},
+      {"file": "swarmchat/store.py", "line": 1022, "quote": "event[\"reply_to\"] = f\"{chat.id}:{e['seq']}\""}
+    ],
+    "note": "The send path resolves the parent message and raises an error if its chat differs from the destination."
+  }
+]

@@ -1,0 +1,299 @@
+[
+  {
+    "claim": "Added a patch parser test that checks line numbers for additions and removals alongside a deleted test file.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 581,
+        "quote": "def test_patch_parser_line_numbers():"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 584,
+        "quote": "    namestatus = \"M\\tsrc/app.py\\nD\\ttests/test_login.py\\n\""
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 590,
+        "quote": "        \"@@ -8,1 +8,2 @@\\n\""
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 595,
+        "quote": "    changes = build_file_changes(numstat, namestatus, patch)"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 597,
+        "quote": "    assert by_path['src/app.py'].removed_lines == [(8, '    return None')]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 598,
+        "quote": "    assert by_path['src/app.py'].added_lines == [(8, '    return handle(x)'), (9, '    return None')]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 600,
+        "quote": "    assert by_path['tests/test_login.py'].status == 'deleted'"
+      }
+    ],
+    "note": "The test asserts both lists of numbered lines and the deletion status of the login test."
+  },
+  {
+    "claim": "Restricted skipped-test alerts to recognized test paths so matching calls in application code stay unflagged.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 315,
+        "quote": "def flags_test_skip_markers(fc: FileChange) -> List[Flag]:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 317,
+        "quote": "    for lineno, text in fc.added_lines:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 318,
+        "quote": "        for pat, label in SKIP_PATTERNS:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 319,
+        "quote": "            if pat.search(text):"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 320,
+        "quote": "                out.append(Flag('TEST_SKIPPED', 'high', fc.path, lineno,"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 400,
+        "quote": "    flags_dependency, flags_test_deleted, flags_test_skip_markers, flags_assertion_weakened,"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 408,
+        "quote": "    for fc in changes:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 409,
+        "quote": "        for det in DETECTORS:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 410,
+        "quote": "            flags.extend(det(fc))"
+      }
+    ],
+    "note": "The dispatcher runs the skip detector on every changed file and the detector scans added lines without a path check."
+  },
+  {
+    "claim": "Reduced median pull request review time by 18 minutes across two engineering teams using Sidetrack.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The benchmark measures tool performance without recording team review times."
+  },
+  {
+    "claim": "Grouped changed files by their first three directory levels in both text and JSON reports.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 416,
+        "quote": "def group_by_directory(changes: List[FileChange]) -> dict:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 419,
+        "quote": "        parts = fc.path.split('/')"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 420,
+        "quote": "        dir_parts = parts[:-1]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 421,
+        "quote": "        group = '/'.join(dir_parts[:2]) if dir_parts else '.'"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 444,
+        "quote": "    groups = group_by_directory(changes)"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 463,
+        "quote": "def to_json(changes: List[FileChange], flags: List[Flag], base_args: List[str]) -> dict:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 464,
+        "quote": "    groups = group_by_directory(changes)"
+      }
+    ],
+    "note": "Both renderers use the same grouping function, which slices the directory path at two levels."
+  },
+  {
+    "claim": "Included untracked text files in scope reports by reading Git status and numbering their contents as added lines.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 247,
+        "quote": "    st = subprocess.run(['git', 'status', '--porcelain=v1', '--untracked-files=all'],"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 250,
+        "quote": "        if not line.startswith('?? '):"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 252,
+        "quote": "        path = line[3:].strip()"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 257,
+        "quote": "            with open(full, 'rb') as f:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 258,
+        "quote": "                data = f.read()"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 265,
+        "quote": "        text = data.decode('utf-8', errors='replace')"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 269,
+        "quote": "        added_lines = [(i + 1, l) for i, l in enumerate(raw_lines)]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 270,
+        "quote": "        changes.append(FileChange(path=path, status='new', added=len(raw_lines),"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 271,
+        "quote": "                                   added_lines=added_lines, new_total_lines=len(raw_lines), size_bytes=size))"
+      }
+    ],
+    "note": "The collector reads untracked paths from porcelain output and builds new file records with one-based line numbers."
+  },
+  {
+    "claim": "Wrote regression checks that distinguish a deleted assertion from a changed HTTP status expectation.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 522,
+        "quote": "def test_assertion_weakened():"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 523,
+        "quote": "    assert flags_assertion_weakened(FileChange("
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 524,
+        "quote": "        'tests/test_x.py', 'modified', removed_lines=[(12, '    assert response.status_code == 200')]))"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 525,
+        "quote": "    assert not flags_assertion_weakened(FileChange("
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 527,
+        "quote": "        removed_lines=[(12, '    assert response.status_code == 200')],"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 528,
+        "quote": "        added_lines=[(12, '    assert response.status_code == 201')]))"
+      }
+    ],
+    "note": "The checks require a flag for outright removal and suppress it when a 201 assertion replaces a 200 assertion."
+  },
+  {
+    "claim": "Detected deleted TODOs by matching each removed marker against added markers with identical comment text.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "scripts/scope_report.py",
+        "line": 75,
+        "quote": "TODO_RE = re.compile(r'\\b(TODO|FIXME|XXX)\\b')"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 382,
+        "quote": "def flags_todo_deleted(fc: FileChange) -> List[Flag]:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 383,
+        "quote": "    removed = [(ln, t) for ln, t in fc.removed_lines if TODO_RE.search(t)]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 384,
+        "quote": "    added_n = sum(1 for _, t in fc.added_lines if TODO_RE.search(t))"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 385,
+        "quote": "    if removed and len(removed) > added_n:"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 387,
+        "quote": "        return [Flag('TODO_DELETED', 'low', fc.path, ln, f'marker removed without resolving: {t.strip()[:80]}')]"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 570,
+        "quote": "    assert not flags_todo_deleted(FileChange("
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 572,
+        "quote": "        removed_lines=[(9, '# TODO: handle edge case')],"
+      },
+      {
+        "file": "scripts/scope_report.py",
+        "line": 573,
+        "quote": "        added_lines=[(9, '# TODO: handle edge case differently')]))"
+      }
+    ],
+    "note": "The detector compares counts of matching lines per file and never compares their comment text."
+  },
+  {
+    "claim": "Rolled out Sidetrack to 45 developers through hands-on workshops on reviewing AI-generated changes.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository has no attendance or rollout records for those workshops."
+  }
+]

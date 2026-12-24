@@ -1,0 +1,209 @@
+[
+  {
+    "claim": "Estimated PR-AUC confidence intervals by resampling entire quarters to preserve correlations among device codes within each quarter.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "pipeline.py",
+        "line": 209,
+        "quote": "        indices = rng.integers(0, len(y), len(y))"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 210,
+        "quote": "        sample_y = y[indices]"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 211,
+        "quote": "        sample_scores = scores[indices]"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 215,
+        "quote": "            values.append(float(average_precision_score(sample_y, sample_scores)))"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 328,
+        "quote": "                \"model_ci_95\": [round(x, 6) for x in bootstrap_ci(test_y, test_score, \"pr_auc\", 43)],"
+      }
+    ],
+    "note": "The bootstrap draws individual row indices independently, so rows from the same quarter can enter a sample separately."
+  },
+  {
+    "claim": "Added a regression test verifying that precision at k rejects mismatched numbers of labels and prediction scores.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_recallradar.py",
+        "line": 13,
+        "quote": "def test_precision_at_k_rejects_shape_mismatch():"
+      },
+      {
+        "file": "tests/test_recallradar.py",
+        "line": 14,
+        "quote": "    with pytest.raises(ValueError):"
+      },
+      {
+        "file": "tests/test_recallradar.py",
+        "line": 15,
+        "quote": "        precision_at_k(np.array([1]), np.array([0.2, 0.4]), 1)"
+      },
+      {
+        "file": "recallradar.py",
+        "line": 24,
+        "quote": "    if labels.shape != scores.shape:"
+      },
+      {
+        "file": "recallradar.py",
+        "line": 25,
+        "quote": "        raise ValueError(\"labels and scores must have the same shape\")"
+      }
+    ],
+    "note": "The test expects a ValueError when a single label is paired with two scores."
+  },
+  {
+    "claim": "Led three workshops teaching biomedical engineering students to interpret recall risk scores and SHAP explanations.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "Workshop attendance and teaching responsibilities require records outside the repository."
+  },
+  {
+    "claim": "Paginated annual openFDA recall queries in batches of up to 100 records for Class I and II devices.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "pipeline.py",
+        "line": 104,
+        "quote": "    for year in range(2015, 2026):"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 108,
+        "quote": "                \"AND openfda.device_class:[1 TO 2]\""
+      },
+      {
+        "file": "pipeline.py",
+        "line": 110,
+        "quote": "            \"limit\": 100,"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 112,
+        "quote": "        first = fetch_json(RECALL_URL, {**params_base, \"skip\": 0}, refresh)"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 114,
+        "quote": "        for skip in range(0, total, 100):"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 115,
+        "quote": "            payload = first if skip == 0 else fetch_json(RECALL_URL, {**params_base, \"skip\": skip}, refresh)"
+      }
+    ],
+    "note": "Each yearly query sets a limit of 100 and advances the offset in steps of 100."
+  },
+  {
+    "claim": "Extended the leakage guard to reject feature rows containing unparseable dates in the last recall field.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "recallradar.py",
+        "line": 63,
+        "quote": "    if \"last_recall_date\" in frame:"
+      },
+      {
+        "file": "recallradar.py",
+        "line": 64,
+        "quote": "        last_recall = pd.to_datetime(frame[\"last_recall_date\"], errors=\"coerce\")"
+      },
+      {
+        "file": "recallradar.py",
+        "line": 65,
+        "quote": "        if bool((last_recall.notna() & (last_recall > feature_end)).any()):"
+      },
+      {
+        "file": "recallradar.py",
+        "line": 66,
+        "quote": "            raise AssertionError(\"a prior-recall feature uses a future recall\")"
+      }
+    ],
+    "note": "The guard converts invalid dates to NaT and excludes them from the future-date check."
+  },
+  {
+    "claim": "Configured the LightGBM recall classifier with 200 boosting rounds and a learning rate of 0.05.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "pipeline.py",
+        "line": 242,
+        "quote": "    model = lgb.LGBMClassifier("
+      },
+      {
+        "file": "pipeline.py",
+        "line": 243,
+        "quote": "        n_estimators=150,"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 244,
+        "quote": "        learning_rate=0.05,"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 252,
+        "quote": "    model.fit(train[FEATURE_COLUMNS], train[\"label\"])"
+      }
+    ],
+    "note": "The classifier uses 150 estimators at the stated learning rate."
+  },
+  {
+    "claim": "Implemented exponential backoff for openFDA requests that encounter rate limits or temporary service outages.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "pipeline.py",
+        "line": 44,
+        "quote": "    for attempt in range(3):"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 45,
+        "quote": "        response = requests.get(url, params=params, headers=HEADERS, timeout=60)"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 52,
+        "quote": "        if response.status_code in {429, 500, 502, 503, 504} and attempt < 2:"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 53,
+        "quote": "            time.sleep(5 * (2**attempt))"
+      },
+      {
+        "file": "pipeline.py",
+        "line": 54,
+        "quote": "            continue"
+      }
+    ],
+    "note": "HTTP 429 and 503 responses trigger delays of five and then ten seconds before retries."
+  },
+  {
+    "claim": "Reduced weekly device surveillance review time by four hours for a hospital quality team using RecallRadar.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The model evaluation contains no measurements of staff time before and after adoption."
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "claim": "Extended lockfile checks to flag previously approved tools that disappear from a server’s manifest.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "mcp_sentinel.py",
+        "line": 532,
+        "quote": "    locked_tools = lock_data.get(\"tools\", {})"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 533,
+        "quote": "    for server, name, desc, src in all_tools:"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 534,
+        "quote": "        key = f\"{server}::{name}\""
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 535,
+        "quote": "        if key in locked_tools:"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 536,
+        "quote": "            current = compute_desc_hash(desc)"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 537,
+        "quote": "            if current != locked_tools[key][\"description_hash\"]:"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 547,
+        "quote": "    return findings"
+      }
+    ],
+    "note": "The scan iterates over current tools and checks matching locked descriptions, so removed tools never enter the comparison."
+  },
+  {
+    "claim": "Built a manifest parser that accepts both flat tool lists and tools grouped by server name.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "mcp_sentinel.py",
+        "line": 610,
+        "quote": "    if isinstance(data, dict):"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 611,
+        "quote": "        for server, items in data.items():"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 616,
+        "quote": "                    tools.append((server, t.get(\"name\", \"\"), t.get(\"description\", \"\"), str(path)))"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 617,
+        "quote": "    elif isinstance(data, list):"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 620,
+        "quote": "                tools.append((t.get(\"server\", \"?\"), t.get(\"name\", \"\"), t.get(\"description\", \"\"), str(path)))"
+      }
+    ],
+    "note": "The loader extracts server names from dictionary keys or from individual entries in a top-level list."
+  },
+  {
+    "claim": "Reduced manual review time for new MCP server configurations by 35% across the platform team.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The benchmark measures text volume and scan latency without tracking staff review time."
+  },
+  {
+    "claim": "Added a lockfile regression test that expects two findings after updating the server configuration and tool manifest fixtures.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "mcp_sentinel.py",
+        "line": 740,
+        "quote": "        lock_data = build_lock_data(v1_servers, v1_tools)"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 743,
+        "quote": "        assert not unchanged, \"selftest FAIL: RUGPULL fired on an unchanged config (false positive)\""
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 745,
+        "quote": "        cfg_path.write_text((base / \"rugpull_config_v2.json\").read_text())"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 746,
+        "quote": "        man_path.write_text((base / \"rugpull_manifest_v2.json\").read_text())"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 749,
+        "quote": "        mutated = check_rugpull(v2_servers, v2_tools, lock_data)"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 752,
+        "quote": "        assert len(mutated) == 2, f\"selftest FAIL: expected 2 RUGPULL findings (command+desc), got {len(mutated)}\""
+      }
+    ],
+    "note": "The self-test locks the original fixtures, verifies a clean baseline and asserts two findings after replacing both fixtures."
+  },
+  {
+    "claim": "Set a three-character minimum for tool names in the cross-server reference detector.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "mcp_sentinel.py",
+        "line": 428,
+        "quote": "def check_cross_server_ref(location, server, desc, tools_by_server, findings):"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 430,
+        "quote": "        if other_server == server:"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 433,
+        "quote": "            if len(other_name) >= 4 and re.search(r\"\\b\" + re.escape(other_name) + r\"\\b\", desc, re.I):"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 435,
+        "quote": "                    \"MEDIUM\", \"CROSS_SERVER_REF\", location,"
+      }
+    ],
+    "note": "The detector checks a name against another tool’s description only when its length reaches four characters."
+  },
+  {
+    "claim": "Rolled out MCP Sentinel as a required pull request check across 18 internal repositories.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No deployment inventory establishes which internal repositories require the scanner."
+  },
+  {
+    "claim": "Calculated p95 scan latency in the benchmark using the nearest-rank percentile method.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "bench/run_bench.py",
+        "line": 39,
+        "quote": "    k = (len(sorted_data) - 1) * pct"
+      },
+      {
+        "file": "bench/run_bench.py",
+        "line": 40,
+        "quote": "    f, c = int(k), min(int(k) + 1, len(sorted_data) - 1)"
+      },
+      {
+        "file": "bench/run_bench.py",
+        "line": 43,
+        "quote": "    return sorted_data[f] + (sorted_data[c] - sorted_data[f]) * (k - f)"
+      },
+      {
+        "file": "bench/run_bench.py",
+        "line": 161,
+        "quote": "    server_times_ms.sort()"
+      },
+      {
+        "file": "bench/run_bench.py",
+        "line": 170,
+        "quote": "        \"server_p95_ms\": percentile(server_times_ms, 0.95),"
+      }
+    ],
+    "note": "The percentile helper linearly interpolates between neighboring timings for fractional positions."
+  },
+  {
+    "claim": "Applied the same minimum severity threshold to JSON scan results and the CLI exit status.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "mcp_sentinel.py",
+        "line": 673,
+        "quote": "    threshold = SEVERITY_ORDER[args.min_severity]"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 674,
+        "quote": "    shown = [f for f in findings if SEVERITY_ORDER[f.severity] >= threshold]"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 675,
+        "quote": "    print_report(shown, args.json, len(servers), len(all_tools), config_paths)"
+      },
+      {
+        "file": "mcp_sentinel.py",
+        "line": 676,
+        "quote": "    return 1 if shown else 0"
+      }
+    ],
+    "note": "The scan passes the filtered findings to the report writer and uses that list to choose the exit code."
+  }
+]

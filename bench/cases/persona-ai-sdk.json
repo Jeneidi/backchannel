@@ -1,0 +1,274 @@
+[
+  {
+    "claim": "Added a retrieval test that expects full hit credit and a reciprocal rank of 0.5 for a second-place match.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 48,
+        "quote": "    const report = await evaluateRetrieval("
+      },
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 49,
+        "quote": "      [{ name: \"lake\", query: \"lake\", expectedMemoryIds: [\"right\"] }],"
+      },
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 54,
+        "quote": "          { memory: { id: \"wrong\" } as never, score: 1, components: {} as never },"
+      },
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 55,
+        "quote": "          { memory: { id: \"right\" } as never, score: 0.9, components: {} as never },"
+      },
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 59,
+        "quote": "    expect(report.hitRate).toBe(1);"
+      },
+      {
+        "file": "test/service-evaluation.test.ts",
+        "line": 60,
+        "quote": "    expect(report.meanReciprocalRank).toBe(0.5);"
+      }
+    ],
+    "note": "The lone case returns the expected memory second and asserts a hit rate of one and mean reciprocal rank of one half."
+  },
+  {
+    "claim": "Applied exponential decay with a 14-day half-life to the recency component of memory ranking.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/core/scoring.ts",
+        "line": 5,
+        "quote": "const RECENCY_HALF_LIFE_DAYS = 30;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 36,
+        "quote": "  const recency = recencyScore(memory.updatedAt, now);"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 91,
+        "quote": "function recencyScore(updatedAt: string, now: Date): number {"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 92,
+        "quote": "  const ageMs = Math.max(0, now.getTime() - Date.parse(updatedAt));"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 93,
+        "quote": "  const ageDays = ageMs / DAY_MS;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 94,
+        "quote": "  return Math.exp((-Math.LN2 * ageDays) / RECENCY_HALF_LIFE_DAYS);"
+      }
+    ],
+    "note": "The scoring function halves the recency contribution every 30 days since the last update."
+  },
+  {
+    "claim": "Helped nine game studios integrate persistent character memory into their production dialogue systems.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The SDK provides no verified count of production studio integrations."
+  },
+  {
+    "claim": "Computed lexical similarity using Jaccard overlap between distinct query terms and terms from memory content and tags.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/core/scoring.ts",
+        "line": 34,
+        "quote": "  const lexical = lexicalSimilarity(text, `${memory.content} ${memory.tags.join(\" \")}`);"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 68,
+        "quote": "export function lexicalSimilarity(query: string, document: string): number {"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 69,
+        "quote": "  const queryTerms = tokenize(query);"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 70,
+        "quote": "  const documentTerms = tokenize(document);"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 74,
+        "quote": "  for (const term of queryTerms) {"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 75,
+        "quote": "    if (documentTerms.has(term)) intersection += 1;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 78,
+        "quote": "  return intersection / queryTerms.size;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 82,
+        "quote": "  return new Set("
+      }
+    ],
+    "note": "The scorer divides the intersection size by the query term count instead of the union size required by Jaccard similarity."
+  },
+  {
+    "claim": "Wrote a regression test that ingests the same conversation twice and checks that the store retains a single merged memory.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "test/runtime.test.ts",
+        "line": 77,
+        "quote": "  it(\"merges exact normalized duplicates instead of growing forever\", async () => {"
+      },
+      {
+        "file": "test/runtime.test.ts",
+        "line": 81,
+        "quote": "      store: new InMemoryMemoryStore(),"
+      },
+      {
+        "file": "test/runtime.test.ts",
+        "line": 87,
+        "quote": "      conversationId: \"chat-1\","
+      },
+      {
+        "file": "test/runtime.test.ts",
+        "line": 100,
+        "quote": "    expect((await runtime.ingest(input)).created).toHaveLength(1);"
+      },
+      {
+        "file": "test/runtime.test.ts",
+        "line": 101,
+        "quote": "    expect((await runtime.ingest(input)).merged).toHaveLength(1);"
+      },
+      {
+        "file": "test/runtime.test.ts",
+        "line": 102,
+        "quote": "    expect(await runtime.store.list()).toHaveLength(1);"
+      }
+    ],
+    "note": "The test asserts one creation on first ingestion, one merge on repetition and a final store size of one."
+  },
+  {
+    "claim": "Broke score ties in the in-memory search ranking by comparing memory IDs before applying the result limit.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 41,
+        "quote": "  async search(query: MemorySearchQuery): Promise<readonly MemorySearchResult[]> {"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 54,
+        "quote": "      .sort("
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 55,
+        "quote": "        (left, right) => right.score - left.score || left.memory.id.localeCompare(right.memory.id),"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 57,
+        "quote": "      .slice(0, limit);"
+      }
+    ],
+    "note": "The sort compares IDs when scores tie and the final slice limits the sorted results."
+  },
+  {
+    "claim": "Reduced monthly model spending by $1,800 for a studio using character memory to shorten dialogue prompts.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No customer billing data or spending baseline substantiates the reported savings."
+  },
+  {
+    "claim": "Filtered expired memories out of both search results and unfiltered listings in the in-memory store.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 35,
+        "quote": "  async list(filters: MemoryFilters = {}): Promise<readonly MemoryRecord[]> {"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 36,
+        "quote": "    return [...this.#records.values()]"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 37,
+        "quote": "      .filter((record) => matchesFilters(record, filters))"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 38,
+        "quote": "      .map(clone);"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 41,
+        "quote": "  async search(query: MemorySearchQuery): Promise<readonly MemorySearchResult[]> {"
+      },
+      {
+        "file": "src/stores/in-memory.ts",
+        "line": 48,
+        "quote": "        (memory) => memory.validUntil === null || Date.parse(memory.validUntil) > now.getTime(),"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 7,
+        "quote": "export function matchesFilters(memory: MemoryRecord, filters: MemoryFilters): boolean {"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 8,
+        "quote": "  if (filters.characterId !== undefined && memory.characterId !== filters.characterId) return false;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 13,
+        "quote": "  if (filters.branchId !== undefined && memory.branchId !== filters.branchId) return false;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 17,
+        "quote": "  if (filters.statuses !== undefined && !filters.statuses.includes(memory.status)) return false;"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 18,
+        "quote": "  if (filters.visibilities !== undefined && !filters.visibilities.includes(memory.visibility)) {"
+      },
+      {
+        "file": "src/core/scoring.ts",
+        "line": 21,
+        "quote": "  return true;"
+      }
+    ],
+    "note": "Search checks the expiration timestamp while list applies only the supplied metadata filters and clones matching records."
+  }
+]

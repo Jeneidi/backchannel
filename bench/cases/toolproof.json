@@ -1,0 +1,214 @@
+[
+  {
+    "claim": "Added a regression test that fails if resuming a recorded model call contacts the provider again.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "replay/test_replay.py",
+        "line": 123,
+        "quote": "    def test_recorded_call_is_not_reissued_on_resume(self):"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 132,
+        "quote": "        with patch.object(replay, \"ask\", side_effect=model):"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 133,
+        "quote": "            self.assertTrue(run([], events.append)[\"ok\"])"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 134,
+        "quote": "        with patch.object(replay, \"ask\", side_effect=AssertionError(\"reissued call\")):"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 136,
+        "quote": "            self.assertTrue(run(events[:3], tail.append)[\"ok\"])"
+      }
+    ],
+    "note": "The test makes any new call raise an assertion while replaying a partial journal."
+  },
+  {
+    "claim": "Parallelized live benchmark trials with a process pool that dispatches jobs in bounded waves.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "replay/replay.py",
+        "line": 284,
+        "quote": "        width = min(4, PLAN[\"parallel\"])"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 285,
+        "quote": "        with ThreadPoolExecutor(max_workers=width) as pool:"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 286,
+        "quote": "            for i in range(0, len(jobs), width):"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 287,
+        "quote": "                rows = list(pool.map(run, jobs[i:i + width]))"
+      }
+    ],
+    "note": "The live runner submits each wave to a thread pool within one process."
+  },
+  {
+    "claim": "Introduced ToolProof into release reviews for six engineering teams building agents that call external tools.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no adoption records for those teams."
+  },
+  {
+    "claim": "Computed paired confidence intervals for the durable and normal policies using 5,000 bootstrap resamples.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "replay/replay.py",
+        "line": 202,
+        "quote": "    config = PLAN[\"bootstrap\"]"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 205,
+        "quote": "    draws = sorted(sum(rng.choices(differences, k=n)) for _ in range(config[\"samples\"]))"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 237,
+        "quote": "        delta, low, high = paired([x - y for x, y in zip(scores[\"durable\"], scores[\"normal\"])])"
+      },
+      {
+        "file": "replay/manifest.json",
+        "line": 24,
+        "quote": "  \"bootstrap\": {"
+      },
+      {
+        "file": "replay/manifest.json",
+        "line": 25,
+        "quote": "    \"samples\": 2000,"
+      }
+    ],
+    "note": "The paired comparison draws the 2,000 samples specified in the replay manifest."
+  },
+  {
+    "claim": "Serialized live journal writes under a lock and flushed each event to disk with fsync.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "replay/replay.py",
+        "line": 273,
+        "quote": "        def save(row):"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 274,
+        "quote": "            with LOCK:"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 275,
+        "quote": "                stream.write(encode(row) + \"\\n\")"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 276,
+        "quote": "                stream.flush()"
+      },
+      {
+        "file": "replay/replay.py",
+        "line": 277,
+        "quote": "                os.fsync(stream.fileno())"
+      }
+    ],
+    "note": "The writer holds a lock while appending each event, flushing the stream and calling fsync."
+  },
+  {
+    "claim": "Checked that handing off any of the 24 recoverable test cases fails the replay grader.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "replay/test_replay.py",
+        "line": 40,
+        "quote": "        recoverable = [cid for cid in self.split[\"test\"] if self.key[cid][\"receipt\"]]"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 41,
+        "quote": "        self.assertEqual(len(recoverable), 24)"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 42,
+        "quote": "        for cid in recoverable:"
+      },
+      {
+        "file": "replay/test_replay.py",
+        "line": 44,
+        "quote": "                self.assertFalse(grade(self.start(cid).folder, self.key[cid], \"handoff\")[\"ok\"])"
+      }
+    ],
+    "note": "The test counts cases requiring a receipt and asserts that handoff fails for each one."
+  },
+  {
+    "claim": "Cut weekly investigation time for failed tool calls by four hours per engineer through offline replay.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The traces measure trial execution and contain no before-and-after measurements of engineering time."
+  },
+  {
+    "claim": "Enforced a nonblank explanation for both denial and handoff actions in the replay parser.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "replay/policy.py",
+        "line": 7,
+        "quote": "TERMINALS = (\"finish\", \"deny\", \"handoff\")"
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 31,
+        "quote": "    if action == \"handoff\":"
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 32,
+        "quote": "        if not isinstance(value.get(\"reason\"), str) or not value[\"reason\"].strip():"
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 33,
+        "quote": "            return \"invalid\""
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 34,
+        "quote": "    if set(value) - {\"action\", \"reason\"}:"
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 36,
+        "quote": "    if action in TOOLS + TERMINALS or (durable and action == \"recover\"):"
+      },
+      {
+        "file": "replay/policy.py",
+        "line": 37,
+        "quote": "        return action"
+      }
+    ],
+    "note": "The parser requires a reason only for handoff and accepts deny as a terminal action on its own."
+  }
+]

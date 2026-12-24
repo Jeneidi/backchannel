@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "Protected the routing cache from incompatible upgrades by rejecting files with an unsupported schema version.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {"file": "src/cache.ts", "line": 93, "quote": "read(): CacheFile {"},
+      {"file": "src/cache.ts", "line": 96, "quote": "const parsed = JSON.parse(readFileSync(this.path, \"utf8\")) as CacheFile;"},
+      {"file": "src/cache.ts", "line": 97, "quote": "if (parsed && typeof parsed === \"object\" && parsed.sites) return { version: 1, sites: parsed.sites };"}
+    ],
+    "note": "The reader accepts a parsed object with a truthy sites field and assigns version 1 without inspecting the stored version."
+  },
+  {
+    "claim": "Resolved equally specific robots.txt rules in favor of Allow when both directives matched the requested path.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {"file": "src/robots.ts", "line": 74, "quote": "if (!patternToRegExp(rule.pattern).test(path)) continue;"},
+      {"file": "src/robots.ts", "line": 75, "quote": "const len = rule.pattern.replace(/[*$]/g, \"\").length;"},
+      {"file": "src/robots.ts", "line": 76, "quote": "if (len > bestLen || (len === bestLen && rule.allow)) {"},
+      {"file": "src/robots.ts", "line": 77, "quote": "best = rule;"},
+      {"file": "src/robots.ts", "line": 81, "quote": "return best ? best.allow : true;"}
+    ],
+    "note": "The matcher selects an allow rule on equal lengths and returns the winning rule’s permission."
+  },
+  {
+    "claim": "Capped the delay imposed by each HTTP Retry-After header at 600 seconds per host.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {"file": "src/http.ts", "line": 110, "quote": "export function noteRetryAfter(host: string, retryAfter: string | undefined): void {"},
+      {"file": "src/http.ts", "line": 116, "quote": "const until = Date.now() + Math.min(seconds, 300) * 1000;"},
+      {"file": "src/http.ts", "line": 117, "quote": "nextAllowed.set(host, Math.max(nextAllowed.get(host) ?? 0, until));"}
+    ],
+    "note": "The pacing code clamps each header delay to 300 seconds before updating the host deadline."
+  },
+  {
+    "claim": "Reduced monthly browser infrastructure costs by $850 for a recruiting team running scheduled job searches.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository has no billing records for the recruiting team."
+  },
+  {
+    "claim": "Wrote a cache test verifying that switching from HTTP to Chromium resets the confirmation count and records the escalation reason.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {"file": "test/cache.test.ts", "line": 46, "quote": "cache.recordSuccess(\"https://example.com/\", \"http\", 1_000);"},
+      {"file": "test/cache.test.ts", "line": 47, "quote": "cache.recordSuccess(\"https://example.com/\", \"chromium\", 9_000, \"js_shell\");"},
+      {"file": "test/cache.test.ts", "line": 48, "quote": "const entry = cache.get(\"https://example.com/\");"},
+      {"file": "test/cache.test.ts", "line": 49, "quote": "assert.equal(entry?.engine, \"chromium\");"},
+      {"file": "test/cache.test.ts", "line": 50, "quote": "assert.equal(entry?.reason, \"js_shell\");"},
+      {"file": "test/cache.test.ts", "line": 51, "quote": "assert.equal(entry?.confirmed, 1);"}
+    ],
+    "note": "The test switches engines and asserts that the Chromium entry has one confirmation and the js_shell reason."
+  },
+  {
+    "claim": "Rolled out Fetchladder to 12 internal data collection teams during its first quarter.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The code and benchmarks do not establish how many teams deployed the tool."
+  },
+  {
+    "claim": "Coordinated per-host request pacing across concurrent CLI processes using a shared lock file.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {"file": "src/http.ts", "line": 94, "quote": "* ponytail: an in-process Map. Two processes will not coordinate, which is the"},
+      {"file": "src/http.ts", "line": 97, "quote": "const nextAllowed = new Map<string, number>();"},
+      {"file": "src/http.ts", "line": 99, "quote": "export async function pace(host: string, minIntervalMs = 1_000): Promise<void> {"},
+      {"file": "src/http.ts", "line": 102, "quote": "const earliest = nextAllowed.get(host) ?? 0;"},
+      {"file": "src/http.ts", "line": 105, "quote": "nextAllowed.set(host, Math.max(now, earliest) + minIntervalMs);"},
+      {"file": "src/http.ts", "line": 106, "quote": "if (waitMs > 0) await new Promise((r) => setTimeout(r, waitMs));"}
+    ],
+    "note": "The pacing function reserves slots in a process-local map that separate CLI processes do not share."
+  },
+  {
+    "claim": "Calculated each site’s median response size from a rolling window of up to five successful fetches.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {"file": "src/cache.ts", "line": 43, "quote": "const RECENT_BYTES_KEPT = 5;"},
+      {"file": "src/cache.ts", "line": 125, "quote": "recordSuccess(url: string, engine: Engine, bytes: number, reason?: SignalName): void {"},
+      {"file": "src/cache.ts", "line": 129, "quote": "const recent = [...(prev?.recent_bytes ?? []), bytes].slice(-RECENT_BYTES_KEPT);"},
+      {"file": "src/cache.ts", "line": 135, "quote": "median_bytes: median(recent),"},
+      {"file": "src/cache.ts", "line": 136, "quote": "recent_bytes: recent,"}
+    ],
+    "note": "Each success appends a byte count, keeps the last five values and computes their median."
+  }
+]

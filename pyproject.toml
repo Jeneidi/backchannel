@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backchannel"
+version = "0.1.0"
+description = "Checks a resume's claims against the code they point to, and against a real job posting"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["pdfplumber>=0.11"]
+
+[project.optional-dependencies]
+api = ["anthropic"]
+test = ["pytest"]
+
+[project.scripts]
+backchannel = "backchannel.cli:main"
+
+[tool.setuptools]
+packages = ["backchannel"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

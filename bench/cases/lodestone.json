@@ -1,0 +1,254 @@
+[
+  {
+    "claim": "Expanded hybrid search by requesting five times the target result count from each retriever before fusion.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 189,
+        "quote": "        fetch_k = k * 3"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 191,
+        "quote": "            r.search(query, k=fetch_k) for r in self._retrievers"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 199,
+        "quote": "        return fused[:k]"
+      }
+    ],
+    "note": "Hybrid search requests three times k from each child before truncating the fused list to k."
+  },
+  {
+    "claim": "Implemented a two-sided paired permutation test by randomly flipping the signs of score differences between retrieval systems.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "evals/stats.py",
+        "line": 136,
+        "quote": "def paired_permutation_test("
+      },
+      {
+        "file": "evals/stats.py",
+        "line": 212,
+        "quote": "    d = a_arr - b_arr"
+      },
+      {
+        "file": "evals/stats.py",
+        "line": 214,
+        "quote": "    t_obs = abs(d.mean())"
+      },
+      {
+        "file": "evals/stats.py",
+        "line": 219,
+        "quote": "    signs = 2 * rng.integers(0, 2, size=(n_permutations, n), dtype=np.int8) - 1"
+      },
+      {
+        "file": "evals/stats.py",
+        "line": 221,
+        "quote": "    perm_means = (signs * d).mean(axis=1)"
+      },
+      {
+        "file": "evals/stats.py",
+        "line": 223,
+        "quote": "    p_value = float(np.mean(np.abs(perm_means) >= t_obs))"
+      }
+    ],
+    "note": "The test multiplies paired differences by random signs and compares absolute permuted means with the absolute observed mean."
+  },
+  {
+    "claim": "Added a fallback that returns an empty extractive answer when every candidate sentence has zero query overlap.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 183,
+        "quote": "        if not chunks:"
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 186,
+        "quote": "                text=\"\","
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 198,
+        "quote": "            (_jaccard_overlap(query_tokens, sentence), chunk_rank, sentence_index, sentence)"
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 202,
+        "quote": "        candidates.sort(key=lambda c: (-c[0], c[1], c[2]))"
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 204,
+        "quote": "        top_sentences = [c[3] for c in candidates[: self.max_sentences]]"
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 205,
+        "quote": "        answer_text = \" \".join(top_sentences)"
+      },
+      {
+        "file": "src/lodestone/generation/extractive.py",
+        "line": 215,
+        "quote": "            text=answer_text,"
+      }
+    ],
+    "note": "The answerer handles empty input but sorts and joins nonempty candidates even when all their scores are zero."
+  },
+  {
+    "claim": "Trained 18 support engineers to compare retrieval strategies using the evaluation dashboard.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The dashboard implementation cannot establish who attended a training session."
+  },
+  {
+    "claim": "Tested that document rankings preserve first appearance when multiple retrieved chunks belong to the same document.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_metrics.py",
+        "line": 69,
+        "quote": "RETRIEVED_5 = ["
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 70,
+        "quote": "    make_scored(\"A\", 1.0, 0),"
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 71,
+        "quote": "    make_scored(\"B\", 0.9, 0),"
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 72,
+        "quote": "    make_scored(\"A\", 0.8, 1),  # duplicate of \"A\""
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 73,
+        "quote": "    make_scored(\"C\", 0.7, 0),"
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 74,
+        "quote": "    make_scored(\"D\", 0.6, 0),"
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 87,
+        "quote": "        result = _dedupe_to_doc_ranking(RETRIEVED_5)"
+      },
+      {
+        "file": "tests/test_metrics.py",
+        "line": 88,
+        "quote": "        assert result == [\"A\", \"B\", \"C\", \"D\"]"
+      }
+    ],
+    "note": "The fixture repeats document A after B and the assertion expects one A followed by B, C and D."
+  },
+  {
+    "claim": "Reduced average research time by 12 minutes per support ticket after rolling out the question answering API.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No ticket records measure research time before and after deployment."
+  },
+  {
+    "claim": "Combined retrieval scores through weighted fusion after applying z-score standardization separately to each retriever’s results.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 256,
+        "quote": "        for results in per_retriever:"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 261,
+        "quote": "            min_s = min(raw_scores)"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 262,
+        "quote": "            max_s = max(raw_scores)"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 263,
+        "quote": "            denom = max_s - min_s + _EPSILON"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 267,
+        "quote": "                norm_map[cid] = (sc.score - min_s) / denom"
+      },
+      {
+        "file": "src/lodestone/retrieval/fusion.py",
+        "line": 277,
+        "quote": "                total += w * norm_map.get(cid, 0.0)"
+      }
+    ],
+    "note": "Weighted fusion subtracts each minimum and divides by the score range plus epsilon, which implements min-max scaling."
+  },
+  {
+    "claim": "Capped the search API at 100 requested results and the question answering API at 50 supporting chunks per request.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 54,
+        "quote": "class SearchRequest(BaseModel):"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 64,
+        "quote": "    k: int = Field(default=10, ge=1, le=100, description=\"Number of results.\")"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 99,
+        "quote": "class AskRequest(BaseModel):"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 111,
+        "quote": "    k: int = Field(default=5, ge=1, le=50, description=\"Number of supporting chunks.\")"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 192,
+        "quote": "@app.post(\"/search\", response_model=SearchResponse)"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 193,
+        "quote": "async def search(body: SearchRequest, engine: EngineDep) -> SearchResponse:"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 229,
+        "quote": "@app.post(\"/ask\", response_model=Answer)"
+      },
+      {
+        "file": "src/lodestone/api/server.py",
+        "line": 230,
+        "quote": "async def ask(body: AskRequest, engine: EngineDep) -> Answer:"
+      }
+    ],
+    "note": "The two request schemas set inclusive upper bounds of 100 for search and 50 for answers."
+  }
+]

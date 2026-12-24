@@ -1,0 +1,209 @@
+[
+  {
+    "claim": "Added a regression test confirming that the EIA loader selects adjusted TVA demand over a corrupted raw reading.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_core.py",
+        "line": 39,
+        "quote": "def test_eia_loader_prefers_adjusted_demand(tmp_path):"
+      },
+      {
+        "file": "tests/test_core.py",
+        "line": 41,
+        "quote": "        \"Balancing Authority\": \"TVA\","
+      },
+      {
+        "file": "tests/test_core.py",
+        "line": 47,
+        "quote": "        \"Demand (MW)\": 9971121,"
+      },
+      {
+        "file": "tests/test_core.py",
+        "line": 48,
+        "quote": "        \"Demand (MW) (Adjusted)\": 16915,"
+      },
+      {
+        "file": "tests/test_core.py",
+        "line": 52,
+        "quote": "    result = load_eia(tmp_path)"
+      },
+      {
+        "file": "tests/test_core.py",
+        "line": 54,
+        "quote": "    assert result.loc[0, \"demand\"] == 16915"
+      }
+    ],
+    "note": "The fixture supplies 9,971,121 MW of raw demand and asserts that the loader returns the adjusted 16,915 MW."
+  },
+  {
+    "claim": "Encoded weekly demand patterns with sine and cosine features derived from the UTC day of the week.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/forecast.py",
+        "line": 63,
+        "quote": "        frame[\"timestamp\"] = pd.to_datetime(frame[\"UTC Time at End of Hour\"], utc=True)"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 64,
+        "quote": "        frame[\"local_timestamp\"] = pd.to_datetime(frame[\"Local Time at End of Hour\"], errors=\"coerce\")"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 90,
+        "quote": "    result[\"day_of_week\"] = result[\"local_timestamp\"].dt.dayofweek"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 93,
+        "quote": "    result[\"day_sin\"] = np.sin(2 * np.pi * result[\"day_of_week\"] / 7)"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 94,
+        "quote": "    result[\"day_cos\"] = np.cos(2 * np.pi * result[\"day_of_week\"] / 7)"
+      }
+    ],
+    "note": "The feature builder derives both terms from the local weekday, while the loader keeps UTC timestamps separately."
+  },
+  {
+    "claim": "Cut weekly forecast review time by four hours per analyst during a utility pilot.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no pilot time records or analyst productivity measurements."
+  },
+  {
+    "claim": "Configured LightGBM to stop training after 30 rounds without improvement on the validation set.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/forecast.py",
+        "line": 116,
+        "quote": "    model = LGBMRegressor("
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 126,
+        "quote": "    model.fit("
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 129,
+        "quote": "        eval_set=[(validation[FEATURES], validation[\"demand\"])],"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 130,
+        "quote": "        callbacks=[early_stopping(30, verbose=False)],"
+      }
+    ],
+    "note": "The training callback sets patience to 30 rounds and monitors the validation data."
+  },
+  {
+    "claim": "Added checksum verification to the EIA downloader before reusing cached balance files.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "scripts/download_data.py",
+        "line": 29,
+        "quote": "def download(url: str, target: Path) -> None:"
+      },
+      {
+        "file": "scripts/download_data.py",
+        "line": 30,
+        "quote": "    if target.exists() and target.stat().st_size > 1000:"
+      },
+      {
+        "file": "scripts/download_data.py",
+        "line": 31,
+        "quote": "        return"
+      },
+      {
+        "file": "scripts/download_data.py",
+        "line": 43,
+        "quote": "        target = RAW / f\"EIA930_BALANCE_{name}.csv\""
+      },
+      {
+        "file": "scripts/download_data.py",
+        "line": 44,
+        "quote": "        download(url, target)"
+      },
+      {
+        "file": "scripts/download_data.py",
+        "line": 45,
+        "quote": "        manifest[\"eia\"][name] = {\"url\": url, \"bytes\": target.stat().st_size}"
+      }
+    ],
+    "note": "The downloader returns immediately for an existing file larger than 1,000 bytes without checking its contents."
+  },
+  {
+    "claim": "Calibrated hourly demand prediction intervals by adding the fifth and ninety-fifth percentiles of validation residuals to each test prediction.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/forecast.py",
+        "line": 133,
+        "quote": "    validation[\"prediction\"] = model.predict(validation[FEATURES], num_iteration=model.best_iteration_)"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 134,
+        "quote": "    error_quantiles = np.quantile(validation[\"demand\"] - validation[\"prediction\"], [0.05, 0.95])"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 135,
+        "quote": "    test[\"prediction\"] = model.predict(test[FEATURES], num_iteration=model.best_iteration_)"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 136,
+        "quote": "    test[\"lower\"] = test[\"prediction\"] + error_quantiles[0]"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 137,
+        "quote": "    test[\"upper\"] = test[\"prediction\"] + error_quantiles[1]"
+      }
+    ],
+    "note": "The model computes signed validation errors and adds the two quantiles to its test forecasts."
+  },
+  {
+    "claim": "Flagged heat waves in the daily evaluation using the 90th percentile of daily maximum forecast temperatures.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/forecast.py",
+        "line": 155,
+        "quote": "            \"max_temperature_c\": float(group[\"temperature_forecast_c\"].max()),"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 158,
+        "quote": "    heat_threshold = float(days[\"max_temperature_c\"].quantile(0.95))"
+      },
+      {
+        "file": "src/forecast.py",
+        "line": 159,
+        "quote": "    days[\"event\"] = np.where(days[\"holiday\"].astype(bool), days[\"holiday\"], np.where(days[\"max_temperature_c\"] >= heat_threshold, \"Heat wave\", \"\"))"
+      }
+    ],
+    "note": "The event classifier uses the 95th percentile of daily highs and gives holiday labels priority."
+  },
+  {
+    "claim": "Led a team of three energy analysts through a review of the largest day-ahead forecast errors.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The error rankings provide no evidence of review attendance or team leadership."
+  }
+]

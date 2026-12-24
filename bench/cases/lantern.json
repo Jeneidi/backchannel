@@ -1,0 +1,229 @@
+[
+  {
+    "claim": "Stored 32 hexadecimal characters from each scene’s SHA-256 trace digest in the golden regression file.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "test/timeline.test.ts",
+        "line": 31,
+        "quote": "  const file = new URL('./golden-traces.json', import.meta.url);"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 35,
+        "quote": "    const tr = await traceScene(Scene);"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 36,
+        "quote": "    now[name] = createHash('sha256').update(JSON.stringify(tr)).digest('hex').slice(0, 16);"
+      },
+      {
+        "file": "test/golden-traces.json",
+        "line": 2,
+        "quote": "  \"lantern\": \"2c6235dfaaf70185\","
+      }
+    ],
+    "note": "The test keeps the first 16 hex characters of each digest, matching the committed file."
+  },
+  {
+    "claim": "Helped four computer science instructors adopt Lantern animations in their undergraduate data structures courses.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The example scenes contain no records of classroom adoption."
+  },
+  {
+    "claim": "Verified that seeking to three named steps in the ring buffer animation reproduces the corresponding SVG frames from full playback.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "test/timeline.test.ts",
+        "line": 18,
+        "quote": "  const { Scene } = SCENES['ring-buffer']!;"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 19,
+        "quote": "  const full = new StringSink(); await new Scene(full).run();"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 21,
+        "quote": "  for (const name of ['push-c', 'pop-a', 'wrap']) {"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 24,
+        "quote": "    await renderAt(Scene, s.t0, snap);"
+      },
+      {
+        "file": "test/timeline.test.ts",
+        "line": 25,
+        "quote": "    assert.equal(snap.svg, full.frames[s.frame0], `frame at ${name}`);"
+      }
+    ],
+    "note": "The test compares snapshots at push-c, pop-a and wrap against frames from a complete scene run."
+  },
+  {
+    "claim": "Normalized three-digit hexadecimal colors in scene requests by doubling each digit and converting the result to lowercase.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "app/scene-request.ts",
+        "line": 217,
+        "quote": "function canonical(hex: string): Color {"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 219,
+        "quote": "  const full = h.length === 3 ? h.split('').map((c) => c + c).join('') : h;"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 220,
+        "quote": "  return ('#' + full.toLowerCase()) as Color;"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 226,
+        "quote": "  if (/^#[0-9a-fA-F]{3}$/.test(input) || /^#[0-9a-fA-F]{6}$/.test(input)) return ok(canonical(input));"
+      }
+    ],
+    "note": "The color parser sends shorthand hex strings through a helper that expands and lowercases them."
+  },
+  {
+    "claim": "Added validation to reject GET requests for SVG frames that include both a valid timestamp and a named step.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "app/scene-http.ts",
+        "line": 90,
+        "quote": "    case '/frame.svg': return 'svg';"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 213,
+        "quote": "export async function handleGet(route: string, url: URL, Scene: SceneClass): Promise<Response> {"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 216,
+        "quote": "  const output = parseQueryOutput(format, url.searchParams);"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1261,
+        "quote": "  const select = querySelect(params);"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1277,
+        "quote": "  return ok({ format: 'svg', select: select.value, width: pair.value.width, background: pair.value.background });"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1286,
+        "quote": "  const step = params.get('step');"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1287,
+        "quote": "  const t = params.get('t');"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1290,
+        "quote": "  if (t == null) return ok(step ? { kind: 'step', name: step } : { kind: 'end' });"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1294,
+        "quote": "  return ok({ kind: 'time', t: asNum<'seconds'>(n) });"
+      }
+    ],
+    "note": "The SVG query parser selects the supplied time when both parameters are valid and uses the step only when time is absent."
+  },
+  {
+    "claim": "Saved the documentation team six hours per release by generating diagrams directly from scene definitions.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The source contains no release-level records of time spent producing diagrams."
+  },
+  {
+    "claim": "Streamed SVG frames to clients as the render endpoint generated each frame of a custom scene.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "app/scene-http.ts",
+        "line": 124,
+        "quote": "    if (output.format === 'frames') {"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 125,
+        "quote": "      const sink = new StringSink({ width: output.width, background: output.background });"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 127,
+        "quote": "      await scene.run();"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 129,
+        "quote": "      return jsonResponse({ fps: scene.fps, width: output.width, background: output.background, frames: sink.frames }, 200, 'nostore');"
+      },
+      {
+        "file": "app/scene-http.ts",
+        "line": 36,
+        "quote": "  return Response.json(value, { status, headers: { ...CORS, ...cacheHeader(cache) } });"
+      }
+    ],
+    "note": "The frames response collects the entire scene in a StringSink before returning the frame array as JSON."
+  },
+  {
+    "claim": "Restricted custom scene requests to integer frame rates from 1 to 20 frames per second.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "app/scene-request.ts",
+        "line": 185,
+        "quote": "  fpsMin: 1,"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 186,
+        "quote": "  fpsMax: 20,"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 265,
+        "quote": "function parseFps(input: unknown, path: string): Result<Fps> {"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 268,
+        "quote": "  if (!Number.isInteger(n.value) || n.value < LIMITS.fpsMin || n.value > LIMITS.fpsMax) {"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 269,
+        "quote": "    return fail(path, `fps must be an integer from ${LIMITS.fpsMin} to ${LIMITS.fpsMax}`);"
+      },
+      {
+        "file": "app/scene-request.ts",
+        "line": 1224,
+        "quote": "  acc.add(has(o, 'fps') ? parseFps(o.fps, 'scene.fps') : ok(fps), (v) => { fps = v; });"
+      }
+    ],
+    "note": "The scene parser checks supplied frame rates for integrality and both inclusive bounds."
+  }
+]

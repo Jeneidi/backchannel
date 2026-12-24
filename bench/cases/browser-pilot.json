@@ -1,0 +1,94 @@
+[
+  {
+    "claim": "Capped the list of removed element references in each formatted snapshot delta at 50 entries.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {"file": "src/perception/differ.ts", "line": 56, "quote": "if (result.mode === 'delta' && result.delta) {"},
+      {"file": "src/perception/differ.ts", "line": 72, "quote": "if (d.removedRefs.length > 0) {"},
+      {"file": "src/perception/differ.ts", "line": 73, "quote": "lines.push(`  - removed: ${d.removedRefs.slice(0, 25).join(', ')}${d.removedRefs.length > 25 ? '...' : ''}`);"}
+    ],
+    "note": "The formatter prints only the first 25 removed references and appends an ellipsis for longer lists."
+  },
+  {
+    "claim": "Added a visual regression test that masks a changed four-by-four pixel region and verifies zero remaining differences.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {"file": "tests/unit/core.test.ts", "line": 297, "quote": "const unmasked = computeNodePngDiff(basePng, modPng);"},
+      {"file": "tests/unit/core.test.ts", "line": 298, "quote": "expect(unmasked.diffPixels).toBe(16);"},
+      {"file": "tests/unit/core.test.ts", "line": 299, "quote": "expect(unmasked.boundingBox).toEqual({ x: 4, y: 4, width: 4, height: 4 });"},
+      {"file": "tests/unit/core.test.ts", "line": 303, "quote": "const masked = computeNodePngDiff(basePng, modPng, {"},
+      {"file": "tests/unit/core.test.ts", "line": 304, "quote": "maskRects: [{ x: 4, y: 4, width: 4, height: 4 }],"},
+      {"file": "tests/unit/core.test.ts", "line": 306, "quote": "expect(masked.diffPixels).toBe(0);"},
+      {"file": "tests/unit/core.test.ts", "line": 307, "quote": "expect(masked.diffPercent).toBe(0);"}
+    ],
+    "note": "The test first detects 16 changed pixels and then masks their bounding rectangle and asserts zero differences."
+  },
+  {
+    "claim": "Trained 24 QA engineers to use Browser Pilot for diagnosing failed browser automation runs.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository has no training attendance records for those engineers."
+  },
+  {
+    "claim": "Configured the batch runner to request lightweight snapshots only for actions preceding the final step.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {"file": "src/actuation/batch-runner.ts", "line": 117, "quote": "const isIntermediateStep = i < steps.length - 1;"},
+      {"file": "src/actuation/batch-runner.ts", "line": 118, "quote": "const receipt = await this.actuator.execute(pageSession, step, {"},
+      {"file": "src/actuation/batch-runner.ts", "line": 119, "quote": "lightweightSnapshot: isIntermediateStep,"},
+      {"file": "src/actuation/actuator.ts", "line": 831, "quote": "const snapshot = await this.perception.captureSnapshot(this.mux, pageSession, {"},
+      {"file": "src/actuation/actuator.ts", "line": 832, "quote": "lightweight: execOptions?.lightweightSnapshot,"}
+    ],
+    "note": "The runner sets the lightweight snapshot flag only for steps preceding the last action."
+  },
+  {
+    "claim": "Extended the built-in PNG decoder to handle interlaced 8-bit RGBA screenshots for visual comparisons.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {"file": "src/perception/visual-diff.ts", "line": 78, "quote": "export function decodePngBuffer(buf: Buffer): DecodedPng {"},
+      {"file": "src/perception/visual-diff.ts", "line": 107, "quote": "interlace = data[12];"},
+      {"file": "src/perception/visual-diff.ts", "line": 119, "quote": "if (width <= 0 || height <= 0 || bitDepth !== 8 || interlace !== 0) {"},
+      {"file": "src/perception/visual-diff.ts", "line": 121, "quote": "`Unsupported PNG format (width=${width}, height=${height}, bitDepth=${bitDepth}, interlace=${interlace})`"}
+    ],
+    "note": "The decoder reads the interlace byte from the PNG header and rejects every nonzero value."
+  },
+  {
+    "claim": "Cut median release signoff time by 30% across three product teams using browser automation.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "Release timelines and team adoption are outside the repository’s browser benchmarks."
+  },
+  {
+    "claim": "Implemented cascading project configuration by merging settings from every ancestor directory containing a Browser Pilot configuration file.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {"file": "src/protocol/config.ts", "line": 47, "quote": "merged = mergeConfigs(merged, globalCfg);"},
+      {"file": "src/protocol/config.ts", "line": 54, "quote": "for (let depth = 0; depth < 20; depth++) {"},
+      {"file": "src/protocol/config.ts", "line": 58, "quote": "projectCfgPath = cand;"},
+      {"file": "src/protocol/config.ts", "line": 62, "quote": "if (projectCfgPath) break;"},
+      {"file": "src/protocol/config.ts", "line": 65, "quote": "cur = parent;"},
+      {"file": "src/protocol/config.ts", "line": 69, "quote": "const projCfg = readJsonFileSafe(projectCfgPath);"},
+      {"file": "src/protocol/config.ts", "line": 71, "quote": "merged = mergeConfigs(merged, projCfg);"}
+    ],
+    "note": "The upward search stops at the first project file and merges only that file with the global settings."
+  },
+  {
+    "claim": "Limited formatted snapshot reports to eight UI anomaly details while preserving the total anomaly count.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {"file": "src/perception/differ.ts", "line": 32, "quote": "if (result.uiAnomalies && result.uiAnomalies.length > 0) {"},
+      {"file": "src/perception/differ.ts", "line": 33, "quote": "lines.push(`[UI Anomalies] ${result.uiAnomalies.length} rendering smell(s) detected:`);"},
+      {"file": "src/perception/differ.ts", "line": 34, "quote": "for (const ua of result.uiAnomalies.slice(0, 8)) {"},
+      {"file": "src/perception/differ.ts", "line": 35, "quote": "lines.push(`  ! [${ua.kind}]${ua.ref ? ` (${ua.ref})` : ''} ${ua.detail}`);"}
+    ],
+    "note": "The formatter prints the array length in the heading and iterates over the first eight entries."
+  }
+]

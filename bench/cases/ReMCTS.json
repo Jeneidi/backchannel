@@ -1,0 +1,234 @@
+[
+  {
+    "claim": "Added a unit test verifying that depth two limits path memory to three reflections and preserves the newest entry.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/unit/test_path_memory.py",
+        "line": 17,
+        "quote": "    memory = [make_reflection(1), make_reflection(2), make_reflection(3)]"
+      },
+      {
+        "file": "tests/unit/test_path_memory.py",
+        "line": 18,
+        "quote": "    new_reflection = make_reflection(4)"
+      },
+      {
+        "file": "tests/unit/test_path_memory.py",
+        "line": 19,
+        "quote": "    result = build_path_memory(memory, new_reflection, k=4, depth=2)"
+      },
+      {
+        "file": "tests/unit/test_path_memory.py",
+        "line": 20,
+        "quote": "    assert len(result) == 3"
+      },
+      {
+        "file": "tests/unit/test_path_memory.py",
+        "line": 21,
+        "quote": "    assert result[-1].reflection_id == \"r4\""
+      }
+    ],
+    "note": "With a capacity of four and depth two, the test expects three records ending in the fourth reflection."
+  },
+  {
+    "claim": "Coordinated a cross-lab replication study with five research groups comparing ReMCTS against standard Monte Carlo tree search.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository does not document participation or coordination roles for such a study."
+  },
+  {
+    "claim": "Implemented reward backpropagation that discounts each candidate’s reward at every step toward the search tree root.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/remcts/core/search_engine.py",
+        "line": 170,
+        "quote": "                backpropagate(tree, child.node_id, reward_result.total_reward)"
+      },
+      {
+        "file": "src/remcts/core/backprop.py",
+        "line": 7,
+        "quote": "    current = tree.get_node(node_id)"
+      },
+      {
+        "file": "src/remcts/core/backprop.py",
+        "line": 9,
+        "quote": "        current.update_stats(reward)"
+      },
+      {
+        "file": "src/remcts/core/backprop.py",
+        "line": 10,
+        "quote": "        if current.parent_id is None:"
+      },
+      {
+        "file": "src/remcts/core/backprop.py",
+        "line": 12,
+        "quote": "        current = tree.get_node(current.parent_id)"
+      },
+      {
+        "file": "src/remcts/core/node.py",
+        "line": 34,
+        "quote": "    def update_stats(self, reward: float) -> None:"
+      },
+      {
+        "file": "src/remcts/core/node.py",
+        "line": 36,
+        "quote": "        self.total_value += reward"
+      }
+    ],
+    "note": "Each ancestor adds the same reward to its total without any discount between levels."
+  },
+  {
+    "claim": "Set the minimum reflection severity to 0.8 for global memory lookups in the node selector’s risk penalty.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/remcts/core/selector.py",
+        "line": 31,
+        "quote": "def compute_risk_penalty("
+      },
+      {
+        "file": "src/remcts/core/selector.py",
+        "line": 39,
+        "quote": "    retrieved = global_memory.retrieve(query_text, top_k=top_k, min_severity=0.7)"
+      },
+      {
+        "file": "src/remcts/core/selector.py",
+        "line": 42,
+        "quote": "    return max(score for _, score in retrieved)"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 34,
+        "quote": "            if min_severity is not None and record.severity < min_severity:"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 35,
+        "quote": "                continue"
+      }
+    ],
+    "note": "The selector requests a minimum severity of 0.7 and retrieval skips records below that threshold."
+  },
+  {
+    "claim": "Generated missing reflection embeddings from the summary, root cause and repair hint before adding records to global memory.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 17,
+        "quote": "    def add(self, reflection: ReflectionRecord) -> None:"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 18,
+        "quote": "        if reflection.embedding is None:"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 19,
+        "quote": "            text = \" \".join([reflection.summary, reflection.root_cause, reflection.fix_hint]).strip()"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 20,
+        "quote": "            reflection.embedding = self.embedder.embed(text)"
+      },
+      {
+        "file": "src/remcts/memory/global_memory.py",
+        "line": 21,
+        "quote": "        self.records.append(reflection)"
+      }
+    ],
+    "note": "The store concatenates those three fields and embeds the combined text when the record lacks a vector."
+  },
+  {
+    "claim": "Reduced monthly inference spending by $1,800 for a research team using ReMCTS to generate candidate programs.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "A monthly savings figure requires billing and baseline data beyond the recorded model usage."
+  },
+  {
+    "claim": "Added support for provider Retry-After headers when retrying rate-limited chat completion requests.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 148,
+        "quote": "        url = f\"{self.base_url}/chat/completions\""
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 165,
+        "quote": "            except HTTPError as exc:"
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 171,
+        "quote": "                if not _should_retry_http_status(exc.code):"
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 188,
+        "quote": "                time.sleep(_retry_delay(attempt))"
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 254,
+        "quote": "    return status_code in {408, 409, 425, 429} or status_code >= 500"
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 257,
+        "quote": "def _retry_delay(attempt: int) -> float:"
+      },
+      {
+        "file": "src/remcts/llm/client.py",
+        "line": 258,
+        "quote": "    return min(12.0, 0.75 * (2**attempt))"
+      }
+    ],
+    "note": "HTTP 429 responses qualify for retries, but the delay depends solely on the attempt number."
+  },
+  {
+    "claim": "Configured GitHub Actions to run pytest on Python 3.10 and 3.12 for pull requests with fail-fast disabled.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": ".github/workflows/tests.yml",
+        "line": 5,
+        "quote": "  pull_request:"
+      },
+      {
+        "file": ".github/workflows/tests.yml",
+        "line": 14,
+        "quote": "      fail-fast: false"
+      },
+      {
+        "file": ".github/workflows/tests.yml",
+        "line": 16,
+        "quote": "        python-version: [\"3.10\", \"3.12\"]"
+      },
+      {
+        "file": ".github/workflows/tests.yml",
+        "line": 21,
+        "quote": "          python-version: ${{ matrix.python-version }}"
+      },
+      {
+        "file": ".github/workflows/tests.yml",
+        "line": 26,
+        "quote": "        run: pytest -q"
+      }
+    ],
+    "note": "The pull request workflow disables fail-fast and runs pytest for both Python versions in its matrix."
+  }
+]

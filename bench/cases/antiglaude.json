@@ -1,0 +1,234 @@
+[
+  {
+    "claim": "Rolled out the local inference gateway to 45 developers across three engineering teams.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no deployment roster or adoption records for those teams."
+  },
+  {
+    "claim": "Implemented exponential backoff for Cloud Code retries with jitter sampled uniformly from zero to the capped delay.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 159,
+        "quote": "            backoff_sec = calculate_backoff(attempt)"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 161,
+        "quote": "            await asyncio.sleep(backoff_sec)"
+      },
+      {
+        "file": "gateway/reliability/backoff.py",
+        "line": 29,
+        "quote": "    exp = min(max_delay, base * (2 ** attempt))"
+      },
+      {
+        "file": "gateway/reliability/backoff.py",
+        "line": 31,
+        "quote": "    jittered = random.uniform(exp * 0.5, exp)"
+      },
+      {
+        "file": "gateway/reliability/backoff.py",
+        "line": 32,
+        "quote": "    return jittered"
+      }
+    ],
+    "note": "The helper samples only the upper half of the capped range despite its full jitter comment."
+  },
+  {
+    "claim": "Limited the gateway telemetry buffer to the 30 most recent requests, including latency and token counts.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "gateway/telemetry/stats_tracker.py",
+        "line": 30,
+        "quote": "        self.recent_requests: Deque[Dict[str, Any]] = deque(maxlen=30)"
+      },
+      {
+        "file": "gateway/telemetry/stats_tracker.py",
+        "line": 124,
+        "quote": "            \"total_tokens\": input_tokens + output_tokens,"
+      },
+      {
+        "file": "gateway/telemetry/stats_tracker.py",
+        "line": 125,
+        "quote": "            \"latency_ms\": round(latency_ms, 1),"
+      },
+      {
+        "file": "gateway/telemetry/stats_tracker.py",
+        "line": 129,
+        "quote": "        self.recent_requests.append(entry)"
+      }
+    ],
+    "note": "The tracker appends entries with latency and total tokens to a deque capped at 30."
+  },
+  {
+    "claim": "Tested the OpenAI streaming endpoint with a mocked provider, checking the event stream content type, completion chunks and final marker.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 61,
+        "quote": "        \"gateway.server.cloudcode_provider.stream_messages\","
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 62,
+        "quote": "        side_effect=mock_stream,"
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 69,
+        "quote": "            \"stream\": True,"
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 71,
+        "quote": "        response = client.post(\"/v1/chat/completions\", json=payload)"
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 73,
+        "quote": "        assert \"text/event-stream\" in response.headers.get(\"content-type\", \"\")"
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 75,
+        "quote": "        assert \"chat.completion.chunk\" in body"
+      },
+      {
+        "file": "tests/test_openai_endpoint.py",
+        "line": 76,
+        "quote": "        assert \"[DONE]\" in body"
+      }
+    ],
+    "note": "The test patches the provider and checks the streamed response for the expected MIME type, chunk identifier and DONE marker."
+  },
+  {
+    "claim": "Added support for honoring the Retry-After response header when Cloud Code returns HTTP 429.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 104,
+        "quote": "                            if response.status_code == 429:"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 105,
+        "quote": "                                err_text = await response.aread()"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 106,
+        "quote": "                                wait_sec = parse_retry_after(err_text.decode(\"utf-8\", errors=\"ignore\"))"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 108,
+        "quote": "                                await asyncio.sleep(wait_sec)"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 109,
+        "quote": "                                continue"
+      },
+      {
+        "file": "gateway/reliability/backoff.py",
+        "line": 12,
+        "quote": "def parse_retry_after(error_text: str, default_delay: float = 2.0) -> float:"
+      },
+      {
+        "file": "gateway/reliability/backoff.py",
+        "line": 24,
+        "quote": "    return default_delay"
+      }
+    ],
+    "note": "The rate limit branch passes only the decoded response body to the delay parser and sleeps for its result."
+  },
+  {
+    "claim": "Saved developers six hours per week by consolidating local model access behind a single gateway.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The code contains no measurements of developer time before and after adoption."
+  },
+  {
+    "claim": "Sanitized tool schemas recursively and removed undefined property names from each object’s required list.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "gateway/translation/request_converter.py",
+        "line": 288,
+        "quote": "            raw_schema = tool.input_schema if hasattr(tool, \"input_schema\") else tool.get(\"input_schema\", {})"
+      },
+      {
+        "file": "gateway/translation/request_converter.py",
+        "line": 290,
+        "quote": "            clean_schema = sanitize_schema(raw_schema)"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 131,
+        "quote": "            for pk, pv in props.items():"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 132,
+        "quote": "                cleaned_props[str(pk)] = sanitize_schema(pv)"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 133,
+        "quote": "            sanitized[\"properties\"] = cleaned_props"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 137,
+        "quote": "            valid_keys = set(sanitized[\"properties\"].keys())"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 138,
+        "quote": "            sanitized[\"required\"] = [r for r in sanitized[\"required\"] if r in valid_keys]"
+      },
+      {
+        "file": "gateway/protocol/schema_sanitizer.py",
+        "line": 140,
+        "quote": "                sanitized.pop(\"required\", None)"
+      }
+    ],
+    "note": "The sanitizer processes nested properties recursively and retains required names only if they occur in the cleaned property map."
+  },
+  {
+    "claim": "Configured the Cloud Code streaming client with a 90-second read timeout for long inference requests.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 88,
+        "quote": "                    timeout = httpx.Timeout(connect=15.0, read=120.0, write=30.0, pool=30.0)"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 91,
+        "quote": "                    async with httpx.AsyncClient(timeout=timeout, limits=limits) as client:"
+      },
+      {
+        "file": "gateway/providers/cloudcode_provider.py",
+        "line": 92,
+        "quote": "                        async with client.stream("
+      }
+    ],
+    "note": "The HTTP client uses a 120-second read timeout when opening the upstream stream."
+  }
+]

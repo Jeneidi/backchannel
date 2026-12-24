@@ -1,0 +1,234 @@
+[
+  {
+    "claim": "Added a regression test checking that all eight recorded demo cases omit gold sections and labeling rationales.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_regcite.py",
+        "line": 53,
+        "quote": "    recorded = json.loads((ROOT / \"site/data/recorded_cases.json\").read_text())"
+      },
+      {
+        "file": "tests/test_regcite.py",
+        "line": 54,
+        "quote": "    assert len(recorded) == 8"
+      },
+      {
+        "file": "tests/test_regcite.py",
+        "line": 55,
+        "quote": "    assert all(\"gold_section\" not in case and \"label_basis\" not in case for case in recorded)"
+      }
+    ],
+    "note": "The test checks the recorded case count and verifies that every case omits both gold_section and label_basis."
+  },
+  {
+    "claim": "Reduced average complaint triage time by 18 minutes during a pilot with a regional credit union.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The recorded model latencies do not measure end-to-end triage times at a credit union."
+  },
+  {
+    "claim": "Ranked regulatory sections by summing BM25 scores across their constituent paragraphs in the Python retrieval pipeline.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "src/regcite.py",
+        "line": 50,
+        "quote": "        scores = self.bm25.get_scores(tokenize(complaint))"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 52,
+        "quote": "            zip(scores, self.paragraphs), key=lambda pair: pair[0], reverse=True"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 55,
+        "quote": "        for score, paragraph in ranked:"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 56,
+        "quote": "            current = by_section.get(paragraph[\"section\"])"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 57,
+        "quote": "            if current is None:"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 58,
+        "quote": "                by_section[paragraph[\"section\"]] = {"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 60,
+        "quote": "                    \"score\": float(score),"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 63,
+        "quote": "        return list(by_section.values())[:top_k]"
+      }
+    ],
+    "note": "The index sorts individual paragraphs by score and keeps only the highest-scoring paragraph for each section."
+  },
+  {
+    "claim": "Enforced an 800-character limit on regulatory quotations in the Pydantic schema for agent responses.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "src/regcite.py",
+        "line": 19,
+        "quote": "class AgentAnswer(BaseModel):"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 25,
+        "quote": "    quote: str = Field(max_length=700)"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 94,
+        "quote": "            answer = AgentAnswer.model_validate(answer_data)"
+      }
+    ],
+    "note": "The AgentAnswer schema limits the quote field to 700 characters."
+  },
+  {
+    "claim": "Measured 75% agent accuracy against 35% for the tuned BM25 baseline on the same 60 complaint narratives.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "site/data/metrics.json",
+        "line": 2,
+        "quote": "  \"total\": 60,"
+      },
+      {
+        "file": "site/data/metrics.json",
+        "line": 3,
+        "quote": "  \"agent_accuracy\": 0.75,"
+      },
+      {
+        "file": "site/data/metrics.json",
+        "line": 5,
+        "quote": "  \"baseline_tuned_accuracy\": 0.35,"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 168,
+        "quote": "    tuned_threshold, tuned_predictions = _best_baseline_threshold(gold_cases, index)"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 81,
+        "quote": "        retrieved = index.retrieve(case[\"narrative\"], top_k=3)"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 112,
+        "quote": "    metrics = evaluate(cases, runs, index)"
+      }
+    ],
+    "note": "The recorded evaluation reports both accuracy values for 60 cases and tunes the baseline on that same case set."
+  },
+  {
+    "claim": "Trained 16 compliance analysts to review RegCite citations and escalate disputed complaint classifications.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No training roster or attendance record establishes how many analysts received instruction."
+  },
+  {
+    "claim": "Built a Python citation validator that rejects verbatim excerpts shorter than a complete sentence.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "scripts/run_eval.py",
+        "line": 37,
+        "quote": "When citing a section, copy one complete sentence or paragraph exactly from that candidate text, including punctuation. When refusing, quote must be the empty string."
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 95,
+        "quote": "            valid, validation = validate_answer(answer, regulations)"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 77,
+        "quote": "    if not answer.quote:"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 78,
+        "quote": "        return False, \"a cited section needs a quote\""
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 84,
+        "quote": "    if answer.quote not in section_text(regulation):"
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 85,
+        "quote": "        return False, \"quote is not an exact substring of the fetched eCFR section\""
+      },
+      {
+        "file": "src/regcite.py",
+        "line": 86,
+        "quote": "    return True, \"verbatim quote matched fetched eCFR text\""
+      }
+    ],
+    "note": "The prompt asks for complete sentences or paragraphs, but the validator accepts any nonempty exact substring of the cited section."
+  },
+  {
+    "claim": "Cached model responses using keys derived from the prompt version, complaint narrative, and retrieved results.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "scripts/run_eval.py",
+        "line": 25,
+        "quote": "    payload = json.dumps({\"prompt_version\": \"full-section-v2\", \"narrative\": case[\"narrative\"], \"retrieved\": retrieved}, sort_keys=True)"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 26,
+        "quote": "    return hashlib.sha256(payload.encode()).hexdigest()[:20]"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 82,
+        "quote": "        key = cache_key(case, retrieved)"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 83,
+        "quote": "        cache_file = CACHE / f\"{key}.json\""
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 85,
+        "quote": "            cached = json.loads(cache_file.read_text())"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 86,
+        "quote": "            answer_data = cached[\"answer\"]"
+      },
+      {
+        "file": "scripts/run_eval.py",
+        "line": 91,
+        "quote": "            cache_file.write_text(json.dumps({\"answer\": answer_data, \"latency_ms\": latency_ms, \"stderr\": stderr}, indent=2) + \"\\n\")"
+      }
+    ],
+    "note": "The evaluator hashes those three inputs to name the JSON file it reads on cache hits and writes on misses."
+  }
+]

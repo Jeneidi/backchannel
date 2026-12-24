@@ -1,0 +1,269 @@
+[
+  {
+    "claim": "Buffered early phone frames in Durable Object storage and replayed them after sending the tunnel opening message to the agent.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 544,
+        "quote": "    const key = EARLY(att.pid);"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 548,
+        "quote": "    if (buf.length < EARLY_MAX_FRAMES && buffered + incoming <= EARLY_MAX_BYTES) {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 550,
+        "quote": "      await this.#state.storage.put(key, buf);"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 613,
+        "quote": "    if (!this.#send(agent, JSON.stringify({ t: \"wopen\", id, path: \"/__alma_e2e__\" }))) {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 623,
+        "quote": "    const key = EARLY(att.pid);"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 624,
+        "quote": "    const early = await this.#state.storage.get<StoredFrame[]>(key);"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 628,
+        "quote": "      for (const f of early) {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 629,
+        "quote": "        this.#sendToAgentTunnel(agent, proto, id, f.s !== undefined ? f.s : b64ToArrayBuffer(f.b!));"
+      }
+    ],
+    "note": "The Worker persists early frames under a phone-specific key and forwards them only after sending wopen successfully."
+  },
+  {
+    "claim": "Capped concurrent phone connections at 128 per pairing in the relay Worker and returned HTTP 503 for excess connections.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 149,
+        "quote": "const MAX_PHONES_PER_ROOM = 256;"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 227,
+        "quote": "      const activePhones = this.#state.getWebSockets(\"phone\").filter((w) => {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 229,
+        "quote": "        return !pa?.closing;"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 231,
+        "quote": "      if (activePhones >= MAX_PHONES_PER_ROOM) {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 232,
+        "quote": "        return new Response(\"too many connections for this pairing\", { status: 503 });"
+      }
+    ],
+    "note": "The Worker returns 503 once the count of nonclosing phone sockets reaches 256."
+  },
+  {
+    "claim": "Onboarded 12 mobile development teams to Relay Kit for testing local services on physical devices.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The code and test fixtures do not establish how many teams adopted the toolkit."
+  },
+  {
+    "claim": "Added randomized jitter to the desktop agent’s exponential reconnect delays to stagger retries after relay outages.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 121,
+        "quote": "const BASE_RECONNECT_MS = 1_000;"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 122,
+        "quote": "const MAX_RECONNECT_MS = 30_000;"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 155,
+        "quote": "  #reconnectDelay = BASE_RECONNECT_MS;"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 473,
+        "quote": "    this.#reconnectTimer = setTimeout(() => {"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 475,
+        "quote": "      void this.#connect();"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 476,
+        "quote": "    }, this.#reconnectDelay);"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 477,
+        "quote": "    this.#reconnectDelay = Math.min(2 * this.#reconnectDelay, MAX_RECONNECT_MS);"
+      },
+      {
+        "file": "packages/agent/src/index.ts",
+        "line": 558,
+        "quote": "        this.#reconnectDelay = BASE_RECONNECT_MS;"
+      }
+    ],
+    "note": "The agent schedules the current delay directly and doubles it up to a fixed ceiling without randomization."
+  },
+  {
+    "claim": "Tested that a stalled fetch triggers the idle watchdog and that a new request succeeds after the client reconnects.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "test/watchdog.mjs",
+        "line": 12,
+        "quote": "  if (req.url === \"/hang\") return;"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 37,
+        "quote": "await assert.rejects("
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 38,
+        "quote": "  client.fetch(\"/hang\"),"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 39,
+        "quote": "  (e) => /went silent/.test(e.message),"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 44,
+        "quote": "assert.equal(client.state, \"error\");"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 49,
+        "quote": "await client.connect();"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 50,
+        "quote": "const r2 = await client.fetch(\"/\");"
+      },
+      {
+        "file": "test/watchdog.mjs",
+        "line": 51,
+        "quote": "assert.equal(r2.status, 200);"
+      }
+    ],
+    "note": "The test checks for the silence error on a hanging endpoint, reconnects the client, and asserts HTTP 200 on the next fetch."
+  },
+  {
+    "claim": "Enforced a single shared timeout budget across WebSocket opening and the subsequent handshake in the tunnel client.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 423,
+        "quote": "    }, this.#opts.connectTimeoutMs ?? 20_000);"
+      },
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 445,
+        "quote": "    ws.onopen = () => {"
+      },
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 450,
+        "quote": "      this.#connectPhase = \"handshake\";"
+      },
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 452,
+        "quote": "      clearTimeout(this.#connectTimer);"
+      },
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 453,
+        "quote": "      this.#connectTimer = setTimeout(() => {"
+      },
+      {
+        "file": "packages/client/src/index.ts",
+        "line": 458,
+        "quote": "      }, this.#opts.handshakeTimeoutMs ?? 70_000);"
+      }
+    ],
+    "note": "Opening the socket clears the connection timer and starts a fresh handshake timer with its own configurable duration."
+  },
+  {
+    "claim": "Saved mobile engineers six hours per week by replacing manual port forwarding with Relay Kit tunnels.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository lacks time studies comparing manual forwarding with tunnel use."
+  },
+  {
+    "claim": "Set a ten-second registration deadline for new agent WebSockets in the relay Worker.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 146,
+        "quote": "const REGISTER_TIMEOUT_MS = 10_000;"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 236,
+        "quote": "    if (url.pathname === \"/agent\") {"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 238,
+        "quote": "      server.serializeAttachment({ role: \"agent\", reg: false, deadline: Date.now() + REGISTER_TIMEOUT_MS } as AgentAtt);"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 240,
+        "quote": "      await this.#armAlarm();"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 565,
+        "quote": "      if (!att || att.reg || att.deadline == null || now < att.deadline) continue;"
+      },
+      {
+        "file": "workers/relay/src/index.ts",
+        "line": 569,
+        "quote": "        ws.close(1008, \"register timeout\");"
+      }
+    ],
+    "note": "The Worker assigns a deadline 10,000 milliseconds after connection and closes unregistered sockets when the alarm detects expiration."
+  }
+]

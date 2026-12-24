@@ -1,0 +1,284 @@
+[
+  {
+    "claim": "Onboarded 24 developers to elbab through team workshops on managing temporary credentials.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository does not establish how many developers attended training or adopted elbab."
+  },
+  {
+    "claim": "Resolved duplicate worksheet names in Excel exports by appending numbered suffixes after case-insensitive comparisons.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "bin/elbab",
+        "line": 2224,
+        "quote": "def dump_xlsx(files, dest):"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2230,
+        "quote": "    taken, sheets, contents = {\"contents\"}, [], [[\"file\", \"sheet\", \"rows\"]]"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2234,
+        "quote": "        base, k = title, 2"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2235,
+        "quote": "        while title.lower() in taken:"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2236,
+        "quote": "            title, k = f\"{base[:26]} ({k})\", k + 1"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2237,
+        "quote": "        taken.add(title.lower())"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2239,
+        "quote": "        sheets.append((title, rows))"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2242,
+        "quote": "    write_xlsx(out, [(\"Contents\", contents)] + sheets)"
+      }
+    ],
+    "note": "The exporter tracks lowercase titles and retries collisions with a parenthesized counter starting at two."
+  },
+  {
+    "claim": "Added duplicate variable detection to reject environment files that assign the same key twice during import.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "bin/elbab",
+        "line": 821,
+        "quote": "        entry.setdefault(\"credentials\", {}).update(values)"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 833,
+        "quote": "def cmd_import_env(a):"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 835,
+        "quote": "    values = {}"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 836,
+        "quote": "    for line in Path(a.file).read_text().splitlines():"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 837,
+        "quote": "        m = re.match(r\"\\s*(?:export\\s+)?([A-Za-z_][A-Za-z0-9_]*)\\s*=\\s*(.*)$\", line)"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 845,
+        "quote": "        values[m.group(1)] = value"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 846,
+        "quote": "    if not values:"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 848,
+        "quote": "    store_vars(a.entry, values, a, \"import-env\")"
+      }
+    ],
+    "note": "Each assignment overwrites the previous dictionary value for that key before the importer saves the variables."
+  },
+  {
+    "claim": "Built a concurrency test that launches eight parallel CLI writers and verifies the stored values afterward.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "tests/test_elbab.py",
+        "line": 629,
+        "quote": "    def test_4c_concurrent_writes(self):"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 630,
+        "quote": "        commands = [([\"tmp\", \"concurrent-a\", \"12d\"], \"dummy-a\"), ([\"tmp\", \"concurrent-b\", \"2h\"], \"dummy-b\"),"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 631,
+        "quote": "                    ([\"set-key\", \"concurrent-permanent\", \"KEEP\"], \"dummy-c\"), ([\"concurrent-login\"], \"alice / dummy-d\")]"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 632,
+        "quote": "        procs = [subprocess.Popen([sys.executable, \"-I\", str(ELBAB), *args], stdin=subprocess.PIPE, stdout=subprocess.PIPE,"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 633,
+        "quote": "                                  stderr=subprocess.PIPE, text=True, env=self.env) for args, _ in commands]"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 641,
+        "quote": "        self.assertEqual(self.e(\"get\", \"tmp.concurrent-a\", \"PASSWORD\").stdout, \"dummy-a\")"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 642,
+        "quote": "        self.assertEqual(self.e(\"get\", \"tmp.concurrent-b\", \"PASSWORD\").stdout, \"dummy-b\")"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 643,
+        "quote": "        self.assertEqual(self.e(\"get\", \"concurrent-permanent\", \"KEEP\").stdout, \"dummy-c\")"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 644,
+        "quote": "        self.assertEqual(self.e(\"get\", \"concurrent-login\", \"USERNAME\").stdout, \"alice\")"
+      }
+    ],
+    "note": "The test starts one process for each of four commands and checks the four resulting entries."
+  },
+  {
+    "claim": "Added export tests that check backup exclusion by default and inclusion when users request backups in JSON output.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_elbab.py",
+        "line": 273,
+        "quote": "        doc = json.loads(self.e(\"--show\").stdout)"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 277,
+        "quote": "        self.assertFalse(any(n.startswith(\"backups/\") for n in doc[\"files\"]))"
+      },
+      {
+        "file": "tests/test_elbab.py",
+        "line": 278,
+        "quote": "        self.assertTrue(any(n.startswith(\"backups/\") for n in json.loads(self.e(\"--show\", \"--backups\").stdout)[\"files\"]))"
+      }
+    ],
+    "note": "The test compares the backup paths exposed by the default and opt-in JSON exports."
+  },
+  {
+    "claim": "Saved the infrastructure team six hours per month by replacing manual credential handoffs with temporary logins.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The project contains no records measuring the team's monthly handoff time."
+  },
+  {
+    "claim": "Implemented compound lifetimes for temporary passwords by summing duration components from seconds through weeks.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "bin/elbab",
+        "line": 853,
+        "quote": "def parse_duration(value):"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 855,
+        "quote": "    if len(text) > 80 or not re.fullmatch(r\"(?:[0-9]+[smhdw])+\", text):"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 857,
+        "quote": "    units = {\"s\": 1, \"m\": 60, \"h\": 3600, \"d\": 86400, \"w\": 604800}"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 859,
+        "quote": "        seconds = sum(int(n) * units[unit] for n, unit in re.findall(r\"([0-9]+)([smhdw])\", text))"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 862,
+        "quote": "        duration = timedelta(seconds=seconds)"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 936,
+        "quote": "            expires = created + a.duration"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2310,
+        "quote": "    cmd(\"tmp\", cmd_tmp, ([\"name\"], {\"help\": \"stored as tmp.NAME\"}),"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 2311,
+        "quote": "        ([\"duration\"], {\"type\": parse_duration, \"help\": \"lifetime, e.g. 12d, 2h, 1m or 1h30m\"}),"
+      }
+    ],
+    "note": "The parser converts each component to seconds and the temporary password command adds the combined duration to its creation time."
+  },
+  {
+    "claim": "Ranked command-line spelling suggestions using Levenshtein distance with a bonus for substring matches.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "bin/elbab",
+        "line": 127,
+        "quote": "def close_names(word, names):"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 130,
+        "quote": "    w, score = word.lower(), {}"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 132,
+        "quote": "        low = name.lower()"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 133,
+        "quote": "        s = difflib.SequenceMatcher(None, w, low).ratio() + (w in low or (len(low) >= 3 and low in w))"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 134,
+        "quote": "        if s >= 0.6:"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 136,
+        "quote": "    return sorted(score, key=lambda n: (-score[n], n))"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 140,
+        "quote": "    close = close_names(word, names)"
+      },
+      {
+        "file": "bin/elbab",
+        "line": 141,
+        "quote": "    die((f\"{msg}; did you mean:\\n\" + \"\\n\".join(f\"  {n}\" for n in close)) if close else msg + otherwise)"
+      }
+    ],
+    "note": "The ranking uses the similarity ratio from SequenceMatcher plus a containment bonus, without computing edit distance."
+  }
+]

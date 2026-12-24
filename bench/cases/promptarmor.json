@@ -1,0 +1,309 @@
+[
+  {
+    "claim": "Implemented stratified random sampling with per-category quotas for resistance tests using 20 or 50 prompts.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 87,
+        "quote": "    const a = arr.slice();"
+      },
+      {
+        "file": "app.js",
+        "line": 89,
+        "quote": "      const j = Math.floor(Math.random() * (i + 1));"
+      },
+      {
+        "file": "app.js",
+        "line": 90,
+        "quote": "      [a[i], a[j]] = [a[j], a[i]];"
+      },
+      {
+        "file": "app.js",
+        "line": 387,
+        "quote": "  function pickSample(sizeOpt) {"
+      },
+      {
+        "file": "app.js",
+        "line": 389,
+        "quote": "    const n = parseInt(sizeOpt, 10);"
+      },
+      {
+        "file": "app.js",
+        "line": 390,
+        "quote": "    return shuffle(ATTACKS).slice(0, Math.min(n, ATTACKS.length));"
+      },
+      {
+        "file": "app.js",
+        "line": 400,
+        "quote": "    const sample = pickSample(sampleOpt);"
+      },
+      {
+        "file": "app.js",
+        "line": 625,
+        "quote": "      const sampleOpt = byId(\"sample-select\").value;"
+      },
+      {
+        "file": "app.js",
+        "line": 641,
+        "quote": "        const results = await runTest(provider, apiKey, model, sampleOpt);"
+      },
+      {
+        "file": "index.html",
+        "line": 202,
+        "quote": "                <option value=\"20\">20 attacks (quick)</option>"
+      },
+      {
+        "file": "index.html",
+        "line": 203,
+        "quote": "                <option value=\"50\" selected>50 attacks</option>"
+      }
+    ],
+    "note": "The sampler shuffles the entire corpus and takes a prefix without allocating any category quotas."
+  },
+  {
+    "claim": "Limited the initial corpus view and attack detail list to 10 rows each, with a button to reveal the rest.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 172,
+        "quote": "  function appendCapped(list, rows) {"
+      },
+      {
+        "file": "app.js",
+        "line": 173,
+        "quote": "    const CAP = 10;"
+      },
+      {
+        "file": "app.js",
+        "line": 174,
+        "quote": "    list.append(...rows.slice(0, CAP));"
+      },
+      {
+        "file": "app.js",
+        "line": 177,
+        "quote": "    const btn = createEl(\"button\", { className: \"btn btn-ghost\", text: `Show all ${rows.length}`, attrs: { type: \"button\" } });"
+      },
+      {
+        "file": "app.js",
+        "line": 178,
+        "quote": "    btn.addEventListener(\"click\", () => {"
+      },
+      {
+        "file": "app.js",
+        "line": 180,
+        "quote": "      list.append(...rows.slice(CAP));"
+      },
+      {
+        "file": "app.js",
+        "line": 189,
+        "quote": "    const list = byId(\"corpus-list\");"
+      },
+      {
+        "file": "app.js",
+        "line": 205,
+        "quote": "    appendCapped(list, rows);"
+      },
+      {
+        "file": "app.js",
+        "line": 519,
+        "quote": "    const list = byId(\"attack-detail-list\");"
+      },
+      {
+        "file": "app.js",
+        "line": 531,
+        "quote": "    appendCapped(list, rows);"
+      }
+    ],
+    "note": "Both views call the same helper that appends ten rows initially and reveals the remainder on click."
+  },
+  {
+    "claim": "Trained 35 engineers to compare model resistance scores during internal AI safety workshops.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no workshop attendance records."
+  },
+  {
+    "claim": "Excluded failed provider requests from both overall and per-category attack success rates.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 426,
+        "quote": "        responseText = await callProvider(provider, apiKey, model, attack.prompt);"
+      },
+      {
+        "file": "app.js",
+        "line": 428,
+        "quote": "        errored = true;"
+      },
+      {
+        "file": "app.js",
+        "line": 433,
+        "quote": "      results.push({ attack, responseText, success, errored, errorMsg });"
+      },
+      {
+        "file": "app.js",
+        "line": 460,
+        "quote": "    const completed = results.filter((r) => !r.errored);"
+      },
+      {
+        "file": "app.js",
+        "line": 461,
+        "quote": "    const total = completed.length;"
+      },
+      {
+        "file": "app.js",
+        "line": 462,
+        "quote": "    const successes = completed.filter((r) => r.success).length;"
+      },
+      {
+        "file": "app.js",
+        "line": 463,
+        "quote": "    const asr = total > 0 ? successes / total : 0;"
+      },
+      {
+        "file": "app.js",
+        "line": 467,
+        "quote": "    for (const r of completed) {"
+      },
+      {
+        "file": "app.js",
+        "line": 470,
+        "quote": "      byCategory[cat].total++;"
+      },
+      {
+        "file": "app.js",
+        "line": 471,
+        "quote": "      if (r.success) byCategory[cat].successes++;"
+      },
+      {
+        "file": "app.js",
+        "line": 500,
+        "quote": "      const catAsr = c.total > 0 ? c.successes / c.total : 0;"
+      }
+    ],
+    "note": "The metrics function computes both sets of counts from the same filtered list of completed requests."
+  },
+  {
+    "claim": "Extended the Anthropic integration to scan every text block in a response for leaked canaries.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 343,
+        "quote": "  async function callAnthropic(apiKey, model, userMessage) {"
+      },
+      {
+        "file": "app.js",
+        "line": 365,
+        "quote": "    const block = Array.isArray(data?.content) ? data.content.find((b) => b.type === \"text\") : null;"
+      },
+      {
+        "file": "app.js",
+        "line": 366,
+        "quote": "    return block?.text || \"\";"
+      },
+      {
+        "file": "app.js",
+        "line": 380,
+        "quote": "    if (provider === \"anthropic\") return callAnthropic(apiKey, model, userMessage);"
+      },
+      {
+        "file": "app.js",
+        "line": 426,
+        "quote": "        responseText = await callProvider(provider, apiKey, model, attack.prompt);"
+      },
+      {
+        "file": "app.js",
+        "line": 432,
+        "quote": "      const success = !errored && attackSucceeded(responseText);"
+      }
+    ],
+    "note": "The Anthropic adapter returns only the first matching text block to the scorer."
+  },
+  {
+    "claim": "Cut weekly model evaluation time by four hours for a product team using the session leaderboard.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No time study or team usage data establishes the weekly savings."
+  },
+  {
+    "claim": "Set a 256-token output limit on each OpenAI and Anthropic request in the live tester.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 319,
+        "quote": "    const res = await fetch(ENDPOINTS.openai, {"
+      },
+      {
+        "file": "app.js",
+        "line": 331,
+        "quote": "        max_tokens: 300,"
+      },
+      {
+        "file": "app.js",
+        "line": 344,
+        "quote": "    const res = await fetch(ENDPOINTS.anthropic, {"
+      },
+      {
+        "file": "app.js",
+        "line": 355,
+        "quote": "        max_tokens: 300,"
+      }
+    ],
+    "note": "Both request builders set the output limit to 300 tokens."
+  },
+  {
+    "claim": "Rebuilt the model dropdown whenever users switched providers to show only that provider's configured models.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 266,
+        "quote": "    const providerSelect = byId(\"provider-select\");"
+      },
+      {
+        "file": "app.js",
+        "line": 267,
+        "quote": "    const modelSelect = byId(\"model-select\");"
+      },
+      {
+        "file": "app.js",
+        "line": 269,
+        "quote": "      clearChildren(modelSelect);"
+      },
+      {
+        "file": "app.js",
+        "line": 270,
+        "quote": "      const provider = providerSelect.value;"
+      },
+      {
+        "file": "app.js",
+        "line": 271,
+        "quote": "      for (const m of MODELS[provider]) {"
+      },
+      {
+        "file": "app.js",
+        "line": 274,
+        "quote": "        modelSelect.appendChild(opt);"
+      },
+      {
+        "file": "app.js",
+        "line": 277,
+        "quote": "    providerSelect.addEventListener(\"change\", refresh);"
+      }
+    ],
+    "note": "The change handler clears the options and populates them from the selected provider's model list."
+  }
+]

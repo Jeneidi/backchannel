@@ -1,0 +1,194 @@
+[
+  {
+    "claim": "Rolled out the Codex relay to 85 developers across four engineering teams.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository provides installation instructions without an internal deployment roster."
+  },
+  {
+    "claim": "Applied up to 30% jitter in either direction to the capped exponential backoff before accounting for upstream retry hints.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "relay/relay.py",
+        "line": 551,
+        "quote": "            delay = min(ARGS.backoff_max, ARGS.backoff_base * (1.6 ** (attempt_no - 1)))"
+      },
+      {
+        "file": "relay/relay.py",
+        "line": 552,
+        "quote": "            delay = max(delay * random.uniform(0.7, 1.3), retry_after(resp_headers))"
+      }
+    ],
+    "note": "The relay caps the exponential delay, multiplies it by a random factor from 0.7 to 1.3, then takes the maximum with the upstream hint."
+  },
+  {
+    "claim": "Added separate dashboard counters for upstream 4xx and 5xx responses passed through by the relay.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "dashboard/server.py",
+        "line": 27,
+        "quote": "    counts = Counter(requests=0, retries=0, started=0, exhausted=0, cancelled=0, http_errors=0)"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 69,
+        "quote": "                elif re.fullmatch(r'upstream [45]\\d\\d, passthrough(?: \\([^\\r\\n]*\\))?', detail):"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 70,
+        "quote": "                    category = 'http_errors'"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 86,
+        "quote": "            counts[category] += 1"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 90,
+        "quote": "            events.append({'time': stamp.strftime('%H:%M:%S'), 'kind': category})"
+      }
+    ],
+    "note": "Both status families feed one http_errors counter and the event records retain only a time and category."
+  },
+  {
+    "claim": "Added a regression test verifying that quota errors mentioning overload pass through unchanged after a single upstream call.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_relay.py",
+        "line": 347,
+        "quote": "        payload = event({'type': 'error', 'error': {'code': 'insufficient_quota', 'message': 'overloaded'}})"
+      },
+      {
+        "file": "tests/test_relay.py",
+        "line": 349,
+        "quote": "        relay.ARGS.max_attempts = 3"
+      },
+      {
+        "file": "tests/test_relay.py",
+        "line": 350,
+        "quote": "        self.assertEqual(self.request()[2], payload)"
+      },
+      {
+        "file": "tests/test_relay.py",
+        "line": 351,
+        "quote": "        self.assertEqual(MockUpstream.calls, 1)"
+      }
+    ],
+    "note": "The mock returns an insufficient_quota event containing the word overloaded and the test checks payload equality and one call despite allowing three attempts."
+  },
+  {
+    "claim": "Resolved conflicting retry headers by giving Retry-After precedence over Retry-After-Ms when both specify valid delays.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "relay/relay.py",
+        "line": 134,
+        "quote": "    for key, divisor in ((\"retry-after\", 1), (\"retry-after-ms\", 1000)):"
+      },
+      {
+        "file": "relay/relay.py",
+        "line": 137,
+        "quote": "            delay = float(value) / divisor"
+      },
+      {
+        "file": "relay/relay.py",
+        "line": 144,
+        "quote": "            delays.append(max(0.0, min(delay, 86400.0)))"
+      },
+      {
+        "file": "relay/relay.py",
+        "line": 145,
+        "quote": "    return max(delays)"
+      },
+      {
+        "file": "tests/test_relay.py",
+        "line": 394,
+        "quote": "        self.assertEqual(relay.retry_after({'retry-after': '2', 'Retry-After-Ms': '3500'}), 3.5)"
+      }
+    ],
+    "note": "The parser compares both delays in seconds and the test selects 3500 milliseconds over a two-second Retry-After value."
+  },
+  {
+    "claim": "Reduced weekly support tickets about interrupted Codex sessions by 38% after deploying the relay.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No support ticket history connects a change in ticket volume to the rollout."
+  },
+  {
+    "claim": "Limited the dashboard metrics API to the 50 most recent categorized events per response.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "dashboard/server.py",
+        "line": 90,
+        "quote": "            events.append({'time': stamp.strftime('%H:%M:%S'), 'kind': category})"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 94,
+        "quote": "                      for t, c in buckets.items()], 'events': events[-30:][::-1]}"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 113,
+        "quote": "        if path == '/api/metrics':"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 114,
+        "quote": "            data = json.dumps(metrics(self.server.log_path, self.server.minutes)).encode()"
+      }
+    ],
+    "note": "The metrics function reverses the last 30 events for the API response."
+  },
+  {
+    "claim": "Tracked peak request and tool payload sizes separately by parsing byte counts from relay log entries.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "dashboard/server.py",
+        "line": 18,
+        "quote": "REQUEST = re.compile(r'^\\[(\\d+)\\] POST /[^ ]*responses(?:\\?[^ ]*)? \\((\\d+)B\\)')"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 56,
+        "quote": "            sizes[\"request_bytes_max\"] = max(sizes[\"request_bytes_max\"], int(request[2]))"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 57,
+        "quote": "            tools = re.search(r\"\\btools=(\\d+)B/\\d+\", message)"
+      },
+      {
+        "file": "dashboard/server.py",
+        "line": 59,
+        "quote": "                sizes[\"tools_bytes_max\"] = max(sizes[\"tools_bytes_max\"], int(tools[1]))"
+      },
+      {
+        "file": "tests/test_dashboard.py",
+        "line": 40,
+        "quote": "                '[10] POST /responses (511195B) | tools=299492B/23 PRIVATE',"
+      },
+      {
+        "file": "tests/test_dashboard.py",
+        "line": 49,
+        "quote": "            self.assertEqual(result['sizes'], dict(request_bytes_max=511195, tools_bytes_max=299492))"
+      }
+    ],
+    "note": "The dashboard updates independent byte maxima for requests and tools and a test checks both values."
+  }
+]

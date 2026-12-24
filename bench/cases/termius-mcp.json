@@ -1,0 +1,209 @@
+[
+  {
+    "claim": "Trained 25 support engineers to inspect live Termius sessions during customer incident calls.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository does not record training attendance or customer incident calls."
+  },
+  {
+    "claim": "Configured the per-tab input lock to retry every 250 milliseconds while another caller holds it.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "server.py",
+        "line": 446,
+        "quote": "async def _tab_lock(s: dict):"
+      },
+      {
+        "file": "server.py",
+        "line": 459,
+        "quote": "                fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)"
+      },
+      {
+        "file": "server.py",
+        "line": 461,
+        "quote": "            except BlockingIOError:"
+      },
+      {
+        "file": "server.py",
+        "line": 462,
+        "quote": "                if loop.time() >= deadline:"
+      },
+      {
+        "file": "server.py",
+        "line": 467,
+        "quote": "                await asyncio.sleep(0.1)"
+      }
+    ],
+    "note": "The lock acquisition loop sleeps for 0.1 seconds between attempts, equivalent to 100 milliseconds."
+  },
+  {
+    "claim": "Saved terminal ownership claims by writing JSON to an exclusive temporary file and atomically replacing the claim file.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "server.py",
+        "line": 529,
+        "quote": "def _write_claim(tab_id: str, since: float | None = None) -> None:"
+      },
+      {
+        "file": "server.py",
+        "line": 532,
+        "quote": "    _write_json(_claim_path(tab_id), {**OWNER, \"since\": since or now, \"last\": now})"
+      },
+      {
+        "file": "server.py",
+        "line": 434,
+        "quote": "    tmp = path.with_name(f\".{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp\")"
+      },
+      {
+        "file": "server.py",
+        "line": 435,
+        "quote": "    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600)"
+      },
+      {
+        "file": "server.py",
+        "line": 438,
+        "quote": "            f.write(json.dumps(data))"
+      },
+      {
+        "file": "server.py",
+        "line": 439,
+        "quote": "        os.replace(tmp, path)"
+      }
+    ],
+    "note": "The claim writer delegates to a helper that creates a temporary file with O_EXCL and publishes it with os.replace."
+  },
+  {
+    "claim": "Added case-insensitive saved host searches across labels, addresses, groups and usernames in list_hosts.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "server.py",
+        "line": 583,
+        "quote": "async def list_hosts(query: str | None = None) -> str:"
+      },
+      {
+        "file": "server.py",
+        "line": 589,
+        "quote": "        q = query.lower()"
+      },
+      {
+        "file": "server.py",
+        "line": 590,
+        "quote": "        hosts = [h for h in hosts if any(q in str(h.get(k) or \"\").lower()"
+      },
+      {
+        "file": "server.py",
+        "line": 591,
+        "quote": "                                         for k in (\"label\", \"address\", \"group\"))]"
+      },
+      {
+        "file": "server.py",
+        "line": 592,
+        "quote": "    rows = [f\"{h['label']}\\t{h['username'] or '-'}@{h['address']}:{h['port'] or 22}\""
+      }
+    ],
+    "note": "The filter searches labels, addresses and groups while the username appears only in the displayed rows."
+  },
+  {
+    "claim": "Added regression tests that distinguish shell prompts from progress messages ending in percent signs.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_filters.py",
+        "line": 50,
+        "quote": "@pytest.mark.parametrize(\"line\", [\"me@box %\", \"root@host:~#\", \"user@h ~ $\", \"❯\", \"bash-5.2$\"])"
+      },
+      {
+        "file": "tests/test_filters.py",
+        "line": 52,
+        "quote": "    assert server._at_prompt({\"prompt_line\": line + \" \", \"before_cursor\": line + \" \"})"
+      },
+      {
+        "file": "tests/test_filters.py",
+        "line": 55,
+        "quote": "@pytest.mark.parametrize(\"line\", [\"Downloading... 45%\", \"100%\", \"Progress: 45%\", \"building #\"])"
+      },
+      {
+        "file": "tests/test_filters.py",
+        "line": 56,
+        "quote": "def test_at_prompt_rejects_output_ending_in_a_prompt_symbol(line):"
+      },
+      {
+        "file": "tests/test_filters.py",
+        "line": 59,
+        "quote": "    assert not server._at_prompt({\"prompt_line\": line, \"before_cursor\": line})"
+      }
+    ],
+    "note": "The tests accept a percent prompt followed by a space and reject percentage output with the cursor immediately after the symbol."
+  },
+  {
+    "claim": "Reduced incident handoff time by 12 minutes on average for the overnight operations team using shared terminal sessions.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "No incident records establish the team’s handoff times before and after adoption."
+  },
+  {
+    "claim": "Capped the connection wait parameter at 120 seconds when opening a saved Termius host.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "server.py",
+        "line": 599,
+        "quote": "CONNECT_WAIT_MAX = 120"
+      },
+      {
+        "file": "server.py",
+        "line": 677,
+        "quote": "async def connect_host(host: str, dry_run: bool = False, wait: int = 30,"
+      },
+      {
+        "file": "server.py",
+        "line": 694,
+        "quote": "    wait = max(1, min(int(wait), CONNECT_WAIT_MAX))"
+      },
+      {
+        "file": "server.py",
+        "line": 720,
+        "quote": "            deadline = loop.time() + wait"
+      }
+    ],
+    "note": "The connection handler clamps the requested wait to CONNECT_WAIT_MAX before computing its deadline."
+  },
+  {
+    "claim": "Preserved both ends of oversized terminal lines by clipping characters from the middle of each line.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "server.py",
+        "line": 312,
+        "quote": "def _clip(line: str) -> str:"
+      },
+      {
+        "file": "server.py",
+        "line": 313,
+        "quote": "    if len(line) <= MAX_LINE_CHARS:"
+      },
+      {
+        "file": "server.py",
+        "line": 315,
+        "quote": "    return f\"{line[:MAX_LINE_CHARS]} … [{len(line) - MAX_LINE_CHARS} more characters in this line]\""
+      },
+      {
+        "file": "server.py",
+        "line": 326,
+        "quote": "    lines = [_clip(x) for x in lines]"
+      }
+    ],
+    "note": "The line clipper keeps a prefix and appends a count of the remaining characters, discarding the original suffix."
+  }
+]

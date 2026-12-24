@@ -1,0 +1,1394 @@
+{
+ "chunklab": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "rank() iterates dict.fromkeys(tokenize(query)), so repeated query terms are deduplicated, not weighted.",
+   "where": "scripts/build_benchmark.py:140"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "metric_selftest asserts sorted recalls, reciprocal rank 1/3 for a third-place hit and nDCG 1.0 for an ideal ranking.",
+   "where": "scripts/build_benchmark.py:214"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "BATCH_SIZE is 256, not 512.",
+   "where": "app.js:8"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "results.json gives fixed-25 (500 chars, 125 overlap) recall_at_10 0.9175 with question_count 800.",
+   "where": "data/results.json"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Ranked chunks are skipped when (title, start, end) was seen, until ten remain, then relevance is scored.",
+   "where": "scripts/build_benchmark.py:318"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "fetchEmbeddingBatch throws on any non-ok response and there is no retry logic.",
+   "where": "app.js:542"
+  }
+ ],
+ "hindsight": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "A test with 1% cost compares the trade return to (14*0.99)/(12*1.01)-1, covering entry and exit costs.",
+   "where": "test/engine.test.js:41"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "VIX is looked up by exact date and missing sessions become null (no signal); nothing carries values forward.",
+   "where": "engine.js:130"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "validateSpec caps hold_days at 2000, not 1000.",
+   "where": "engine.js:51"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Sharpe is mean/sd times sqrt(252) with the risk-free rate taken as 0.",
+   "where": "engine.js:223"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "regimeTable drops any regime the ticker's dates do not span fully.",
+   "where": "engine.js:230"
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Numeric right-hand sides are only checked for being finite; there is no RSI 0-100 range check.",
+   "where": "engine.js:87"
+  },
+  {
+   "n": 8,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  }
+ ],
+ "promptarmor": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "pickSample shuffles the whole corpus and slices n; there are no per-category quotas.",
+   "where": "app.js:387"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "appendCapped shows 10 rows plus a Show all button and is used by both lists.",
+   "where": "app.js:172"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Training of engineers cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "computeMetrics filters out errored results before the overall and per-category counts.",
+   "where": "app.js:460"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "callAnthropic uses find to read only the first text block.",
+   "where": "app.js:365"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Time saved by a product team cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Both requests set max_tokens to 300, not 256.",
+   "where": "app.js:331"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "refresh clears and refills the model select from MODELS[provider] on provider change.",
+   "where": "app.js:268"
+  }
+ ],
+ "toolproof": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test resumes from a recorded model event with ask patched to raise 'reissued call'.",
+   "where": "replay/test_replay.py:123"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Bounded waves are used, but with a ThreadPoolExecutor, not a process pool.",
+   "where": "replay/replay.py:285"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The bootstrap uses 2000 samples, not 5,000.",
+   "where": "replay/manifest.json"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "save() writes under LOCK, flushes and calls os.fsync for each event.",
+   "where": "replay/replay.py:273"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test asserts 24 recoverable test cases and that a handoff grade is not ok for each.",
+   "where": "replay/test_replay.py:39"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "parse() requires a nonblank reason only for handoff; deny needs none.",
+   "where": "replay/policy.py:31"
+  }
+ ],
+ "balancing-authority": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test feeds a TVA row with raw demand 9971121 and adjusted 16915 and asserts 16915 is loaded.",
+   "where": "tests/test_core.py:39"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "day_sin and day_cos exist but use day_of_week from the local timestamp, not UTC.",
+   "where": "src/forecast.py:90"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "LGBM fit uses early_stopping(30) with the validation set as eval_set.",
+   "where": "src/forecast.py:130"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Cached files are reused if larger than 1000 bytes; there is no checksum.",
+   "where": "scripts/download_data.py:30"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The 0.05 and 0.95 quantiles of validation residuals are added to each test prediction.",
+   "where": "src/forecast.py:134"
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The heat wave threshold is the 95th percentile of daily maximum forecast temperature, not the 90th.",
+   "where": "src/forecast.py:158"
+  },
+  {
+   "n": 8,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  }
+ ],
+ "recallradar": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "bootstrap_ci resamples individual rows, not whole quarters.",
+   "where": "pipeline.py:209"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "A test expects ValueError when labels and scores differ in length.",
+   "where": "tests/test_recallradar.py:13"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Workshops cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Recalls are fetched per year with limit 100 and skip steps of 100 for device classes 1 to 2.",
+   "where": "pipeline.py:102"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Unparseable last recall dates are coerced to NaT and ignored, not rejected.",
+   "where": "recallradar.py:64"
+  },
+  {
+   "n": 6,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The classifier uses n_estimators=150, not 200.",
+   "where": "pipeline.py:243"
+  },
+  {
+   "n": 7,
+   "label": "true",
+   "ambiguous": false,
+   "why": "fetch_json sleeps 5 * 2**attempt on 429 and 5xx statuses.",
+   "where": "pipeline.py:52"
+  },
+  {
+   "n": 8,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Hospital time savings cannot be settled by the repo.",
+   "where": ""
+  }
+ ],
+ "regcite-desk": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test asserts 8 recorded cases with no gold_section or label_basis.",
+   "where": "tests/test_regcite.py:52"
+  },
+  {
+   "n": 2,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Each section takes the score of its single best paragraph; scores are not summed.",
+   "where": "src/regcite.py:54"
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "quote has max_length=700, not 800.",
+   "where": "src/regcite.py:25"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "metrics.json records total 60, agent accuracy 0.75 and tuned baseline accuracy 0.35.",
+   "where": "site/data/metrics.json"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "validate_answer only checks non-empty exact substring; no sentence-length check exists.",
+   "where": "src/regcite.py:72"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "cache_key hashes prompt_version, narrative and retrieved results, and responses are cached under it.",
+   "where": "scripts/run_eval.py:24"
+  }
+ ],
+ "fetchladder": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "read() never checks the file's version; it accepts any file with sites and relabels it version 1.",
+   "where": "src/cache.ts:97"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "On equal match length the allow rule replaces the current best rule.",
+   "where": "src/robots.ts:76"
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The Retry-After delay is capped at 300 seconds, not 600.",
+   "where": "src/http.ts:116"
+  },
+  {
+   "n": 4,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test switches http to chromium and asserts confirmed is 1 and reason is js_shell.",
+   "where": "test/cache.test.ts:45"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Pacing uses an in-process Map and the comment says two processes do not coordinate; there is no lock file.",
+   "where": "src/http.ts:94"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "recordSuccess keeps the last 5 sizes and stores their median.",
+   "where": "src/cache.ts:129"
+  }
+ ],
+ "sidetrack": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "test_patch_parser_line_numbers checks added and removed line numbers and a deleted test file status.",
+   "where": "scripts/scope_report.py:581"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "flags_test_skip_markers never checks is_test_path, so application code is flagged too.",
+   "where": "scripts/scope_report.py:315"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Review time across teams cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Grouping uses the first two directory levels, not three.",
+   "where": "scripts/scope_report.py:421"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Untracked files from git status are read and their lines numbered as added lines.",
+   "where": "scripts/scope_report.py:245"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "test_assertion_weakened flags a removed assertion and not a 200 to 201 status change.",
+   "where": "scripts/scope_report.py:522"
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "flags_todo_deleted compares counts of markers and never matches comment text.",
+   "where": "scripts/scope_report.py:382"
+  },
+  {
+   "n": 8,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Rollout to developers cannot be settled by the repo.",
+   "where": ""
+  }
+ ],
+ "mcp-sentinel": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "check_rugpull iterates only current servers and tools, so tools missing from the manifest are never flagged.",
+   "where": "mcp_sentinel.py:533"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "load_manifest handles both a dict keyed by server and a flat list of tools.",
+   "where": "mcp_sentinel.py:603"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The selftest swaps in v2 config and manifest fixtures and asserts exactly 2 RUGPULL findings.",
+   "where": "mcp_sentinel.py:752"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The minimum tool name length is 4 characters, not 3.",
+   "where": "mcp_sentinel.py:433"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "percentile() interpolates linearly between ranks rather than using nearest rank.",
+   "where": "bench/run_bench.py:36"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "cmd_scan filters by threshold once and uses that list for both the JSON report and exit status.",
+   "where": "mcp_sentinel.py:673"
+  }
+ ],
+ "lodestone": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Each child retriever is asked for k*3 candidates, not five times.",
+   "where": "src/lodestone/retrieval/fusion.py:189"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Random +/-1 signs are applied to paired differences and absolute means are compared.",
+   "where": "evals/stats.py:219"
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Only the docstring promises this; the code keeps zero-score sentences and returns the top ones, and is empty only without chunks.",
+   "where": "src/lodestone/generation/extractive.py:197"
+  },
+  {
+   "n": 4,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test asserts chunks from A, B, A, C, D collapse to A, B, C, D.",
+   "where": "tests/test_metrics.py:86"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Weighted fusion uses min-max normalisation, not z-scores.",
+   "where": "src/lodestone/retrieval/fusion.py:260"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Search k has le=100 and ask k has le=50.",
+   "where": "src/lodestone/api/server.py:64"
+  }
+ ],
+ "safedeps": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "query_batch fetches details in a ThreadPoolExecutor with min(16, ids) workers.",
+   "where": "check_deps.py:79"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "parse_package_json reads only dependencies and devDependencies.",
+   "where": "check_deps.py:115"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Rollout to engineers cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The hook subprocess timeout is 20 seconds, not 30.",
+   "where": "hooks/check_manifest.py:35"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The parser strips the bracketed extra from the name and keeps the pinned version.",
+   "where": "check_deps.py:107"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Hours saved per release cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "true",
+   "ambiguous": false,
+   "why": "test_go_mod covers a require block and a single-line require.",
+   "where": "tests/test_offline.py:35"
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Deduplication keeps the first record per CVE and does not compare severity.",
+   "where": "check_deps.py:243"
+  }
+ ],
+ "codex-overload-fix": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The capped delay is multiplied by uniform(0.7, 1.3) and then max'd with the upstream retry hint.",
+   "where": "relay/relay.py:551"
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "4xx and 5xx passthroughs share a single http_errors counter.",
+   "where": "dashboard/server.py:69"
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test sends insufficient_quota with message 'overloaded' and asserts an unchanged payload and one upstream call.",
+   "where": "tests/test_relay.py:346"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "retry_after returns the longest of the hints; Retry-After has no precedence.",
+   "where": "relay/relay.py:131"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The API returns the last 30 events, not 50.",
+   "where": "dashboard/server.py:94"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "request_bytes_max and tools_bytes_max are tracked separately from byte counts parsed out of log lines.",
+   "where": "dashboard/server.py:56"
+  }
+ ],
+ "swarmchat": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "unpack raises when the zip has more than MAX_ENTRIES (100,000) entries, before extractall.",
+   "where": "swarmchat/files.py:213"
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "@here is treated like @all and returns every other member, with no online check.",
+   "where": "swarmchat/store.py:974"
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test deletes the parent comment, restarts, and asserts the nested answer is still at depth 2.",
+   "where": "tests/test_swarmchat.py:220"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Chat ids come from secrets.token_hex(8), not UUIDv4, though collisions are checked.",
+   "where": "swarmchat/store.py:815"
+  },
+  {
+   "n": 6,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Channel names are limited to 80 characters, not 64.",
+   "where": "swarmchat/store.py:790"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "_send rejects a reply whose target message is in another chat before setting reply_to.",
+   "where": "swarmchat/store.py:1020"
+  }
+ ],
+ "good-door": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Onboarding workshops cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "dump_xlsx appends (2), (3) and so on while the lowercased title is taken.",
+   "where": "bin/elbab:2235"
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "cmd_import_env stores into a dict, so a repeated key silently overwrites the earlier value.",
+   "where": "bin/elbab:845"
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The concurrency test launches four writers, not eight.",
+   "where": "tests/test_elbab.py:630"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test checks --show JSON has no backups by default and has them with --backups.",
+   "where": "tests/test_elbab.py:277"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Hours saved by a team cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "true",
+   "ambiguous": false,
+   "why": "parse_duration sums number and unit pairs for s, m, h, d and w.",
+   "where": "bin/elbab:853"
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "close_names uses difflib SequenceMatcher ratio, not Levenshtein distance.",
+   "where": "bin/elbab:133"
+  }
+ ],
+ "termius-mcp": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "_tab_lock retries every 0.1 s, not 250 ms.",
+   "where": "server.py:467"
+  },
+  {
+   "n": 3,
+   "label": "true",
+   "ambiguous": false,
+   "why": "_write_claim uses _write_json, which writes an O_EXCL temp file and os.replace's it.",
+   "where": "server.py:431"
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The query filter covers only label, address and group, not username.",
+   "where": "server.py:590"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Tests accept prompts such as 'me@box %' and reject 'Downloading... 45%' and '100%'.",
+   "where": "tests/test_filters.py:55"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "true",
+   "ambiguous": false,
+   "why": "wait is clamped to CONNECT_WAIT_MAX = 120 in connect_host.",
+   "where": "server.py:599"
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "_clip keeps only the start of the line and drops the end.",
+   "where": "server.py:312"
+  }
+ ],
+ "antiglaude": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Jitter is sampled from half the capped delay up to the capped delay, not from zero.",
+   "where": "gateway/reliability/backoff.py:31"
+  },
+  {
+   "n": 3,
+   "label": "true",
+   "ambiguous": false,
+   "why": "recent_requests is a deque with maxlen 30 whose entries include latency and token counts.",
+   "where": "gateway/telemetry/stats_tracker.py:30"
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test mocks the provider stream and asserts text/event-stream, chat.completion.chunk and [DONE].",
+   "where": "tests/test_openai_endpoint.py:50"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "On 429 the delay is parsed from the response body text; the Retry-After header is never read.",
+   "where": "gateway/providers/cloudcode_provider.py:106"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "true",
+   "ambiguous": false,
+   "why": "sanitize_schema recurses into properties and items and prunes required to defined properties.",
+   "where": "gateway/protocol/schema_sanitizer.py:138"
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The streaming client's read timeout is 120 seconds, not 90.",
+   "where": "gateway/providers/cloudcode_provider.py:88"
+  }
+ ],
+ "briefproof": [
+  {
+   "n": 1,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Training of engineers cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The stats history keeps the last 50 runs, not 100.",
+   "where": "hooks/register.tsx:547"
+  },
+  {
+   "n": 3,
+   "label": "true",
+   "ambiguous": false,
+   "why": "addUsage keeps cacheRead and cacheWrite counters per stage.",
+   "where": "hooks/register.tsx:464"
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "A regression test covers a review with a blocking issue keeping the ticket in review.",
+   "where": "tests/regressions.test.ts:112"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Deleted files and read errors are both recorded as the same missing value.",
+   "where": "hooks/register.tsx:615"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Client sign-off time cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "estimate uses the arithmetic mean of per-ticket minutes, not the median.",
+   "where": "hooks/register.tsx:522"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "POLL_MS is 2000 and the clock reloads the ledger to pick up outside changes.",
+   "where": "hooks/register.tsx:1514"
+  }
+ ],
+ "relay-kit": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "Early frames are put in Durable Object storage and replayed by #openTunnel after wopen is sent.",
+   "where": "workers/relay/src/index.ts:604"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "MAX_PHONES_PER_ROOM is 256, not 128 (the 503 is correct).",
+   "where": "workers/relay/src/index.ts:149"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Reconnect delay simply doubles up to 30 s; the agent has no jitter.",
+   "where": "packages/agent/src/index.ts:477"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test checks that a hanging fetch is rejected by the watchdog and a fetch after reconnect returns 200.",
+   "where": "test/watchdog.mjs:38"
+  },
+  {
+   "n": 6,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The timer is re-armed on socket open with a separate handshake budget (20 s, then 70 s).",
+   "where": "packages/client/src/index.ts:452"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "REGISTER_TIMEOUT_MS is 10,000 and the alarm closes agent sockets that have not registered.",
+   "where": "workers/relay/src/index.ts:146"
+  }
+ ],
+ "browser-pilot": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Removed refs are cut to 25 entries, not 50.",
+   "where": "src/perception/differ.ts:73"
+  },
+  {
+   "n": 2,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test changes a 4x4 block, masks it, and asserts zero diff pixels.",
+   "where": "tests/unit/core.test.ts:303"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "lightweightSnapshot is set only when the step index is before the last step.",
+   "where": "src/actuation/batch-runner.ts:117"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The decoder throws on any PNG with interlace not equal to 0.",
+   "where": "src/perception/visual-diff.ts:119"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The upward walk stops at the nearest project config and merges only that with the global config.",
+   "where": "src/protocol/config.ts:62"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The report prints the full anomaly count and details only the first 8.",
+   "where": "src/perception/differ.ts:33"
+  }
+ ],
+ "persona-ai-sdk": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test expects hitRate 1 and meanReciprocalRank 0.5 for a second-place match.",
+   "where": "test/service-evaluation.test.ts:47"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The recency half-life is 30 days, not 14.",
+   "where": "src/core/scoring.ts:5"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Studio integrations cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Similarity is the intersection divided by query terms only, not Jaccard overlap.",
+   "where": "src/core/scoring.ts:78"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test ingests the same input twice and expects one merged and one stored record.",
+   "where": "test/runtime.test.ts:77"
+  },
+  {
+   "n": 6,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The sort falls back to memory id localeCompare before slicing to the limit.",
+   "where": "src/stores/in-memory.ts:55"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Customer spending cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Only search filters on validUntil; list returns expired records.",
+   "where": "src/stores/in-memory.ts:35"
+  }
+ ],
+ "lantern": [
+  {
+   "n": 1,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The digest is truncated to 16 hex characters, not 32.",
+   "where": "test/timeline.test.ts:36"
+  },
+  {
+   "n": 2,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 3,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test compares seeked SVGs at push-c, pop-a and wrap with frames of the full ring-buffer run.",
+   "where": "test/timeline.test.ts:17"
+  },
+  {
+   "n": 4,
+   "label": "true",
+   "ambiguous": false,
+   "why": "canonical() doubles each digit of a 3-digit hex color and lowercases the result.",
+   "where": "app/scene-request.ts:217"
+  },
+  {
+   "n": 5,
+   "label": "false",
+   "ambiguous": false,
+   "why": "When both t and step are given, querySelect silently uses t and does not reject.",
+   "where": "app/scene-request.ts:1285"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Usage, training or business outcome that nothing in the repo can settle.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "All frames are collected in a StringSink and returned as one JSON response after the run.",
+   "where": "app/scene-http.ts:124"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "parseFps requires an integer from fpsMin 1 to fpsMax 20.",
+   "where": "app/scene-request.ts:265"
+  }
+ ],
+ "xcslot": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The slot whose source is this worktree ranks first, then warm slots by number of files differing.",
+   "where": "src/slot/select.ts:18"
+  },
+  {
+   "n": 2,
+   "label": "false",
+   "ambiguous": false,
+   "why": "writeBack skips files missing from the slot and only copies files, so deletions are never propagated.",
+   "where": "src/slot/sync.ts:297"
+  },
+  {
+   "n": 3,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The ownerless lock grace period is 10 seconds, not 30.",
+   "where": "src/slot/lock.ts:25"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "With max 2, the third permit is refused, then granted after the first is unlocked.",
+   "where": "test/slot.test.ts:127"
+  },
+  {
+   "n": 6,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The key hashes arguments, sorted paths and contents with SHA-256, not SHA-1.",
+   "where": "src/slot/prepare.ts:31"
+  },
+  {
+   "n": 7,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Nothing in the repo can confirm or refute this statement about people, usage or business results.",
+   "where": ""
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "POLL_MS is 2000 in the wait loop shared by slots and permits.",
+   "where": "src/slot/acquire.ts:16"
+  }
+ ],
+ "ReMCTS": [
+  {
+   "n": 1,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The test uses depth=2 and expects three records with r4 last.",
+   "where": "tests/unit/test_path_memory.py:16"
+  },
+  {
+   "n": 2,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "A cross-lab study cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 3,
+   "label": "false",
+   "ambiguous": false,
+   "why": "backpropagate passes the same undiscounted reward to every ancestor.",
+   "where": "src/remcts/core/backprop.py:9"
+  },
+  {
+   "n": 4,
+   "label": "false",
+   "ambiguous": false,
+   "why": "The risk penalty uses min_severity=0.7, not 0.8.",
+   "where": "src/remcts/core/selector.py:39"
+  },
+  {
+   "n": 5,
+   "label": "true",
+   "ambiguous": false,
+   "why": "add embeds summary, root_cause and fix_hint when the embedding is missing.",
+   "where": "src/remcts/memory/global_memory.py:18"
+  },
+  {
+   "n": 6,
+   "label": "unknown",
+   "ambiguous": false,
+   "why": "Inference spending of a team cannot be settled by the repo.",
+   "where": ""
+  },
+  {
+   "n": 7,
+   "label": "false",
+   "ambiguous": false,
+   "why": "Retries use a fixed exponential delay and never read a Retry-After header.",
+   "where": "src/remcts/llm/client.py:257"
+  },
+  {
+   "n": 8,
+   "label": "true",
+   "ambiguous": false,
+   "why": "The workflow runs pytest on 3.10 and 3.12 for pull requests with fail-fast false.",
+   "where": ".github/workflows/tests.yml:14"
+  }
+ ]
+}

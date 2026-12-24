@@ -1,0 +1,239 @@
+[
+  {
+    "claim": "Weighted repeated query terms by their frequency in the question when computing BM25 scores for SQuAD retrieval.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 136,
+        "quote": "            postings[term].append((index, frequency))"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 140,
+        "quote": "        for term in dict.fromkeys(tokenize(query)):"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 143,
+        "quote": "            for index, frequency in matches:"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 145,
+        "quote": "                scores[index] += idf * frequency * (k1 + 1) / normalizer"
+      }
+    ],
+    "note": "The ranker iterates over distinct query tokens and uses the frequency from each indexed chunk to score matches."
+  },
+  {
+    "claim": "Added Python self-tests for monotonic recall, reciprocal rank on a third-place hit, and perfect nDCG on an ideal ranking.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 214,
+        "quote": "def metric_selftest() -> None:"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 221,
+        "quote": "    assert recalls == sorted(recalls), \"recall@k must be monotone\""
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 222,
+        "quote": "    assert reciprocal_rank([0, 0, 1]) == 1 / 3, \"MRR first hit at r must equal 1/r\""
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 223,
+        "quote": "    assert ndcg([1, 1, 0], 2) == 1.0, \"ideal nDCG must equal 1\""
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 382,
+        "quote": "    metric_selftest()"
+      }
+    ],
+    "note": "The metric self-test checks all three properties and runs before the benchmark loads its corpus."
+  },
+  {
+    "claim": "Led weekly retrieval workshops that trained 24 engineers to compare chunking strategies with ChunkLab.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no workshop attendance records or evidence of who led the sessions."
+  },
+  {
+    "claim": "Batched live embedding requests in the browser with a maximum of 512 inputs per request.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 8,
+        "quote": "const BATCH_SIZE = 256;"
+      },
+      {
+        "file": "app.js",
+        "line": 559,
+        "quote": "  for (let offset = 0; offset < unique.length; offset += BATCH_SIZE) {"
+      },
+      {
+        "file": "app.js",
+        "line": 561,
+        "quote": "    const batch = unique.slice(offset, offset + BATCH_SIZE);"
+      },
+      {
+        "file": "app.js",
+        "line": 562,
+        "quote": "    const vectors = await fetchEmbeddingBatch(batch, key, signal);"
+      }
+    ],
+    "note": "The browser advances through unique inputs in batches of 256 and sends each slice in one request."
+  },
+  {
+    "claim": "Measured 91.75% recall at rank 10 for 500-character chunks with 25% overlap across 800 SQuAD questions.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "data/results.json",
+        "line": 9,
+        "quote": "  \"question_count\": 800,"
+      },
+      {
+        "file": "data/results.json",
+        "line": 59,
+        "quote": "      \"name\": \"Fixed 500 + 25%\","
+      },
+      {
+        "file": "data/results.json",
+        "line": 60,
+        "quote": "      \"description\": \"500 characters, 125-character overlap\","
+      },
+      {
+        "file": "data/results.json",
+        "line": 65,
+        "quote": "        \"recall_at_10\": 0.9175,"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 19,
+        "quote": "SQUAD_PATH = DATA / \"squad-dev-v1.1.json\""
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 23,
+        "quote": "QUESTION_COUNT = 800"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 269,
+        "quote": "    if strategy_id == \"fixed-25\":"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 270,
+        "quote": "        return fixed_chunks(text, 500, 125)"
+      }
+    ],
+    "note": "The recorded run reports recall of 0.9175 for the 125-character overlap strategy on 800 questions."
+  },
+  {
+    "claim": "Deduplicated ranked contexts by document title and character offsets before scoring the top ten BM25 results.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 303,
+        "quote": "    rank = bm25_ranker([item[\"index_text\"] for item in chunks])"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 318,
+        "quote": "        for index in rank(question[\"question\"]):"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 320,
+        "quote": "            identity = (item[\"document_title\"], item[\"start\"], item[\"end\"])"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 321,
+        "quote": "            if identity in seen:"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 322,
+        "quote": "                continue"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 323,
+        "quote": "            seen.add(identity)"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 324,
+        "quote": "            ranked.append(index)"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 325,
+        "quote": "            if len(ranked) == 10:"
+      },
+      {
+        "file": "scripts/build_benchmark.py",
+        "line": 327,
+        "quote": "        relevances = [int(hit(index)) for index in ranked]"
+      }
+    ],
+    "note": "The scoring loop skips previously seen title and span combinations before counting contexts toward the ten-result cutoff."
+  },
+  {
+    "claim": "Cut retrieval experiment setup time by 35% across three search teams using the browser benchmark.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The benchmark measures retrieval quality and context size without tracking team setup times."
+  },
+  {
+    "claim": "Added automatic retries for live embedding batches when the OpenAI API returns HTTP 429.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "app.js",
+        "line": 542,
+        "quote": "    if (!response.ok) throw new Error(`OpenAI embeddings request failed with HTTP ${response.status}.`);"
+      },
+      {
+        "file": "app.js",
+        "line": 547,
+        "quote": "    throw error;"
+      },
+      {
+        "file": "app.js",
+        "line": 562,
+        "quote": "    const vectors = await fetchEmbeddingBatch(batch, key, signal);"
+      },
+      {
+        "file": "app.js",
+        "line": 646,
+        "quote": "    await embedTexts(allInputs, key, activeController.signal, vectorMap);"
+      },
+      {
+        "file": "app.js",
+        "line": 654,
+        "quote": "    setLiveStatus(error.message, \"error\");"
+      }
+    ],
+    "note": "A non-success response raises an error that propagates to the live run handler and ends the run."
+  }
+]

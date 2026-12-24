@@ -1,0 +1,199 @@
+[
+  {
+    "claim": "Trained 24 engineers to use Briefproof for acceptance reviews of existing projects against customer briefs.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The training sessions and participant count require external records."
+  },
+  {
+    "claim": "Capped the persistent statistics history at the 100 most recent runs to bound local storage use.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "hooks/register.tsx",
+        "line": 532,
+        "quote": "  return home ? `${home}/.briefproof/stats.json` : null"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 545,
+        "quote": "  const mine = statOf(s)"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 547,
+        "quote": "  st.runs = [...st.runs.filter(r => !(mine.dir && r.dir === mine.dir)), mine].slice(-50)"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 548,
+        "quote": "  await $.fs.write(path, `${JSON.stringify(st, null, 2)}\\n`)"
+      }
+    ],
+    "note": "The statistics writer retains the last 50 entries after replacing any prior entry for the same run directory."
+  },
+  {
+    "claim": "Tracked token usage by workflow stage with separate counters for cache reads and cache writes.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "hooks/register.tsx",
+        "line": 469,
+        "quote": "    [stage]: {"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 471,
+        "quote": "      input: prev.input + (u.input_tokens || 0),"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 472,
+        "quote": "      output: prev.output + (u.output_tokens || 0),"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 473,
+        "quote": "      cacheRead: prev.cacheRead + (u.cache_read_input_tokens || 0),"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 474,
+        "quote": "      cacheWrite: prev.cacheWrite + (u.cache_creation_input_tokens || 0),"
+      }
+    ],
+    "note": "Each stage accumulates cache read and creation tokens separately from input and output tokens."
+  },
+  {
+    "claim": "Added a regression test verifying that a ticket stays in review when the reviewer reports a blocking issue.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/regressions.test.ts",
+        "line": 124,
+        "quote": "  expect(w.ledger().tickets[0].status).toBe('review')"
+      },
+      {
+        "file": "tests/regressions.test.ts",
+        "line": 125,
+        "quote": "  answer = 'BLOCKING:\\n- the executor reported DONE, but slots overlap at midnight\\nLATER: none'"
+      },
+      {
+        "file": "tests/regressions.test.ts",
+        "line": 126,
+        "quote": "  await $.tool.call({ tool: 'Agent', description: 'Review T01', prompt: 'Review of T01 Time slots. You are reviewing it in /p …' })"
+      },
+      {
+        "file": "tests/regressions.test.ts",
+        "line": 127,
+        "quote": "  expect(w.ledger().tickets[0].status).toBe('review')"
+      }
+    ],
+    "note": "The test checks the review status both before and after a blocking verdict about overlapping time slots."
+  },
+  {
+    "claim": "Added distinct tracking for deleted evidence files and file read errors when checking completed runs for stale requirements.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "hooks/register.tsx",
+        "line": 615,
+        "quote": "    try { files[f] = (await $.fs.exists(path)) ? hashText(await $.fs.read(path)) : 'missing' } catch { files[f] = 'missing' }"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 624,
+        "quote": "  const changed = Object.keys(s.proof.files).filter(f => f in watch.reqsOf && s.proof!.files[f] !== (now.files[f] ?? 'missing'))"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 630,
+        "quote": "  if (!s || s.stage !== 'done' || !s.proof) return null"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 632,
+        "quote": "  const d = driftOf(s, await hashEvidence($, s, bases), bases)"
+      }
+    ],
+    "note": "Both a missing file and a failed read produce the same missing marker in the evidence snapshot."
+  },
+  {
+    "claim": "Cut median client sign-off time from five days to three by introducing requirement-level acceptance reports.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The examples contain no before-and-after measurements of client approval times."
+  },
+  {
+    "claim": "Estimated build time per ticket using the median of historical per-ticket durations to reduce sensitivity to outliers.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "hooks/register.tsx",
+        "line": 522,
+        "quote": "  const avg = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 525,
+        "quote": "  const perTicketMin = avg(runs.map(r => (r.minutes.build ?? 0) / r.tickets))"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 527,
+        "quote": "  return { tokens: Math.round(fixedTok + perTicketTok * tickets), minutes: Math.round(fixedMin + perTicketMin * tickets), basis: `your last ${runs.length} run${runs.length > 1 ? 's' : ''}` }"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1947,
+        "quote": "            const est = estimate(tickets.length, statsNow)"
+      }
+    ],
+    "note": "The estimator computes the arithmetic mean of build minutes per ticket across eligible runs."
+  },
+  {
+    "claim": "Implemented a two-second polling interval to detect external changes to the active run ledger.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "hooks/register.tsx",
+        "line": 21,
+        "quote": "const POLL_MS = 2000"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1514,
+        "quote": "    $.clock.every(POLL_MS, () => {"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1518,
+        "quote": "          s = await loadFile($)"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1522,
+        "quote": "        const stamp = s?.updatedAt ?? 0"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1523,
+        "quote": "        if (stamp === lastStamp) return"
+      },
+      {
+        "file": "hooks/register.tsx",
+        "line": 1525,
+        "quote": "        await publish($, s)"
+      }
+    ],
+    "note": "The poll reads the ledger every 2,000 milliseconds and republishes it when the update timestamp changes."
+  }
+]

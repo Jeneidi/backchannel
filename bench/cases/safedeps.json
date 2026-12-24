@@ -1,0 +1,214 @@
+[
+  {
+    "claim": "Parallelized OSV advisory detail requests with a pool of up to 16 threads per batch.",
+    "label": "true",
+    "type": "number",
+    "proof": [
+      {
+        "file": "check_deps.py",
+        "line": 74,
+        "quote": "    ids_needed = {v[\"id\"] for r in results for v in r.get(\"vulns\", [])}"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 79,
+        "quote": "        with ThreadPoolExecutor(max_workers=min(16, len(ids_needed))) as pool:"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 80,
+        "quote": "            futures = {pool.submit(_get, OSV_VULN_URL.format(vid)): vid for vid in ids_needed}"
+      }
+    ],
+    "note": "The worker count is the smaller of 16 and the number of unique advisory IDs."
+  },
+  {
+    "claim": "Extended package.json scanning to include packages declared exclusively in peerDependencies alongside production and development dependencies.",
+    "label": "false",
+    "type": "coverage",
+    "proof": [
+      {
+        "file": "check_deps.py",
+        "line": 112,
+        "quote": "def parse_package_json(text):"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 115,
+        "quote": "    for section in (\"dependencies\", \"devDependencies\"):"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 116,
+        "quote": "        for name, spec in data.get(section, {}).items():"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 119,
+        "quote": "                deps.append((\"npm\", name, version))"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 120,
+        "quote": "    return deps"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 158,
+        "quote": "    \"package.json\": parse_package_json,"
+      }
+    ],
+    "note": "The registered parser iterates only over dependencies and devDependencies, skipping peer-only entries."
+  },
+  {
+    "claim": "Rolled out safedeps to 35 engineers across four product teams during an internal dependency hygiene initiative.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The repository contains no internal deployment roster or adoption records."
+  },
+  {
+    "claim": "Set a 30-second timeout on the manifest hook’s checker subprocess to bound delays during dependency edits.",
+    "label": "false",
+    "type": "number",
+    "proof": [
+      {
+        "file": "hooks/check_manifest.py",
+        "line": 33,
+        "quote": "        proc = subprocess.run("
+      },
+      {
+        "file": "hooks/check_manifest.py",
+        "line": 34,
+        "quote": "            [\"python3\", str(script), file_path],"
+      },
+      {
+        "file": "hooks/check_manifest.py",
+        "line": 35,
+        "quote": "            capture_output=True, text=True, timeout=20,"
+      },
+      {
+        "file": "hooks/check_manifest.py",
+        "line": 37,
+        "quote": "    except (subprocess.TimeoutExpired, OSError):"
+      },
+      {
+        "file": "hooks/check_manifest.py",
+        "line": 38,
+        "quote": "        return 0  # ponytail: best-effort -- never block the edit over a network hiccup"
+      }
+    ],
+    "note": "The hook passes a 20-second timeout to the checker subprocess."
+  },
+  {
+    "claim": "Normalized Python requirements pinned with a single extra by removing the extra and retaining the version for PyPI lookups.",
+    "label": "true",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "check_deps.py",
+        "line": 105,
+        "quote": "        m = re.match(r\"^([A-Za-z0-9_.\\-\\[\\]]+)\\s*==\\s*([A-Za-z0-9_.\\-+]+)\", line)"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 107,
+        "quote": "            name = m.group(1).split(\"[\")[0]  # drop extras like requests[security]"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 108,
+        "quote": "            deps.append((\"PyPI\", name, m.group(2)))"
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 14,
+        "quote": "    text = \"flask==2.3.0\\n# comment\\ndjango==3.2.0\\nrequests[security]==2.31.0\\n-e .\\n\""
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 15,
+        "quote": "    assert cd.parse_requirements_txt(text) == ["
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 18,
+        "quote": "        (\"PyPI\", \"requests\", \"2.31.0\"),"
+      }
+    ],
+    "note": "The parser splits the name at the opening bracket and preserves the captured version, as the requests fixture demonstrates."
+  },
+  {
+    "claim": "Saved maintainers six hours per release by automating advisory lookups during dependency reviews.",
+    "label": "unknown",
+    "type": "outside",
+    "proof": [],
+    "note": "The included benchmarks do not measure how long maintainers spent reviewing releases."
+  },
+  {
+    "claim": "Added an offline test covering both grouped and single-line require directives in Go module manifests.",
+    "label": "true",
+    "type": "testing",
+    "proof": [
+      {
+        "file": "tests/test_offline.py",
+        "line": 35,
+        "quote": "def test_go_mod():"
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 38,
+        "quote": "        \"require (\\n\\tgithub.com/gin-gonic/gin v1.7.0\\n)\\n\\n\""
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 39,
+        "quote": "        \"require github.com/sirupsen/logrus v1.8.1\\n\""
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 41,
+        "quote": "    assert cd.parse_go_mod(text) == ["
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 42,
+        "quote": "        (\"Go\", \"github.com/gin-gonic/gin\", \"v1.7.0\"),"
+      },
+      {
+        "file": "tests/test_offline.py",
+        "line": 43,
+        "quote": "        (\"Go\", \"github.com/sirupsen/logrus\", \"v1.8.1\"),"
+      }
+    ],
+    "note": "The offline suite checks both directive forms in one fixture and asserts the two parsed module versions."
+  },
+  {
+    "claim": "Consolidated duplicate CVE entries in dependency reports by selecting the advisory with the highest severity for each CVE.",
+    "label": "false",
+    "type": "mechanism",
+    "proof": [
+      {
+        "file": "check_deps.py",
+        "line": 237,
+        "quote": "    cve_id = lambda v: next((a for a in v.get(\"aliases\", []) if a.startswith(\"CVE-\")), v[\"id\"])"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 243,
+        "quote": "    deduped = list({cve_id(v): v for v in reversed(vulns)}.values())"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 246,
+        "quote": "    for v in deduped:"
+      },
+      {
+        "file": "check_deps.py",
+        "line": 250,
+        "quote": "        lines.append(f\"  - {cve_id(v)} [{_severity(v)}] {summary}\")"
+      }
+    ],
+    "note": "The dictionary keeps the first input record for each key because it processes records in reverse order without comparing severities."
+  }
+]
