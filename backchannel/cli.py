@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -17,6 +18,7 @@ from .repo import Repo, RepoError
 
 
 def main(argv: list[str] | None = None) -> int:
+    os.umask(0o077)  # run folders hold resumes: owner only
     ap = argparse.ArgumentParser(prog="backchannel", description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("review", help="check one resume against one posting")
