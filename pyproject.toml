@@ -23,6 +23,7 @@ packages = ["backchannel", "ats"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 
 [tool.setuptools.package-data]
 backchannel = ["profiles.json"]
