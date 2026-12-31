@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 22,
+      "required": 22,
+      "preferred": 0,
+      "lift": 0.742
+    },
+    "student": {
+      "companies": 20,
+      "required": 17,
+      "preferred": 3,
+      "lift": 0.907
+    }
+  },
+  {
+    "name": "PyTorch",
+    "experienced": {
+      "companies": 17,
+      "required": 16,
+      "preferred": 1,
+      "lift": 3.429
+    },
+    "student": {
+      "companies": 15,
+      "required": 14,
+      "preferred": 1,
+      "lift": 4.063
+    }
+  },
+  {
+    "name": "JAX",
+    "experienced": {
+      "companies": 12,
+      "required": 12,
+      "preferred": 0,
+      "lift": 11.556
+    },
+    "student": {
+      "companies": 8,
+      "required": 7,
+      "preferred": 1,
+      "lift": 8.0
+    }
+  },
+  {
+    "name": "TensorFlow",
+    "experienced": {
+      "companies": 7,
+      "required": 7,
+      "preferred": 0,
+      "lift": 2.286
+    },
+    "student": {
+      "companies": 6,
+      "required": 6,
+      "preferred": 0,
+      "lift": 2.263
+    }
+  },
+  {
+    "name": "CUDA",
+    "experienced": {
+      "companies": 7,
+      "required": 4,
+      "preferred": 3,
+      "lift": 6.4
+    },
+    "student": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 4.571
+    }
+  },
+  {
+    "name": "NumPy",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 1.143
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 0.97
+    }
+  },
+  {
+    "name": "Hugging Face",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 1.6
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 5.333
+    }
+  },
+  {
+    "name": "LaTeX",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 8.0
+    },
+    "student": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 10.667
+    }
+  },
+  {
+    "name": "C++",
+    "experienced": {
+      "companies": 9,
+      "required": 8,
+      "preferred": 1,
+      "lift": 1.818
+    },
+    "student": {
+      "companies": 7,
+      "required": 7,
+      "preferred": 0,
+      "lift": 2.844
+    }
+  },
+  {
+    "name": "Linux",
+    "experienced": {
+      "companies": 3,
+      "required": 3,
+      "preferred": 0,
+      "lift": 1.032
+    },
+    "student": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 0.889
+    }
+  }
+]

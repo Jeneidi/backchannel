@@ -1,0 +1,1510 @@
+{
+  "models": {
+    "gpt-6-luna": 0.20733895000000002,
+    "gpt-6.1-terra": 2.6098824,
+    "gpt-6.3-astra": 1.4508,
+    "claude-opus-5-6": 0.9215108
+  },
+  "total": 5.18953215,
+  "calls": [
+    {
+      "name": "namesL0v0",
+      "m": "L",
+      "cost": 0,
+      "pending": false,
+      "error": "400"
+    },
+    {
+      "name": "namesL0r0",
+      "m": "L",
+      "cost": 0.0049719000000000005,
+      "pending": false,
+      "usage": {
+        "input_tokens": 44564,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesL2r0",
+      "m": "L",
+      "cost": 0.0051964,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46809,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesL4r0",
+      "m": "L",
+      "cost": 0.005169600000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46541,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesL1r0",
+      "m": "L",
+      "cost": 0.0053287,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48132,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesL3r0",
+      "m": "L",
+      "cost": 0.0050916,
+      "pending": false,
+      "usage": {
+        "input_tokens": 45761,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesT0r0",
+      "m": "T",
+      "cost": 0.053662,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48507,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "library0",
+      "m": "L",
+      "cost": 0.0030681000000000003,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24771,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1182,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "library1",
+      "m": "L",
+      "cost": 0.00306,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24770,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1166,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesT1r0",
+      "m": "T",
+      "cost": 0.05723,
+      "pending": false,
+      "usage": {
+        "input_tokens": 52075,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesT2r0",
+      "m": "T",
+      "cost": 0.055911,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50756,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesT3r0",
+      "m": "T",
+      "cost": 0.054865,
+      "pending": false,
+      "usage": {
+        "input_tokens": 49710,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "namesT4r0",
+      "m": "T",
+      "cost": 0.055643,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50488,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleL0r0",
+      "m": "L",
+      "cost": 0.0050908,
+      "pending": false,
+      "usage": {
+        "input_tokens": 44573,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1267,
+        "reasoning_output_tokens": 234
+      }
+    },
+    {
+      "name": "library2",
+      "m": "L",
+      "cost": 0.0030704,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24769,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1187,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "library3",
+      "m": "L",
+      "cost": 0.0030437000000000003,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24772,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1133,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleL1r0",
+      "m": "L",
+      "cost": 0.0053298,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48143,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleL2r0",
+      "m": "L",
+      "cost": 0.0051976999999999995,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46822,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleL3r0",
+      "m": "L",
+      "cost": 0.0050926999999999995,
+      "pending": false,
+      "usage": {
+        "input_tokens": 45772,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleL4r0",
+      "m": "L",
+      "cost": 0.005170699999999999,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46552,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleT0r0",
+      "m": "T",
+      "cost": 0.053673,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48518,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "library4",
+      "m": "L",
+      "cost": 0.0030938000000000003,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24778,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1232,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "library5",
+      "m": "L",
+      "cost": 0.0030288000000000003,
+      "pending": false,
+      "usage": {
+        "input_tokens": 24773,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1103,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleT1r0",
+      "m": "T",
+      "cost": 0.057245,
+      "pending": false,
+      "usage": {
+        "input_tokens": 52090,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleT2r0",
+      "m": "T",
+      "cost": 0.05592,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50765,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleT3r0",
+      "m": "T",
+      "cost": 0.054872,
+      "pending": false,
+      "usage": {
+        "input_tokens": 49717,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "titleT4r0",
+      "m": "T",
+      "cost": 0.036072400000000004,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50495,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdL0r0",
+      "m": "L",
+      "cost": 0.004973,
+      "pending": false,
+      "usage": {
+        "input_tokens": 44575,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdL1r0",
+      "m": "L",
+      "cost": 0.0053302,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48147,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdL2r0",
+      "m": "L",
+      "cost": 0.0037001000000000004,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46822,
+        "cached_input_tokens": 16640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdL3r0",
+      "m": "L",
+      "cost": 0.005093100000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 45776,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdL4r0",
+      "m": "L",
+      "cost": 0.005170699999999999,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46552,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdT0r0",
+      "m": "T",
+      "cost": 0.0341034,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48526,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdT1r0",
+      "m": "T",
+      "cost": 0.057245,
+      "pending": false,
+      "usage": {
+        "input_tokens": 52090,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdT2r0",
+      "m": "T",
+      "cost": 0.05592,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50765,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdT3r0",
+      "m": "T",
+      "cost": 0.0373014,
+      "pending": false,
+      "usage": {
+        "input_tokens": 49719,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1432,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "thirdT4r0",
+      "m": "T",
+      "cost": 0.055654,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50499,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageL0r0",
+      "m": "L",
+      "cost": 0.0050131,
+      "pending": false,
+      "usage": {
+        "input_tokens": 44976,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageL1r0",
+      "m": "L",
+      "cost": 0.0053705,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48550,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageL2r0",
+      "m": "L",
+      "cost": 0.0037406,
+      "pending": false,
+      "usage": {
+        "input_tokens": 47227,
+        "cached_input_tokens": 16640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageL3r0",
+      "m": "L",
+      "cost": 0.005133,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46175,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageL4r0",
+      "m": "L",
+      "cost": 0.005211400000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46959,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageT0r0",
+      "m": "T",
+      "cost": 0.0344984,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48921,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageT1r0",
+      "m": "T",
+      "cost": 0.0380684,
+      "pending": false,
+      "usage": {
+        "input_tokens": 52491,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageT2r0",
+      "m": "T",
+      "cost": 0.036745400000000004,
+      "pending": false,
+      "usage": {
+        "input_tokens": 51168,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageT3r0",
+      "m": "T",
+      "cost": 0.055277,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50122,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "pageT4r0",
+      "m": "T",
+      "cost": 0.056055,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50900,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursL0r0",
+      "m": "L",
+      "cost": 0.0050363000000000005,
+      "pending": false,
+      "usage": {
+        "input_tokens": 45043,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1064,
+        "reasoning_output_tokens": 31
+      }
+    },
+    {
+      "name": "oursL1r0",
+      "m": "L",
+      "cost": 0.0053771999999999995,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48617,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursL2r0",
+      "m": "L",
+      "cost": 0.0052449,
+      "pending": false,
+      "usage": {
+        "input_tokens": 47294,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursL3r0",
+      "m": "L",
+      "cost": 0.0051397,
+      "pending": false,
+      "usage": {
+        "input_tokens": 46242,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursL4r0",
+      "m": "L",
+      "cost": 0.0037203,
+      "pending": false,
+      "usage": {
+        "input_tokens": 47024,
+        "cached_input_tokens": 16640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursT0r0",
+      "m": "T",
+      "cost": 0.0345674,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48990,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursT1r0",
+      "m": "T",
+      "cost": 0.0381354,
+      "pending": false,
+      "usage": {
+        "input_tokens": 52558,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursT2r0",
+      "m": "T",
+      "cost": 0.0368184,
+      "pending": false,
+      "usage": {
+        "input_tokens": 51241,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursT3r0",
+      "m": "T",
+      "cost": 0.055344,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50189,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oursT4r0",
+      "m": "T",
+      "cost": 0.0365464,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50969,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Ablind0v0",
+      "m": "A",
+      "cost": 0.416736,
+      "pending": false,
+      "usage": {
+        "input_tokens": 50497,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 319,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Ablind1v0",
+      "m": "A",
+      "cost": 0.446368,
+      "pending": false,
+      "usage": {
+        "input_tokens": 54141,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 331,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Oblind0v0",
+      "m": "O",
+      "cost": 0.3923564,
+      "pending": false,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 42968,
+        "cache_read_input_tokens": 3977,
+        "output_tokens": 921
+      }
+    },
+    {
+      "name": "Oblind1v0",
+      "m": "O",
+      "cost": 0.4522314,
+      "pending": false,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 49895,
+        "cache_read_input_tokens": 3977,
+        "output_tokens": 942
+      }
+    },
+    {
+      "name": "role0v0",
+      "m": "T",
+      "cost": 0.0341584,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48581,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "role1v0",
+      "m": "T",
+      "cost": 0.0344374,
+      "pending": false,
+      "usage": {
+        "input_tokens": 48860,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "role2v0",
+      "m": "T",
+      "cost": 0.043863,
+      "pending": false,
+      "usage": {
+        "input_tokens": 41258,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 521,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "base0v0",
+      "m": "L",
+      "cost": 0.0044982,
+      "pending": false,
+      "usage": {
+        "input_tokens": 44367,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block1v0",
+      "m": "T",
+      "cost": 0.038282,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32082,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1240,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block0v0",
+      "m": "T",
+      "cost": 0.03827,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32075,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1239,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block2v0",
+      "m": "T",
+      "cost": 0.038265,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32075,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1238,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "base1v0",
+      "m": "L",
+      "cost": 0.0045636,
+      "pending": false,
+      "usage": {
+        "input_tokens": 45006,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 126,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "base2v0",
+      "m": "L",
+      "cost": 0.0038076000000000004,
+      "pending": false,
+      "usage": {
+        "input_tokens": 37721,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job0v0",
+      "m": "L",
+      "cost": 0.0044408,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30178,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2846,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job3v0",
+      "m": "L",
+      "cost": 0.0040955,
+      "pending": false,
+      "usage": {
+        "input_tokens": 29605,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2270,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job1v0",
+      "m": "L",
+      "cost": 0.004154700000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30377,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2234,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job2v0",
+      "m": "L",
+      "cost": 0.004783700000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31397,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3288,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block3v0",
+      "m": "T",
+      "cost": 0.038303,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32088,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1243,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block4v0",
+      "m": "T",
+      "cost": 0.038277,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32077,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1240,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block5v0",
+      "m": "T",
+      "cost": 0.038243,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32053,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1238,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block6v0",
+      "m": "T",
+      "cost": 0.03832,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32090,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1246,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block7v0",
+      "m": "T",
+      "cost": 0.038335,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32125,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1242,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block8v0",
+      "m": "T",
+      "cost": 0.038236,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32031,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1241,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job4v0",
+      "m": "L",
+      "cost": 0.0047354,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30659,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3339,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job5v0",
+      "m": "L",
+      "cost": 0.0049018,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30658,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3672,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job6v0",
+      "m": "L",
+      "cost": 0.0045853000000000005,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30263,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3118,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job7v0",
+      "m": "L",
+      "cost": 0.0048664500000000005,
+      "pending": false,
+      "usage": {
+        "input_tokens": 60574,
+        "cached_input_tokens": 30255,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3064,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "block9v0",
+      "m": "T",
+      "cost": 0.034411,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30656,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 751,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "support0v0",
+      "m": "T",
+      "cost": 0.03981,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30905,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1781,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "support1v0",
+      "m": "T",
+      "cost": 0.038789,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30954,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1567,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "support2v0",
+      "m": "T",
+      "cost": 0.041768,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30893,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2175,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "support3v0",
+      "m": "T",
+      "cost": 0.043212,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30902,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2462,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job8v0",
+      "m": "L",
+      "cost": 0.0052334,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31959,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4075,
+        "reasoning_output_tokens": 126
+      }
+    },
+    {
+      "name": "job9v0",
+      "m": "L",
+      "cost": 0.004977700000000001,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31782,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3599,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldprop0v0",
+      "m": "T",
+      "cost": 0.044858,
+      "pending": false,
+      "usage": {
+        "input_tokens": 41463,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 679,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldprop2v0",
+      "m": "T",
+      "cost": 0.044648,
+      "pending": false,
+      "usage": {
+        "input_tokens": 41453,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 639,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldprop1v0",
+      "m": "T",
+      "cost": 0.044866,
+      "pending": false,
+      "usage": {
+        "input_tokens": 41436,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 686,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newprop0v0",
+      "m": "T",
+      "cost": 0.027081400000000002,
+      "pending": false,
+      "usage": {
+        "input_tokens": 42143,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 660,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newprop1v0",
+      "m": "T",
+      "cost": 0.04547,
+      "pending": false,
+      "usage": {
+        "input_tokens": 42115,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 671,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newprop2v0",
+      "m": "T",
+      "cost": 0.045627,
+      "pending": false,
+      "usage": {
+        "input_tokens": 42127,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 700,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldalt0v0",
+      "m": "T",
+      "cost": 0.037294,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33039,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 851,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldalt1v0",
+      "m": "T",
+      "cost": 0.037335,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33010,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 865,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "oldalt2v0",
+      "m": "T",
+      "cost": 0.037624,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33029,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 919,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "job7v1",
+      "m": "L",
+      "cost": 0.004436,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30250,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2822,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newalt0v0",
+      "m": "T",
+      "cost": 0.038217,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33697,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 904,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newalt1v0",
+      "m": "T",
+      "cost": 0.0195476,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33669,
+        "cached_input_tokens": 19712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 921,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "newalt2v0",
+      "m": "T",
+      "cost": 0.0193686,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33685,
+        "cached_input_tokens": 19712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 882,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "orderpage0v0",
+      "m": "T",
+      "cost": 0.039955,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33940,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1203,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "orderpage1v0",
+      "m": "T",
+      "cost": 0.039926,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33906,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1204,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "audit0v0",
+      "m": "T",
+      "cost": 0.031388,
+      "pending": false,
+      "usage": {
+        "input_tokens": 30903,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 97,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "audit1v0",
+      "m": "T",
+      "cost": 0.032049,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31534,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "orderpage2v0",
+      "m": "T",
+      "cost": 0.039906,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33906,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1200,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "orderpage3v0",
+      "m": "T",
+      "cost": 0.034242,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31217,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 605,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "audit2v0",
+      "m": "T",
+      "cost": 0.032724,
+      "pending": false,
+      "usage": {
+        "input_tokens": 32159,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 113,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "audit3v0",
+      "m": "T",
+      "cost": 0.031713,
+      "pending": false,
+      "usage": {
+        "input_tokens": 31218,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "audit4v0",
+      "m": "T",
+      "cost": 0.03369,
+      "pending": false,
+      "usage": {
+        "input_tokens": 33065,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Aread0v0",
+      "m": "A",
+      "cost": 0.36168,
+      "pending": false,
+      "usage": {
+        "input_tokens": 34140,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2214,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Achoice0v0",
+      "m": "A",
+      "cost": 0.226016,
+      "pending": false,
+      "usage": {
+        "input_tokens": 27937,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 63,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "name": "Ochoice0v0",
+      "m": "O",
+      "cost": 0.07692299999999999,
+      "pending": false,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8189,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 311
+      }
+    }
+  ]
+}

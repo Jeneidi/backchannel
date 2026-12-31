@@ -1,0 +1,577 @@
+{
+ "posts": 517,
+ "companies": 22,
+ "empty": 1,
+ "ranking": {
+  "field": [
+   67.12,
+   63.3,
+   71.24
+  ],
+  "pooled": [
+   53.73,
+   47.92,
+   59.61
+  ],
+  "field minus pooled": [
+   13.39,
+   9.58,
+   17.33
+  ],
+  "frequency": [
+   66.32,
+   62.47,
+   70.28
+  ],
+  "field minus frequency": [
+   0.8,
+   -0.55,
+   2.15
+  ],
+  "balanced": [
+   66.65,
+   62.73,
+   70.81
+  ],
+  "field minus balanced": [
+   0.47,
+   -0.11,
+   1.11
+  ],
+  "tfidf": [
+   46.19,
+   42.95,
+   49.34
+  ],
+  "field minus tfidf": [
+   20.93,
+   17.02,
+   24.79
+  ]
+ },
+ "pred": {
+  "field": [
+   76.98,
+   67.04,
+   86.57
+  ],
+  "blend minus field": [
+   0.67,
+   -11.7,
+   9.97
+  ],
+  "blend": [
+   77.65,
+   67.05,
+   86.76
+  ],
+  "keywords": [
+   64.57,
+   53.6,
+   75.63
+  ],
+  "blend minus keywords": [
+   13.08,
+   -3.1,
+   27.17
+  ],
+  "tfidf": [
+   75.52,
+   65.19,
+   84.39
+  ],
+  "blend minus tfidf": [
+   2.14,
+   -1.05,
+   5.37
+  ],
+  "pooled": [
+   24.97,
+   14.74,
+   36.42
+  ],
+  "blend minus pooled": [
+   52.68,
+   39.95,
+   65.09
+  ]
+ },
+ "by_field": {
+  "ai-engineering": {
+   "companies": 15,
+   "field": [
+    70.63,
+    63.8,
+    77.05
+   ],
+   "pooled": [
+    60.57,
+    53.02,
+    67.23
+   ],
+   "field minus pooled": [
+    10.06,
+    7.28,
+    12.74
+   ],
+   "frequency": [
+    67.46,
+    60.01,
+    74.11
+   ],
+   "field minus frequency": [
+    3.18,
+    1.24,
+    5.05
+   ],
+   "balanced": [
+    70.5,
+    63.48,
+    77.07
+   ],
+   "field minus balanced": [
+    0.13,
+    -0.15,
+    0.42
+   ],
+   "tfidf": [
+    43.61,
+    37.31,
+    49.36
+   ],
+   "field minus tfidf": [
+    27.02,
+    19.77,
+    33.49
+   ]
+  },
+  "ai-research": {
+   "companies": 11,
+   "field": [
+    72.82,
+    67.6,
+    79.02
+   ],
+   "pooled": [
+    56.64,
+    48.82,
+    66.18
+   ],
+   "field minus pooled": [
+    16.18,
+    10.12,
+    21.64
+   ],
+   "frequency": [
+    71.5,
+    65.19,
+    78.38
+   ],
+   "field minus frequency": [
+    1.32,
+    -0.9,
+    3.59
+   ],
+   "balanced": [
+    70.66,
+    64.06,
+    77.83
+   ],
+   "field minus balanced": [
+    2.16,
+    -0.83,
+    5.06
+   ],
+   "tfidf": [
+    43.69,
+    35.88,
+    52.27
+   ],
+   "field minus tfidf": [
+    29.13,
+    25.48,
+    32.92
+   ]
+  },
+  "data-analytics": {
+   "companies": 6,
+   "field": [
+    37.72,
+    19.58,
+    53.27
+   ],
+   "pooled": [
+    33.22,
+    20.0,
+    47.4
+   ],
+   "field minus pooled": [
+    4.5,
+    -25.41,
+    28.95
+   ],
+   "frequency": [
+    42.99,
+    27.08,
+    56.09
+   ],
+   "field minus frequency": [
+    -5.27,
+    -8.11,
+    -1.9
+   ],
+   "balanced": [
+    37.95,
+    21.0,
+    52.61
+   ],
+   "field minus balanced": [
+    -0.24,
+    -2.35,
+    1.79
+   ],
+   "tfidf": [
+    31.39,
+    16.07,
+    46.09
+   ],
+   "field minus tfidf": [
+    6.33,
+    -0.09,
+    14.31
+   ]
+  },
+  "data-engineering": {
+   "companies": 15,
+   "field": [
+    53.25,
+    47.55,
+    59.17
+   ],
+   "pooled": [
+    41.23,
+    35.21,
+    47.15
+   ],
+   "field minus pooled": [
+    12.02,
+    6.66,
+    16.74
+   ],
+   "frequency": [
+    50.17,
+    45.25,
+    55.11
+   ],
+   "field minus frequency": [
+    3.07,
+    1.59,
+    4.56
+   ],
+   "balanced": [
+    49.98,
+    44.88,
+    55.09
+   ],
+   "field minus balanced": [
+    3.27,
+    1.8,
+    4.76
+   ],
+   "tfidf": [
+    43.55,
+    35.29,
+    51.6
+   ],
+   "field minus tfidf": [
+    9.7,
+    2.04,
+    16.64
+   ]
+  },
+  "data-science": {
+   "companies": 10,
+   "field": [
+    69.49,
+    62.05,
+    75.69
+   ],
+   "pooled": [
+    43.85,
+    31.55,
+    56.79
+   ],
+   "field minus pooled": [
+    25.64,
+    8.24,
+    40.38
+   ],
+   "frequency": [
+    64.32,
+    54.6,
+    72.51
+   ],
+   "field minus frequency": [
+    5.17,
+    2.14,
+    8.3
+   ],
+   "balanced": [
+    69.12,
+    61.51,
+    75.42
+   ],
+   "field minus balanced": [
+    0.37,
+    -0.04,
+    0.76
+   ],
+   "tfidf": [
+    53.03,
+    40.02,
+    63.55
+   ],
+   "field minus tfidf": [
+    16.46,
+    11.09,
+    22.73
+   ]
+  },
+  "machine-learning": {
+   "companies": 10,
+   "field": [
+    61.02,
+    54.46,
+    67.22
+   ],
+   "pooled": [
+    58.59,
+    51.9,
+    65.57
+   ],
+   "field minus pooled": [
+    2.43,
+    -4.01,
+    8.25
+   ],
+   "frequency": [
+    64.09,
+    54.95,
+    71.63
+   ],
+   "field minus frequency": [
+    -3.07,
+    -6.38,
+    0.77
+   ],
+   "balanced": [
+    61.21,
+    53.79,
+    68.33
+   ],
+   "field minus balanced": [
+    -0.19,
+    -1.78,
+    1.4
+   ],
+   "tfidf": [
+    29.72,
+    23.22,
+    36.78
+   ],
+   "field minus tfidf": [
+    31.29,
+    26.47,
+    37.71
+   ]
+  },
+  "security": {
+   "companies": 16,
+   "field": [
+    70.87,
+    66.59,
+    75.45
+   ],
+   "pooled": [
+    53.35,
+    45.95,
+    60.02
+   ],
+   "field minus pooled": [
+    17.51,
+    11.4,
+    24.21
+   ],
+   "frequency": [
+    72.01,
+    67.64,
+    76.64
+   ],
+   "field minus frequency": [
+    -1.14,
+    -2.65,
+    0.17
+   ],
+   "balanced": [
+    70.89,
+    66.64,
+    75.51
+   ],
+   "field minus balanced": [
+    -0.03,
+    -0.53,
+    0.44
+   ],
+   "tfidf": [
+    55.41,
+    51.24,
+    59.89
+   ],
+   "field minus tfidf": [
+    15.46,
+    11.1,
+    19.63
+   ]
+  }
+ },
+ "disagreements": 12,
+ "judgments": {
+  "n": 335,
+  "units": 22,
+  "rules": [
+   86.81,
+   83.24,
+   90.34
+  ],
+  "keywords": [
+   82.08,
+   77.76,
+   86.14
+  ],
+  "rules minus keywords": [
+   4.73,
+   0.74,
+   9.03
+  ],
+  "luna": [
+   48.07,
+   35.73,
+   59.89
+  ],
+  "rules minus luna": [
+   38.74,
+   26.51,
+   51.27
+  ]
+ },
+ "demonstrated": {
+  "n": 335,
+  "units": 22,
+  "rules": [
+   87.62,
+   83.86,
+   91.31
+  ],
+  "keywords": [
+   86.61,
+   83.45,
+   89.66
+  ],
+  "rules minus keywords": [
+   1.0,
+   -1.49,
+   3.63
+  ],
+  "luna": [
+   77.84,
+   71.9,
+   83.07
+  ],
+  "rules minus luna": [
+   9.78,
+   3.89,
+   16.45
+  ]
+ },
+ "planted": {
+  "n": 80,
+  "units": 8,
+  "rules": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "keywords": [
+   70.0,
+   70.0,
+   70.0
+  ],
+  "rules minus keywords": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "luna": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "rules minus luna": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "change_hits": {
+  "gate-met": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "layout": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "gate-changed": {
+   "rules": 8,
+   "keywords": 0,
+   "luna": 8
+  },
+  "stuff": {
+   "rules": 8,
+   "keywords": 0,
+   "luna": 8
+  },
+  "remove": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "school": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "list": {
+   "rules": 8,
+   "keywords": 0,
+   "luna": 8
+  },
+  "base": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "hidden": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  },
+  "name": {
+   "rules": 8,
+   "keywords": 8,
+   "luna": 8
+  }
+ }
+}

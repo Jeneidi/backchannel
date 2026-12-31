@@ -1,0 +1,6532 @@
+[
+  {
+    "id": "1000",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1001",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1002",
+    "brief": "machine-learning",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.7837837837837838,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1003",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1004",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1005",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1006",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1007",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-research",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1008",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1009",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1010",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1011",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1012",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1013",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1014",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1015",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1016",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-programs",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1017",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1018",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1019",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1020",
+    "brief": "data-analytics",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "none",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1021",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1022",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1023",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1024",
+    "brief": "ai-programs",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1025",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1026",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1027",
+    "brief": "ai-research",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1028",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1029",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1030",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1031",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1032",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1033",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1034",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1035",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1036",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1037",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1038",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1039",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "security",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1040",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1041",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1042",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1043",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1044",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1045",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1046",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "ai-programs",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1047",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "data-analytics",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1048",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1049",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1050",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1051",
+    "brief": "ai-research",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1052",
+    "brief": "machine-learning",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "data-science",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1053",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1054",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1055",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1056",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1057",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1058",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1059",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1060",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1061",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1062",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1063",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1064",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1065",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1066",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1067",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "security",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1068",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "ai-research"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1069",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1070",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1071",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1072",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1073",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1074",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1075",
+    "brief": "ai-research",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1076",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1077",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1078",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1079",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1080",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1081",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1082",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-research"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1083",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1084",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1085",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1086",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1087",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1088",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1089",
+    "brief": "data-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1090",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1091",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1092",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1093",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1094",
+    "brief": "ai-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1095",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1096",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-science"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1097",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.7837837837837838,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1098",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "data-science",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-science"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1099",
+    "brief": "machine-learning",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1100",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-science"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1101",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1102",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1103",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1104",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1105",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1106",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1107",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1108",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1109",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1110",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1111",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1112",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-science"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1113",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1114",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "none",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1115",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1116",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1117",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1118",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1119",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1120",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1121",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1122",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1123",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1124",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1125",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1126",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1127",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1128",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1129",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1130",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1131",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1132",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1133",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1134",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1135",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1136",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1137",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1138",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1139",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1140",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1141",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1142",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1143",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1144",
+    "brief": "data-science",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "data-science",
+    "haiku": "none",
+    "tfidf": "data-science",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1145",
+    "brief": "data-analytics",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "data-analytics",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1146",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1147",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "machine-learning",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1148",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "data-engineering",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1149",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1150",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "ai-engineering",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1151",
+    "brief": "ai-research",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1152",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-analytics",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1153",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1154",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1155",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1156",
+    "brief": "ai-programs",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1157",
+    "brief": "data-science",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1158",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1159",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1160",
+    "brief": "ai-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "none",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1161",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1162",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1163",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1164",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1165",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "data-analytics",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1166",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1167",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1168",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1169",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1170",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1171",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1172",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1173",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1174",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1175",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1176",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "ai-research"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1177",
+    "brief": "data-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.7837837837837838,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1178",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1179",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1180",
+    "brief": "data-science",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.7837837837837838,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1181",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1182",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1183",
+    "brief": "security",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.7837837837837838,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1184",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1185",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1186",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1187",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1188",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1189",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1190",
+    "brief": "data-analytics",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "data-analytics"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1191",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1192",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1193",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1194",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1195",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1196",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1197",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1198",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1199",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1200",
+    "brief": "ai-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1201",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1202",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1203",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1204",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1205",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.7837837837837838,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1206",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1207",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1208",
+    "brief": "ai-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1209",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1210",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1211",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1212",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1213",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1214",
+    "brief": "data-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1215",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1216",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1217",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1218",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1219",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1220",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1221",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1222",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1223",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1224",
+    "brief": "data-science",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1225",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1226",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1227",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "data-analytics",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1228",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1229",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1230",
+    "brief": "ai-programs",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "none",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1231",
+    "brief": "security",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.7837837837837838,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1232",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1233",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "data-analytics"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "data-engineering",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1234",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "machine-learning",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1235",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1236",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1237",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1238",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1239",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1240",
+    "brief": "data-analytics",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1241",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1242",
+    "brief": "machine-learning",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "data-science",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1243",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1244",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1245",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1246",
+    "brief": "ai-research",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1247",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1248",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1249",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1250",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1251",
+    "brief": "data-science",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1252",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1253",
+    "brief": "machine-learning",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1254",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1255",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1256",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1257",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1258",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1259",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1260",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1261",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1262",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-research",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1263",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1264",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1265",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1266",
+    "brief": "ai-programs",
+    "depth": "strong",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1267",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-programs",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1268",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-programs",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1269",
+    "brief": "security",
+    "depth": "strong",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1270",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1271",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-research"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1272",
+    "brief": "ai-programs",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "none",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1273",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1274",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1275",
+    "brief": "data-science",
+    "depth": "strong",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-science",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 9,
+    "graded": true
+  },
+  {
+    "id": "1276",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1277",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1278",
+    "brief": "ai-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1279",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1280",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1281",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1282",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 5,
+    "graded": true
+  },
+  {
+    "id": "1283",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-engineering",
+    "haiku": "none",
+    "tfidf": "ai-engineering",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1284",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 1,
+    "graded": true
+  },
+  {
+    "id": "1285",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-research",
+    "haiku": "machine-learning",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1286",
+    "brief": "data-engineering",
+    "depth": "strong",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1287",
+    "brief": "data-science",
+    "depth": "average",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "ours": "data-science",
+    "confidence": 0.9885714285714285,
+    "luna": "data-science",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-science"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1288",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9662921348314607,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "ai-engineering",
+    "lead": false,
+    "recovered": false,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1289",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "ai-programs",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1290",
+    "brief": "data-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "data-engineering",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": false,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1291",
+    "brief": "data-analytics",
+    "depth": "strong",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-science",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 8,
+    "graded": true
+  },
+  {
+    "id": "1292",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 7,
+    "graded": true
+  },
+  {
+    "id": "1293",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1294",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1295",
+    "brief": "ai-engineering",
+    "depth": "average",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.7837837837837838,
+    "luna": "ai-programs",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1296",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1297",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "ai-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1298",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1299",
+    "brief": "security",
+    "depth": "average",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "ours": "security",
+    "confidence": 0.9885714285714285,
+    "luna": "security",
+    "haiku": "security",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "security"
+    ],
+    "work": 3,
+    "graded": true
+  },
+  {
+    "id": "1300",
+    "brief": "ai-programs",
+    "depth": "average",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": "ai-programs",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-programs",
+    "haiku": "ai-programs",
+    "tfidf": "ai-programs",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-programs"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1301",
+    "brief": "security",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "security",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1302",
+    "brief": "security",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "security",
+    "haiku": "none",
+    "tfidf": "security",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1303",
+    "brief": "data-engineering",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "data-engineering",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1304",
+    "brief": "ai-engineering",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "ours": "ai-engineering",
+    "confidence": 0.9662921348314607,
+    "luna": "ai-engineering",
+    "haiku": "ai-engineering",
+    "tfidf": "none",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "ai-engineering"
+    ],
+    "work": 2,
+    "graded": true
+  },
+  {
+    "id": "1305",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9885714285714285,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1306",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1307",
+    "brief": "data-engineering",
+    "depth": "average",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "ours": "data-engineering",
+    "confidence": 0.9885714285714285,
+    "luna": "data-engineering",
+    "haiku": "data-engineering",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-engineering"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1308",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1309",
+    "brief": "none",
+    "depth": "average",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "ai-programs",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1310",
+    "brief": "none",
+    "depth": "strong",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1311",
+    "brief": "machine-learning",
+    "depth": "strong",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1312",
+    "brief": "security",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1313",
+    "brief": "ai-research",
+    "depth": "strong",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9885714285714285,
+    "luna": "ai-research",
+    "haiku": "ai-research",
+    "tfidf": "ai-research",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1314",
+    "brief": "ai-research",
+    "depth": "average",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": "ai-research",
+    "confidence": 0.9662921348314607,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1315",
+    "brief": "ai-programs",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.9662921348314607,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "none",
+    "lead": false,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1316",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9885714285714285,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 6,
+    "graded": true
+  },
+  {
+    "id": "1317",
+    "brief": "data-analytics",
+    "depth": "weak",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "ours": "none",
+    "confidence": 0.7837837837837838,
+    "luna": "none",
+    "haiku": "none",
+    "tfidf": "data-engineering",
+    "lead": true,
+    "recovered": true,
+    "passed": [],
+    "work": 0,
+    "graded": true
+  },
+  {
+    "id": "1318",
+    "brief": "machine-learning",
+    "depth": "average",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "ours": "machine-learning",
+    "confidence": 0.9885714285714285,
+    "luna": "machine-learning",
+    "haiku": "machine-learning",
+    "tfidf": "machine-learning",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "machine-learning"
+    ],
+    "work": 4,
+    "graded": true
+  },
+  {
+    "id": "1319",
+    "brief": "data-analytics",
+    "depth": "average",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": "data-analytics",
+    "confidence": 0.9662921348314607,
+    "luna": "data-analytics",
+    "haiku": "data-analytics",
+    "tfidf": "data-analytics",
+    "lead": true,
+    "recovered": true,
+    "passed": [
+      "data-analytics"
+    ],
+    "work": 3,
+    "graded": true
+  }
+]

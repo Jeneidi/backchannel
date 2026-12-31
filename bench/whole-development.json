@@ -1,0 +1,390 @@
+{
+  "once": {
+    "by": {
+      "ai-programs": [
+        17,
+        21
+      ],
+      "data-science": [
+        31,
+        31
+      ],
+      "ai-engineering": [
+        29,
+        31
+      ],
+      "machine-learning": [
+        30,
+        31
+      ],
+      "data-analytics": [
+        30,
+        30
+      ],
+      "security": [
+        26,
+        28
+      ],
+      "data-engineering": [
+        30,
+        31
+      ],
+      "ai-research": [
+        29,
+        29
+      ],
+      "none": [
+        59,
+        63
+      ]
+    },
+    "errors": {
+      "21824340": [
+        "ai-programs",
+        "none"
+      ],
+      "19500816": [
+        "ai-programs",
+        "none"
+      ],
+      "89303161": [
+        "ai-programs",
+        "none"
+      ],
+      "27422344": [
+        "machine-learning",
+        "none"
+      ],
+      "14414406": [
+        "ai-engineering",
+        "none"
+      ],
+      "53977873": [
+        "data-engineering",
+        "none"
+      ],
+      "22421855": [
+        "ai-programs",
+        "none"
+      ],
+      "33425640": [
+        "security",
+        "none"
+      ],
+      "12143501": [
+        "security",
+        "none"
+      ],
+      "15341498": [
+        "ai-engineering",
+        "ai-programs"
+      ],
+      "78405602": [
+        "none",
+        "data-analytics"
+      ],
+      "41290315": [
+        "none",
+        "security"
+      ],
+      "38931975": [
+        "none",
+        "data-engineering"
+      ],
+      "58409332": [
+        "none",
+        "machine-learning"
+      ]
+    },
+    "accuracy": 0.9525423728813559,
+    "oof_ece": 0.0012140221257875745,
+    "reliability": {
+      "low": 0.75,
+      "medium": 0.9634146341463414,
+      "high": 0.958974358974359
+    }
+  },
+  "double": {
+    "by": {
+      "ai-programs": [
+        19,
+        21
+      ],
+      "data-science": [
+        31,
+        31
+      ],
+      "ai-engineering": [
+        30,
+        31
+      ],
+      "machine-learning": [
+        30,
+        31
+      ],
+      "data-analytics": [
+        29,
+        30
+      ],
+      "security": [
+        26,
+        28
+      ],
+      "data-engineering": [
+        30,
+        31
+      ],
+      "ai-research": [
+        29,
+        29
+      ],
+      "none": [
+        60,
+        63
+      ]
+    },
+    "errors": {
+      "89303161": [
+        "ai-programs",
+        "none"
+      ],
+      "27422344": [
+        "machine-learning",
+        "none"
+      ],
+      "14414406": [
+        "ai-engineering",
+        "none"
+      ],
+      "53977873": [
+        "data-engineering",
+        "none"
+      ],
+      "22421855": [
+        "ai-programs",
+        "none"
+      ],
+      "33425640": [
+        "security",
+        "none"
+      ],
+      "12143501": [
+        "security",
+        "none"
+      ],
+      "50315017": [
+        "none",
+        "ai-programs"
+      ],
+      "78405602": [
+        "none",
+        "data-analytics"
+      ],
+      "67512120": [
+        "data-analytics",
+        "data-engineering"
+      ],
+      "27694357": [
+        "none",
+        "ai-programs"
+      ]
+    },
+    "accuracy": 0.9627118644067797,
+    "oof_ece": 0.010075981943929922,
+    "reliability": {
+      "low": 0.9595959595959596,
+      "medium": 0.9333333333333333,
+      "high": 0.961038961038961
+    }
+  },
+  "mixed": {
+    "by": {
+      "ai-programs": [
+        17,
+        21
+      ],
+      "data-science": [
+        31,
+        31
+      ],
+      "ai-engineering": [
+        29,
+        31
+      ],
+      "machine-learning": [
+        30,
+        31
+      ],
+      "data-analytics": [
+        30,
+        30
+      ],
+      "security": [
+        26,
+        28
+      ],
+      "data-engineering": [
+        30,
+        31
+      ],
+      "ai-research": [
+        29,
+        29
+      ],
+      "none": [
+        60,
+        63
+      ]
+    },
+    "errors": {
+      "21824340": [
+        "ai-programs",
+        "none"
+      ],
+      "19500816": [
+        "ai-programs",
+        "none"
+      ],
+      "89303161": [
+        "ai-programs",
+        "none"
+      ],
+      "27422344": [
+        "machine-learning",
+        "none"
+      ],
+      "14414406": [
+        "ai-engineering",
+        "none"
+      ],
+      "53977873": [
+        "data-engineering",
+        "none"
+      ],
+      "22421855": [
+        "ai-programs",
+        "none"
+      ],
+      "33425640": [
+        "security",
+        "none"
+      ],
+      "12143501": [
+        "security",
+        "none"
+      ],
+      "15341498": [
+        "ai-engineering",
+        "ai-programs"
+      ],
+      "78405602": [
+        "none",
+        "data-analytics"
+      ],
+      "67333770": [
+        "none",
+        "ai-programs"
+      ],
+      "41290315": [
+        "none",
+        "security"
+      ]
+    },
+    "accuracy": 0.9559322033898305,
+    "oof_ece": 0.002771249093452829,
+    "reliability": {
+      "low": 0.6875,
+      "medium": 0.9662921348314607,
+      "high": 0.9591836734693877
+    }
+  },
+  "review": {
+    "by": {
+      "ai-programs": [
+        21,
+        21
+      ],
+      "data-science": [
+        31,
+        31
+      ],
+      "ai-engineering": [
+        31,
+        31
+      ],
+      "machine-learning": [
+        30,
+        31
+      ],
+      "data-analytics": [
+        30,
+        30
+      ],
+      "security": [
+        27,
+        28
+      ],
+      "data-engineering": [
+        30,
+        31
+      ],
+      "ai-research": [
+        29,
+        29
+      ],
+      "none": [
+        56,
+        63
+      ]
+    },
+    "errors": {
+      "27422344": [
+        "machine-learning",
+        "none"
+      ],
+      "53977873": [
+        "data-engineering",
+        "none"
+      ],
+      "33425640": [
+        "security",
+        "none"
+      ],
+      "67333770": [
+        "none",
+        "ai-programs"
+      ],
+      "14269490": [
+        "none",
+        "ai-research"
+      ],
+      "27694357": [
+        "none",
+        "ai-programs"
+      ],
+      "12889412": [
+        "none",
+        "ai-programs"
+      ],
+      "41290315": [
+        "none",
+        "security"
+      ],
+      "77586715": [
+        "none",
+        "data-analytics"
+      ],
+      "38931975": [
+        "none",
+        "machine-learning"
+      ]
+    },
+    "accuracy": 0.9661016949152542,
+    "oof_ece": 0.013072961854963264,
+    "reliability": {
+      "low": 0.7837837837837838,
+      "medium": 0.9662921348314607,
+      "high": 0.9885714285714285
+    }
+  }
+}

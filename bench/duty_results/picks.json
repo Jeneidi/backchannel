@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "0",
+    "target": "ai-programs",
+    "count": 2,
+    "project_roles": [
+      "security",
+      "none",
+      "ai-programs",
+      "data-engineering",
+      "machine-learning",
+      "ai-programs",
+      "ai-engineering",
+      "data-analytics"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "shares": {
+        "ai-programs": 50,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 25,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "shares": {
+        "ai-programs": 50,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 25,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "1",
+    "target": "data-science",
+    "count": 3,
+    "project_roles": [
+      "security",
+      "ai-research",
+      "data-science",
+      "data-science",
+      "data-science",
+      "data-engineering",
+      "none",
+      "machine-learning"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p3",
+        "p4",
+        "p1"
+      ],
+      "shares": {
+        "data-science": 75,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p3",
+        "p4",
+        "p7"
+      ],
+      "shares": {
+        "data-science": 75,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      -1
+    ],
+    "gap": true
+  },
+  {
+    "id": "2",
+    "target": "ai-engineering",
+    "count": 2,
+    "project_roles": [
+      "ai-programs",
+      "data-science",
+      "none",
+      "ai-research",
+      "ai-engineering",
+      "data-engineering",
+      "none",
+      "machine-learning"
+    ],
+    "ours": {
+      "ids": [
+        "p4",
+        "p3",
+        "p6",
+        "p0"
+      ],
+      "shares": {
+        "ai-engineering": 50,
+        "ai-programs": 25,
+        "data-science": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p4",
+        "p3",
+        "p6",
+        "p0"
+      ],
+      "shares": {
+        "ai-engineering": 50,
+        "ai-programs": 25,
+        "data-science": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "3",
+    "target": "machine-learning",
+    "count": 3,
+    "project_roles": [
+      "ai-engineering",
+      "data-science",
+      "data-analytics",
+      "machine-learning",
+      "ai-programs",
+      "security",
+      "machine-learning",
+      "data-science"
+    ],
+    "ours": {
+      "ids": [
+        "p7",
+        "p3",
+        "p6",
+        "p0"
+      ],
+      "shares": {
+        "machine-learning": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p7",
+        "p3",
+        "p6",
+        "p0"
+      ],
+      "shares": {
+        "machine-learning": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "4",
+    "target": "data-analytics",
+    "count": 2,
+    "project_roles": [
+      "data-science",
+      "data-analytics",
+      "data-analytics",
+      "ai-research",
+      "security",
+      "data-engineering",
+      "none",
+      "ai-programs"
+    ],
+    "ours": {
+      "ids": [
+        "p1",
+        "p2",
+        "p0",
+        "p5"
+      ],
+      "shares": {
+        "data-analytics": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 25,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p1",
+        "p2",
+        "p0",
+        "p5"
+      ],
+      "shares": {
+        "data-analytics": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 25,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "5",
+    "target": "security",
+    "count": 3,
+    "project_roles": [
+      "security",
+      "data-engineering",
+      "ai-programs",
+      "ai-research",
+      "security",
+      "security",
+      "data-analytics",
+      "data-science"
+    ],
+    "ours": {
+      "ids": [
+        "p0",
+        "p4",
+        "p5",
+        "p3"
+      ],
+      "shares": {
+        "security": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p0",
+        "p5",
+        "p4",
+        "p6"
+      ],
+      "shares": {
+        "security": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 25,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "6",
+    "target": "data-engineering",
+    "count": 2,
+    "project_roles": [
+      "ai-programs",
+      "data-science",
+      "data-engineering",
+      "machine-learning",
+      "ai-research",
+      "data-engineering",
+      "security",
+      "none"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p5",
+        "p1",
+        "p3"
+      ],
+      "shares": {
+        "data-engineering": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 0,
+        "machine-learning": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p5",
+        "p4",
+        "p1"
+      ],
+      "shares": {
+        "data-engineering": 50,
+        "ai-programs": 0,
+        "data-science": 25,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "7",
+    "target": "ai-research",
+    "count": 3,
+    "project_roles": [
+      "none",
+      "ai-research",
+      "ai-programs",
+      "ai-engineering",
+      "data-analytics",
+      "data-engineering",
+      "ai-research",
+      "ai-research"
+    ],
+    "ours": {
+      "ids": [
+        "p7",
+        "p6",
+        "p1",
+        "p3"
+      ],
+      "shares": {
+        "ai-research": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p7",
+        "p6",
+        "p1",
+        "p3"
+      ],
+      "shares": {
+        "ai-research": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "8",
+    "target": "ai-programs",
+    "count": 2,
+    "project_roles": [
+      "ai-programs",
+      "security",
+      "data-analytics",
+      "data-engineering",
+      "data-science",
+      "none",
+      "ai-engineering",
+      "ai-programs"
+    ],
+    "ours": {
+      "ids": [
+        "p0",
+        "p7",
+        "p6",
+        "p3"
+      ],
+      "shares": {
+        "ai-programs": 50,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 25,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p0",
+        "p7",
+        "p6",
+        "p3"
+      ],
+      "shares": {
+        "ai-programs": 50,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 25,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "9",
+    "target": "data-science",
+    "count": 3,
+    "project_roles": [
+      "data-science",
+      "ai-engineering",
+      "data-analytics",
+      "security",
+      "data-engineering",
+      "none",
+      "data-science",
+      "data-science"
+    ],
+    "ours": {
+      "ids": [
+        "p6",
+        "p0",
+        "p7",
+        "p2"
+      ],
+      "shares": {
+        "data-science": 75,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 25,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p6",
+        "p0",
+        "p7",
+        "p2"
+      ],
+      "shares": {
+        "data-science": 75,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 25,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "10",
+    "target": "ai-engineering",
+    "count": 2,
+    "project_roles": [
+      "data-analytics",
+      "security",
+      "ai-engineering",
+      "none",
+      "ai-engineering",
+      "ai-research",
+      "machine-learning",
+      "data-science"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "shares": {
+        "ai-engineering": 50,
+        "ai-programs": 0,
+        "data-science": 0,
+        "machine-learning": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "shares": {
+        "ai-engineering": 50,
+        "ai-programs": 0,
+        "data-science": 0,
+        "machine-learning": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 25,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "11",
+    "target": "machine-learning",
+    "count": 3,
+    "project_roles": [
+      "machine-learning",
+      "ai-programs",
+      "machine-learning",
+      "machine-learning",
+      "security",
+      "ai-engineering",
+      "data-engineering",
+      "data-analytics"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p3",
+        "p0",
+        "p5"
+      ],
+      "shares": {
+        "machine-learning": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p0",
+        "p2",
+        "p3",
+        "p5"
+      ],
+      "shares": {
+        "machine-learning": 75,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 25,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "12",
+    "target": "data-analytics",
+    "count": 4,
+    "project_roles": [
+      "machine-learning",
+      "ai-engineering",
+      "data-analytics",
+      "data-analytics",
+      "data-analytics",
+      "none",
+      "data-analytics",
+      "ai-programs"
+    ],
+    "ours": {
+      "ids": [
+        "p6",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "shares": {
+        "data-analytics": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p6",
+        "p4",
+        "p3"
+      ],
+      "shares": {
+        "data-analytics": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      -1
+    ],
+    "gap": false
+  },
+  {
+    "id": "13",
+    "target": "security",
+    "count": 5,
+    "project_roles": [
+      "data-analytics",
+      "security",
+      "none",
+      "security",
+      "ai-programs",
+      "security",
+      "data-analytics",
+      "security"
+    ],
+    "ours": {
+      "ids": [
+        "p5",
+        "p1",
+        "p3",
+        "p7"
+      ],
+      "shares": {
+        "security": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p1",
+        "p3",
+        "p5",
+        "p7"
+      ],
+      "shares": {
+        "security": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      1,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "14",
+    "target": "data-engineering",
+    "count": 6,
+    "project_roles": [
+      "data-engineering",
+      "machine-learning",
+      "data-engineering",
+      "data-engineering",
+      "data-engineering",
+      "data-engineering",
+      "data-science",
+      "data-engineering"
+    ],
+    "ours": {
+      "ids": [
+        "p0",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "shares": {
+        "data-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p7",
+        "p2",
+        "p3",
+        "p0"
+      ],
+      "shares": {
+        "data-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      -1
+    ],
+    "gap": false
+  },
+  {
+    "id": "15",
+    "target": "ai-research",
+    "count": 4,
+    "project_roles": [
+      "data-engineering",
+      "ai-research",
+      "ai-research",
+      "ai-programs",
+      "machine-learning",
+      "ai-research",
+      "data-analytics",
+      "ai-research"
+    ],
+    "ours": {
+      "ids": [
+        "p7",
+        "p1",
+        "p2",
+        "p5"
+      ],
+      "shares": {
+        "ai-research": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p7",
+        "p1",
+        "p2",
+        "p5"
+      ],
+      "shares": {
+        "ai-research": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "16",
+    "target": "ai-programs",
+    "count": 5,
+    "project_roles": [
+      "ai-programs",
+      "data-science",
+      "ai-programs",
+      "ai-research",
+      "ai-programs",
+      "security",
+      "ai-programs",
+      "ai-programs"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p0",
+        "p4",
+        "p6"
+      ],
+      "shares": {
+        "ai-programs": 100,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p2",
+        "p0",
+        "p4",
+        "p6"
+      ],
+      "shares": {
+        "ai-programs": 100,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "17",
+    "target": "data-science",
+    "count": 6,
+    "project_roles": [
+      "data-science",
+      "data-science",
+      "none",
+      "data-analytics",
+      "data-science",
+      "data-science",
+      "data-science",
+      "data-science"
+    ],
+    "ours": {
+      "ids": [
+        "p1",
+        "p5",
+        "p6",
+        "p0"
+      ],
+      "shares": {
+        "data-science": 100,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p6",
+        "p1",
+        "p4",
+        "p0"
+      ],
+      "shares": {
+        "data-science": 100,
+        "ai-programs": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      1,
+      1
+    ],
+    "gap": false
+  },
+  {
+    "id": "18",
+    "target": "ai-engineering",
+    "count": 4,
+    "project_roles": [
+      "data-engineering",
+      "data-analytics",
+      "security",
+      "ai-programs",
+      "ai-engineering",
+      "ai-engineering",
+      "ai-engineering",
+      "none"
+    ],
+    "ours": {
+      "ids": [
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "shares": {
+        "ai-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "shares": {
+        "ai-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": true
+  },
+  {
+    "id": "19",
+    "target": "machine-learning",
+    "count": 5,
+    "project_roles": [
+      "ai-engineering",
+      "machine-learning",
+      "machine-learning",
+      "machine-learning",
+      "machine-learning",
+      "machine-learning",
+      "ai-research",
+      "data-engineering"
+    ],
+    "ours": {
+      "ids": [
+        "p2",
+        "p3",
+        "p5",
+        "p1"
+      ],
+      "shares": {
+        "machine-learning": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p4",
+        "p5",
+        "p2",
+        "p1"
+      ],
+      "shares": {
+        "machine-learning": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "20",
+    "target": "data-analytics",
+    "count": 6,
+    "project_roles": [
+      "data-analytics",
+      "ai-engineering",
+      "data-analytics",
+      "data-engineering",
+      "data-analytics",
+      "data-analytics",
+      "data-analytics",
+      "data-analytics"
+    ],
+    "ours": {
+      "ids": [
+        "p0",
+        "p5",
+        "p4",
+        "p2"
+      ],
+      "shares": {
+        "data-analytics": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p0",
+        "p2",
+        "p5",
+        "p7"
+      ],
+      "shares": {
+        "data-analytics": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "21",
+    "target": "security",
+    "count": 4,
+    "project_roles": [
+      "data-science",
+      "security",
+      "security",
+      "ai-research",
+      "machine-learning",
+      "ai-programs",
+      "security",
+      "security"
+    ],
+    "ours": {
+      "ids": [
+        "p6",
+        "p7",
+        "p2",
+        "p1"
+      ],
+      "shares": {
+        "security": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p6",
+        "p2",
+        "p7",
+        "p1"
+      ],
+      "shares": {
+        "security": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "data-engineering": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      0,
+      0
+    ],
+    "gap": false
+  },
+  {
+    "id": "22",
+    "target": "data-engineering",
+    "count": 5,
+    "project_roles": [
+      "data-engineering",
+      "data-engineering",
+      "machine-learning",
+      "data-engineering",
+      "data-engineering",
+      "data-engineering",
+      "ai-engineering",
+      "none"
+    ],
+    "ours": {
+      "ids": [
+        "p0",
+        "p4",
+        "p5",
+        "p1"
+      ],
+      "shares": {
+        "data-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p4",
+        "p1",
+        "p3",
+        "p0"
+      ],
+      "shares": {
+        "data-engineering": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "ai-research": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      -1
+    ],
+    "gap": false
+  },
+  {
+    "id": "23",
+    "target": "ai-research",
+    "count": 6,
+    "project_roles": [
+      "data-analytics",
+      "none",
+      "ai-research",
+      "ai-research",
+      "ai-research",
+      "ai-research",
+      "ai-research",
+      "ai-engineering"
+    ],
+    "ours": {
+      "ids": [
+        "p4",
+        "p3",
+        "p5",
+        "p2"
+      ],
+      "shares": {
+        "ai-research": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "previous": {
+      "ids": [
+        "p4",
+        "p3",
+        "p5",
+        "p6"
+      ],
+      "shares": {
+        "ai-research": 100,
+        "ai-programs": 0,
+        "data-science": 0,
+        "ai-engineering": 0,
+        "machine-learning": 0,
+        "data-analytics": 0,
+        "security": 0,
+        "data-engineering": 0,
+        "none": 0
+      }
+    },
+    "votes": [
+      -1,
+      0
+    ],
+    "gap": false
+  }
+]

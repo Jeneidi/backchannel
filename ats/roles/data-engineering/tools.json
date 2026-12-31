@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 43,
+      "required": 43,
+      "preferred": 0,
+      "lift": 1.09
+    },
+    "student": {
+      "companies": 26,
+      "required": 20,
+      "preferred": 6,
+      "lift": 1.153
+    }
+  },
+  {
+    "name": "SQL",
+    "experienced": {
+      "companies": 38,
+      "required": 37,
+      "preferred": 1,
+      "lift": 1.502
+    },
+    "student": {
+      "companies": 25,
+      "required": 22,
+      "preferred": 3,
+      "lift": 1.884
+    }
+  },
+  {
+    "name": "Spark",
+    "experienced": {
+      "companies": 28,
+      "required": 25,
+      "preferred": 3,
+      "lift": 3.469
+    },
+    "student": {
+      "companies": 7,
+      "required": 5,
+      "preferred": 2,
+      "lift": 3.166
+    }
+  },
+  {
+    "name": "PySpark",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 1.406
+    },
+    "student": {
+      "companies": 4,
+      "required": 2,
+      "preferred": 2,
+      "lift": 10.29
+    }
+  },
+  {
+    "name": "Airflow",
+    "experienced": {
+      "companies": 33,
+      "required": 30,
+      "preferred": 3,
+      "lift": 5.623
+    },
+    "student": {
+      "companies": 4,
+      "required": 3,
+      "preferred": 1,
+      "lift": 8.575
+    }
+  },
+  {
+    "name": "Kafka",
+    "experienced": {
+      "companies": 29,
+      "required": 25,
+      "preferred": 4,
+      "lift": 7.667
+    },
+    "student": {
+      "companies": 2,
+      "required": 1,
+      "preferred": 1,
+      "lift": 15.435
+    }
+  },
+  {
+    "name": "dbt",
+    "experienced": {
+      "companies": 24,
+      "required": 20,
+      "preferred": 4,
+      "lift": 4.016
+    },
+    "student": {
+      "companies": 7,
+      "required": 4,
+      "preferred": 3,
+      "lift": 11.76
+    }
+  },
+  {
+    "name": "Snowflake",
+    "experienced": {
+      "companies": 30,
+      "required": 27,
+      "preferred": 3,
+      "lift": 2.954
+    },
+    "student": {
+      "companies": 8,
+      "required": 5,
+      "preferred": 3,
+      "lift": 4.027
+    }
+  },
+  {
+    "name": "Databricks",
+    "experienced": {
+      "companies": 15,
+      "required": 13,
+      "preferred": 2,
+      "lift": 2.57
+    },
+    "student": {
+      "companies": 9,
+      "required": 7,
+      "preferred": 2,
+      "lift": 5.145
+    }
+  },
+  {
+    "name": "BigQuery",
+    "experienced": {
+      "companies": 11,
+      "required": 10,
+      "preferred": 1,
+      "lift": 2.327
+    },
+    "student": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 3.43
+    }
+  },
+  {
+    "name": "AWS",
+    "experienced": {
+      "companies": 28,
+      "required": 25,
+      "preferred": 3,
+      "lift": 1.538
+    },
+    "student": {
+      "companies": 12,
+      "required": 8,
+      "preferred": 4,
+      "lift": 3.04
+    }
+  },
+  {
+    "name": "Scala",
+    "experienced": {
+      "companies": 10,
+      "required": 10,
+      "preferred": 0,
+      "lift": 6.872
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 3.43
+    }
+  }
+]

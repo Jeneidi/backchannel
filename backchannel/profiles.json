@@ -1,0 +1,5078 @@
+{
+ "ai-engineering": {
+  "companies": 26,
+  "gates": {
+   "PhD": 0.057349,
+   "authorization": 0,
+   "clearance": 0.043661,
+   "degree": 0.207778,
+   "graduation": 0.00707,
+   "location": 1.0,
+   "years": 0.65955
+  },
+  "levels": {
+   "entry": 7,
+   "experienced": 86,
+   "intern": 7,
+   "unspecified": 105
+  },
+  "needs": {
+   "A/B-testing": {
+    "count": 9,
+    "other": 0.060783,
+    "preferred": 0.016827,
+    "rate": 0.028846,
+    "required": 0,
+    "weight": 0.016226
+   },
+   "APIs": {
+    "count": 71,
+    "other": 0.184395,
+    "preferred": 0.07832,
+    "rate": 0.495459,
+    "required": 0.301673,
+    "weight": 0.415886
+   },
+   "AWS": {
+    "count": 31,
+    "other": 0.149648,
+    "preferred": 0.008304,
+    "rate": 0.112279,
+    "required": 0.076923,
+    "weight": 0.098659
+   },
+   "AWS or Azure or GCP": {
+    "count": 40,
+    "other": 0.043026,
+    "preferred": 0.019231,
+    "rate": 0.124688,
+    "required": 0.086226,
+    "weight": 0.108342
+   },
+   "AWS or Azure or GCP or Spark": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.002404,
+    "rate": 0.002404,
+    "required": 0,
+    "weight": 0.001202
+   },
+   "AWS or GCP": {
+    "count": 1,
+    "other": 0.027645,
+    "preferred": 0,
+    "rate": 0.012821,
+    "required": 0.012821,
+    "weight": 0.012821
+   },
+   "Airflow": {
+    "count": 3,
+    "other": 0.143636,
+    "preferred": 0.01511,
+    "rate": 0.020604,
+    "required": 0.005495,
+    "weight": 0.013049
+   },
+   "Azure": {
+    "count": 20,
+    "other": 0.056364,
+    "preferred": 0.002404,
+    "rate": 0.066506,
+    "required": 0.064103,
+    "weight": 0.065304
+   },
+   "BigQuery": {
+    "count": 9,
+    "other": 0.076036,
+    "preferred": 0.011905,
+    "rate": 0.024725,
+    "required": 0.012821,
+    "weight": 0.018773
+   },
+   "C++": {
+    "count": 2,
+    "other": 0.038767,
+    "preferred": 0,
+    "rate": 0.039231,
+    "required": 0.038462,
+    "weight": 0.038962
+   },
+   "C++ or Go or Java or JavaScript or Python or TypeScript": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000769,
+    "required": 0,
+    "weight": 0.0005
+   },
+   "C++ or Go or Java or Python": {
+    "count": 3,
+    "other": 0.004271,
+    "preferred": 0,
+    "rate": 0.007212,
+    "required": 0.004808,
+    "weight": 0.00637
+   },
+   "C++ or Java or JavaScript or Python or SQL or Spark or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.001538,
+    "required": 0,
+    "weight": 0.001
+   },
+   "C++ or Java or JavaScript or Python or TypeScript": {
+    "count": 36,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.027692,
+    "required": 0.001538,
+    "weight": 0.018538
+   },
+   "C++ or Java or Python or Rust": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000769,
+    "required": 0,
+    "weight": 0.0005
+   },
+   "C++ or Java or TypeScript": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.002404,
+    "required": 0.002404,
+    "weight": 0.002404
+   },
+   "Docker": {
+    "count": 19,
+    "other": 0.030269,
+    "preferred": 0.022404,
+    "rate": 0.083842,
+    "required": 0.044185,
+    "weight": 0.066601
+   },
+   "Docker or Kubernetes": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.005495,
+    "required": 0.005495,
+    "weight": 0.005495
+   },
+   "ETL": {
+    "count": 3,
+    "other": 0.090323,
+    "preferred": 0.002404,
+    "rate": 0.005723,
+    "required": 0.000916,
+    "weight": 0.00368
+   },
+   "ETL or data-quality or pipelines": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.000916,
+    "rate": 0.000916,
+    "required": 0,
+    "weight": 0.000458
+   },
+   "GCP": {
+    "count": 23,
+    "other": 0.075492,
+    "preferred": 0.002404,
+    "rate": 0.130609,
+    "required": 0.128205,
+    "weight": 0.129407
+   },
+   "GPUs": {
+    "count": 5,
+    "other": 0.123298,
+    "preferred": 0.013265,
+    "rate": 0.03799,
+    "required": 0.024725,
+    "weight": 0.031358
+   },
+   "Go": {
+    "count": 15,
+    "other": 0.079448,
+    "preferred": 0,
+    "rate": 0.057812,
+    "required": 0.017253,
+    "weight": 0.043616
+   },
+   "Go or Java or JavaScript or Python or Scala or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.001832,
+    "required": 0.001832,
+    "weight": 0.001832
+   },
+   "Go or Java or Python": {
+    "count": 1,
+    "other": 0.002222,
+    "preferred": 0,
+    "rate": 0.012821,
+    "required": 0.012821,
+    "weight": 0.012821
+   },
+   "Go or Python": {
+    "count": 1,
+    "other": 0.008732,
+    "preferred": 0,
+    "rate": 0.005495,
+    "required": 0.005495,
+    "weight": 0.005495
+   },
+   "Go or Python or Rust": {
+    "count": 1,
+    "other": 0.002257,
+    "preferred": 0,
+    "rate": 0.003497,
+    "required": 0,
+    "weight": 0.002273
+   },
+   "Go or Python or Scala": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.012821,
+    "required": 0.012821,
+    "weight": 0.012821
+   },
+   "Go or Python or TypeScript": {
+    "count": 2,
+    "other": 0.014323,
+    "preferred": 0,
+    "rate": 0.010989,
+    "required": 0.010989,
+    "weight": 0.010989
+   },
+   "IAM": {
+    "count": 3,
+    "other": 0.038419,
+    "preferred": 0.038462,
+    "rate": 0.052198,
+    "required": 0,
+    "weight": 0.028159
+   },
+   "JAX or PyTorch": {
+    "count": 1,
+    "other": 0.011795,
+    "preferred": 0,
+    "rate": 0.005495,
+    "required": 0.005495,
+    "weight": 0.005495
+   },
+   "Java": {
+    "count": 16,
+    "other": 0.041149,
+    "preferred": 0,
+    "rate": 0.042821,
+    "required": 0.01359,
+    "weight": 0.03259
+   },
+   "Java or JavaScript or Python or SQL or Scala or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.001832,
+    "required": 0.001832,
+    "weight": 0.001832
+   },
+   "Java or JavaScript or Python or TypeScript": {
+    "count": 9,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.008242,
+    "required": 0.008242,
+    "weight": 0.008242
+   },
+   "JavaScript": {
+    "count": 13,
+    "other": 0.00857,
+    "preferred": 0.004808,
+    "rate": 0.042276,
+    "required": 0.031218,
+    "weight": 0.037684
+   },
+   "JavaScript or Python or Scala or TypeScript": {
+    "count": 12,
+    "other": 0.002604,
+    "preferred": 0,
+    "rate": 0.010989,
+    "required": 0.010989,
+    "weight": 0.010989
+   },
+   "JavaScript or Python or TypeScript": {
+    "count": 3,
+    "other": 0.001736,
+    "preferred": 0.012821,
+    "rate": 0.021902,
+    "required": 0.009081,
+    "weight": 0.015491
+   },
+   "JavaScript or TypeScript": {
+    "count": 1,
+    "other": 0.006667,
+    "preferred": 0,
+    "rate": 0.000916,
+    "required": 0.000916,
+    "weight": 0.000916
+   },
+   "Kafka": {
+    "count": 2,
+    "other": 0.062242,
+    "preferred": 0,
+    "rate": 0.001832,
+    "required": 0.001832,
+    "weight": 0.001832
+   },
+   "Kubernetes": {
+    "count": 23,
+    "other": 0.168022,
+    "preferred": 0.022404,
+    "rate": 0.113895,
+    "required": 0.087225,
+    "weight": 0.1012
+   },
+   "LLMs": {
+    "count": 89,
+    "other": 0.406505,
+    "preferred": 0.130746,
+    "rate": 0.608475,
+    "required": 0.34849,
+    "weight": 0.497869
+   },
+   "LLMs or ML": {
+    "count": 1,
+    "other": 0.010143,
+    "preferred": 0,
+    "rate": 0.009615,
+    "required": 0.009615,
+    "weight": 0.009615
+   },
+   "LLMs or agents": {
+    "count": 10,
+    "other": 0.014027,
+    "preferred": 0,
+    "rate": 0.047276,
+    "required": 0.035256,
+    "weight": 0.043069
+   },
+   "Linux": {
+    "count": 7,
+    "other": 0.027239,
+    "preferred": 0.000769,
+    "rate": 0.017199,
+    "required": 0.007898,
+    "weight": 0.013828
+   },
+   "ML": {
+    "count": 75,
+    "other": 0.551643,
+    "preferred": 0.047212,
+    "rate": 0.320417,
+    "required": 0.23054,
+    "weight": 0.281878
+   },
+   "ML or agents": {
+    "count": 6,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.014423,
+    "required": 0.004808,
+    "weight": 0.011058
+   },
+   "PyTorch": {
+    "count": 10,
+    "other": 0.087882,
+    "preferred": 0.009615,
+    "rate": 0.017857,
+    "required": 0.008242,
+    "weight": 0.013049
+   },
+   "Python": {
+    "count": 76,
+    "other": 0.541053,
+    "preferred": 0.140235,
+    "rate": 0.418268,
+    "required": 0.200693,
+    "weight": 0.321081
+   },
+   "Python or Scala": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.001832,
+    "required": 0.001832,
+    "weight": 0.001832
+   },
+   "Python or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.012821,
+    "rate": 0.051282,
+    "required": 0.038462,
+    "weight": 0.044872
+   },
+   "R": {
+    "count": 3,
+    "other": 0.023504,
+    "preferred": 0.002308,
+    "rate": 0.002308,
+    "required": 0,
+    "weight": 0.001154
+   },
+   "Rust": {
+    "count": 10,
+    "other": 0.019047,
+    "preferred": 0,
+    "rate": 0.044351,
+    "required": 0.016484,
+    "weight": 0.034597
+   },
+   "SQL": {
+    "count": 25,
+    "other": 0.464454,
+    "preferred": 0.028704,
+    "rate": 0.151383,
+    "required": 0.076236,
+    "weight": 0.120776
+   },
+   "Snowflake": {
+    "count": 24,
+    "other": 0.236128,
+    "preferred": 0.023237,
+    "rate": 0.057692,
+    "required": 0.019231,
+    "weight": 0.040745
+   },
+   "Spark": {
+    "count": 33,
+    "other": 0.093748,
+    "preferred": 0.010073,
+    "rate": 0.029194,
+    "required": 0.013736,
+    "weight": 0.022273
+   },
+   "Spark or retrieval": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.009615,
+    "rate": 0.009615,
+    "required": 0,
+    "weight": 0.004808
+   },
+   "TypeScript": {
+    "count": 33,
+    "other": 0.062602,
+    "preferred": 0.060096,
+    "rate": 0.222835,
+    "required": 0.107853,
+    "weight": 0.173577
+   },
+   "agents": {
+    "count": 134,
+    "other": 0.54247,
+    "preferred": 0.145238,
+    "rate": 0.752942,
+    "required": 0.386723,
+    "weight": 0.60298
+   },
+   "agents or retrieval": {
+    "count": 6,
+    "other": 0.004142,
+    "preferred": 0.007212,
+    "rate": 0.023504,
+    "required": 0.006677,
+    "weight": 0.016533
+   },
+   "algorithms": {
+    "count": 7,
+    "other": 0.065321,
+    "preferred": 0,
+    "rate": 0.061699,
+    "required": 0.013622,
+    "weight": 0.044872
+   },
+   "automation": {
+    "count": 52,
+    "other": 0.394357,
+    "preferred": 0.067439,
+    "rate": 0.390602,
+    "required": 0.115064,
+    "weight": 0.284048
+   },
+   "automation or integrations": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000916,
+    "required": 0.000916,
+    "weight": 0.000916
+   },
+   "customers": {
+    "count": 188,
+    "other": 0.553191,
+    "preferred": 0.079331,
+    "rate": 0.783553,
+    "required": 0.476007,
+    "weight": 0.664012
+   },
+   "customers or stakeholders": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.013889,
+    "required": 0.013889,
+    "weight": 0.013889
+   },
+   "dashboards": {
+    "count": 5,
+    "other": 0.231362,
+    "preferred": 0.038462,
+    "rate": 0.06147,
+    "required": 0,
+    "weight": 0.034186
+   },
+   "data-quality": {
+    "count": 5,
+    "other": 0.189419,
+    "preferred": 0,
+    "rate": 0.049679,
+    "required": 0,
+    "weight": 0.032292
+   },
+   "deep-learning": {
+    "count": 2,
+    "other": 0.087482,
+    "preferred": 0.009615,
+    "rate": 0.01511,
+    "required": 0.005495,
+    "weight": 0.010302
+   },
+   "detection": {
+    "count": 2,
+    "other": 0.171047,
+    "preferred": 0,
+    "rate": 0.001832,
+    "required": 0,
+    "weight": 0.00119
+   },
+   "distributed-systems": {
+    "count": 22,
+    "other": 0.114864,
+    "preferred": 0.009081,
+    "rate": 0.114869,
+    "required": 0.098672,
+    "weight": 0.107838
+   },
+   "embeddings": {
+    "count": 25,
+    "other": 0.045432,
+    "preferred": 0.012019,
+    "rate": 0.092449,
+    "required": 0.000769,
+    "weight": 0.058558
+   },
+   "evaluations": {
+    "count": 121,
+    "other": 0.581238,
+    "preferred": 0.148848,
+    "rate": 0.727799,
+    "required": 0.326412,
+    "weight": 0.564986
+   },
+   "evaluations or experiments": {
+    "count": 1,
+    "other": 0.006667,
+    "preferred": 0,
+    "rate": 0.009615,
+    "required": 0,
+    "weight": 0.00625
+   },
+   "evaluations or pipelines": {
+    "count": 1,
+    "other": 0.00901,
+    "preferred": 0,
+    "rate": 0.002404,
+    "required": 0,
+    "weight": 0.001563
+   },
+   "evaluations or workflows": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000769,
+    "required": 0,
+    "weight": 0.0005
+   },
+   "experiments": {
+    "count": 36,
+    "other": 0.378274,
+    "preferred": 0.016827,
+    "rate": 0.192543,
+    "required": 0.053571,
+    "weight": 0.141379
+   },
+   "fine-tuning": {
+    "count": 21,
+    "other": 0.119774,
+    "preferred": 0.022321,
+    "rate": 0.098106,
+    "required": 0.053381,
+    "weight": 0.079104
+   },
+   "forecasting": {
+    "count": 3,
+    "other": 0.107698,
+    "preferred": 0,
+    "rate": 0.009907,
+    "required": 0,
+    "weight": 0.006439
+   },
+   "incident-response": {
+    "count": 10,
+    "other": 0.100705,
+    "preferred": 0,
+    "rate": 0.043706,
+    "required": 0.026474,
+    "weight": 0.037675
+   },
+   "inference": {
+    "count": 15,
+    "other": 0.28651,
+    "preferred": 0.004274,
+    "rate": 0.122749,
+    "required": 0.03022,
+    "weight": 0.089723
+   },
+   "integrations": {
+    "count": 123,
+    "other": 0.297799,
+    "preferred": 0.056777,
+    "rate": 0.619199,
+    "required": 0.291348,
+    "weight": 0.495935
+   },
+   "integrations or production": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004808,
+    "required": 0.004808,
+    "weight": 0.004808
+   },
+   "latency": {
+    "count": 27,
+    "other": 0.146638,
+    "preferred": 0.006677,
+    "rate": 0.129762,
+    "required": 0.002404,
+    "weight": 0.084185
+   },
+   "mathematics": {
+    "count": 56,
+    "other": 0.163987,
+    "preferred": 0.059615,
+    "rate": 0.114693,
+    "required": 0.051136,
+    "weight": 0.083506
+   },
+   "metrics": {
+    "count": 28,
+    "other": 0.380915,
+    "preferred": 0.002404,
+    "rate": 0.232549,
+    "required": 0.067193,
+    "weight": 0.174314
+   },
+   "monitoring": {
+    "count": 30,
+    "other": 0.221203,
+    "preferred": 0.024954,
+    "rate": 0.154438,
+    "required": 0.056152,
+    "weight": 0.116295
+   },
+   "network-security": {
+    "count": 1,
+    "other": 0.007515,
+    "preferred": 0.003497,
+    "rate": 0.003497,
+    "required": 0,
+    "weight": 0.001748
+   },
+   "papers": {
+    "count": 13,
+    "other": 0.176922,
+    "preferred": 0.032967,
+    "rate": 0.063255,
+    "required": 0.023077,
+    "weight": 0.044248
+   },
+   "pipelines": {
+    "count": 73,
+    "other": 0.503282,
+    "preferred": 0.03457,
+    "rate": 0.401662,
+    "required": 0.1462,
+    "weight": 0.307065
+   },
+   "production": {
+    "count": 199,
+    "other": 0.629253,
+    "preferred": 0.098825,
+    "rate": 0.902494,
+    "required": 0.544537,
+    "weight": 0.762385
+   },
+   "prompts": {
+    "count": 36,
+    "other": 0.067745,
+    "preferred": 0.045513,
+    "rate": 0.287497,
+    "required": 0.12426,
+    "weight": 0.223537
+   },
+   "prototyping": {
+    "count": 60,
+    "other": 0.10748,
+    "preferred": 0.012821,
+    "rate": 0.375021,
+    "required": 0.056777,
+    "weight": 0.261712
+   },
+   "regression": {
+    "count": 10,
+    "other": 0.066574,
+    "preferred": 0.004808,
+    "rate": 0.080929,
+    "required": 0.038462,
+    "weight": 0.065345
+   },
+   "reinforcement-learning": {
+    "count": 7,
+    "other": 0.101459,
+    "preferred": 0.027816,
+    "rate": 0.066277,
+    "required": 0,
+    "weight": 0.038908
+   },
+   "reinforcement-learning or training": {
+    "count": 1,
+    "other": 0.001667,
+    "preferred": 0.009615,
+    "rate": 0.009615,
+    "required": 0,
+    "weight": 0.004808
+   },
+   "reporting": {
+    "count": 36,
+    "other": 0.248003,
+    "preferred": 0.005495,
+    "rate": 0.067189,
+    "required": 0.002308,
+    "weight": 0.043656
+   },
+   "research": {
+    "count": 36,
+    "other": 0.395638,
+    "preferred": 0.03125,
+    "rate": 0.179226,
+    "required": 0.025037,
+    "weight": 0.120572
+   },
+   "retrieval": {
+    "count": 45,
+    "other": 0.123303,
+    "preferred": 0.05235,
+    "rate": 0.205433,
+    "required": 0.112904,
+    "weight": 0.165196
+   },
+   "security": {
+    "count": 89,
+    "other": 0.374568,
+    "preferred": 0.05371,
+    "rate": 0.390014,
+    "required": 0.169968,
+    "weight": 0.304941
+   },
+   "stakeholders": {
+    "count": 98,
+    "other": 0.363284,
+    "preferred": 0.038843,
+    "rate": 0.466293,
+    "required": 0.242576,
+    "weight": 0.382166
+   },
+   "statistics": {
+    "count": 17,
+    "other": 0.246935,
+    "preferred": 0.011923,
+    "rate": 0.034473,
+    "required": 0.020147,
+    "weight": 0.027671
+   },
+   "threats": {
+    "count": 2,
+    "other": 0.144426,
+    "preferred": 0,
+    "rate": 0.016317,
+    "required": 0,
+    "weight": 0.010606
+   },
+   "training": {
+    "count": 16,
+    "other": 0.231504,
+    "preferred": 0.028846,
+    "rate": 0.129693,
+    "required": 0.051854,
+    "weight": 0.098123
+   },
+   "visualization": {
+    "count": 7,
+    "other": 0.058777,
+    "preferred": 0,
+    "rate": 0.023383,
+    "required": 0,
+    "weight": 0.015199
+   },
+   "vulnerabilities": {
+    "count": 1,
+    "other": 0.096391,
+    "preferred": 0,
+    "rate": 0.000769,
+    "required": 0,
+    "weight": 0.0005
+   },
+   "warehouses": {
+    "count": 10,
+    "other": 0.174546,
+    "preferred": 0.007898,
+    "rate": 0.072115,
+    "required": 0.018544,
+    "weight": 0.052181
+   },
+   "workflows": {
+    "count": 107,
+    "other": 0.45389,
+    "preferred": 0.111584,
+    "rate": 0.624669,
+    "required": 0.1759,
+    "weight": 0.450862
+   }
+  },
+  "posts": 205,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.408092,
+   "Build a monitored pipeline with replay tests": 0.554104,
+   "Deploy a customer workflow and document adoption": 0.951923,
+   "Detect a simulated incident and write a response timeline": 0.405092,
+   "Estimate the effect of a product change": 0.149348,
+   "Publish a dashboard with a decision memo": 0.437566,
+   "Replicate a paper and publish the error analysis": 0.408642,
+   "Ship an API and measure latency": 0.958042,
+   "Test a retrieval agent on a labelled question set": 0.918998
+  }
+ },
+ "ai-research": {
+  "companies": 21,
+  "gates": {
+   "PhD": 0.461544,
+   "authorization": 0,
+   "clearance": 0,
+   "degree": 0.607143,
+   "graduation": 0,
+   "location": 1.0,
+   "years": 0.289064
+  },
+  "levels": {
+   "entry": 1,
+   "experienced": 22,
+   "intern": 5,
+   "unspecified": 54
+  },
+  "needs": {
+   "APIs": {
+    "count": 8,
+    "other": 0.240517,
+    "preferred": 0.015873,
+    "rate": 0.15873,
+    "required": 0.071429,
+    "weight": 0.125794
+   },
+   "AWS": {
+    "count": 1,
+    "other": 0.166377,
+    "preferred": 0.011905,
+    "rate": 0.011905,
+    "required": 0,
+    "weight": 0.005952
+   },
+   "AWS or GCP": {
+    "count": 1,
+    "other": 0.028459,
+    "preferred": 0.007937,
+    "rate": 0.007937,
+    "required": 0,
+    "weight": 0.003968
+   },
+   "BigQuery": {
+    "count": 2,
+    "other": 0.069574,
+    "preferred": 0.047619,
+    "rate": 0.063492,
+    "required": 0.015873,
+    "weight": 0.039683
+   },
+   "C++": {
+    "count": 7,
+    "other": 0.034884,
+    "preferred": 0,
+    "rate": 0.06253,
+    "required": 0.03343,
+    "weight": 0.052345
+   },
+   "C++ or CUDA": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.02381,
+    "rate": 0.02381,
+    "required": 0,
+    "weight": 0.011905
+   },
+   "C++ or CUDA or Rust": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.005291,
+    "required": 0,
+    "weight": 0.003439
+   },
+   "C++ or Python": {
+    "count": 3,
+    "other": 0.00998,
+    "preferred": 0,
+    "rate": 0.020202,
+    "required": 0.020202,
+    "weight": 0.020202
+   },
+   "CUDA": {
+    "count": 7,
+    "other": 0.016732,
+    "preferred": 0.029101,
+    "rate": 0.080688,
+    "required": 0.051587,
+    "weight": 0.066138
+   },
+   "ETL": {
+    "count": 1,
+    "other": 0.08334,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0,
+    "weight": 0.030952
+   },
+   "GCP": {
+    "count": 1,
+    "other": 0.095276,
+    "preferred": 0.011905,
+    "rate": 0.011905,
+    "required": 0,
+    "weight": 0.005952
+   },
+   "GPUs": {
+    "count": 13,
+    "other": 0.105095,
+    "preferred": 0.005291,
+    "rate": 0.147203,
+    "required": 0.080688,
+    "weight": 0.123129
+   },
+   "JAX": {
+    "count": 11,
+    "other": 0.006296,
+    "preferred": 0,
+    "rate": 0.08287,
+    "required": 0.05906,
+    "weight": 0.074536
+   },
+   "JAX or PyTorch": {
+    "count": 5,
+    "other": 0.003833,
+    "preferred": 0.019841,
+    "rate": 0.053271,
+    "required": 0.004329,
+    "weight": 0.033165
+   },
+   "JAX or PyTorch or TensorFlow": {
+    "count": 2,
+    "other": 0.008452,
+    "preferred": 0.007937,
+    "rate": 0.012266,
+    "required": 0.004329,
+    "weight": 0.008297
+   },
+   "Kubernetes": {
+    "count": 4,
+    "other": 0.179508,
+    "preferred": 0.033069,
+    "rate": 0.044974,
+    "required": 0,
+    "weight": 0.024272
+   },
+   "LLMs": {
+    "count": 53,
+    "other": 0.405063,
+    "preferred": 0.196145,
+    "rate": 0.61713,
+    "required": 0.226974,
+    "weight": 0.451154
+   },
+   "ML": {
+    "count": 71,
+    "other": 0.465159,
+    "preferred": 0.169312,
+    "rate": 0.839322,
+    "required": 0.470803,
+    "weight": 0.684943
+   },
+   "ML or distributed-systems": {
+    "count": 3,
+    "other": 0.000741,
+    "preferred": 0,
+    "rate": 0.018896,
+    "required": 0.005291,
+    "weight": 0.014135
+   },
+   "ML or production": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.009524,
+    "required": 0,
+    "weight": 0.00619
+   },
+   "ML or statistics": {
+    "count": 2,
+    "other": 0.008413,
+    "preferred": 0,
+    "rate": 0.051948,
+    "required": 0.004329,
+    "weight": 0.035281
+   },
+   "NLP": {
+    "count": 6,
+    "other": 0.023869,
+    "preferred": 0.083333,
+    "rate": 0.100794,
+    "required": 0.01746,
+    "weight": 0.059127
+   },
+   "PyTorch": {
+    "count": 20,
+    "other": 0.048623,
+    "preferred": 0.011905,
+    "rate": 0.253408,
+    "required": 0.149969,
+    "weight": 0.215419
+   },
+   "PyTorch or Python": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.02381,
+    "rate": 0.02381,
+    "required": 0,
+    "weight": 0.011905
+   },
+   "Python": {
+    "count": 35,
+    "other": 0.543004,
+    "preferred": 0.031746,
+    "rate": 0.406566,
+    "required": 0.209476,
+    "weight": 0.332822
+   },
+   "Python or R or SQL": {
+    "count": 1,
+    "other": 0.010714,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0.047619,
+    "weight": 0.047619
+   },
+   "Python or SQL": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.047619,
+    "rate": 0.047619,
+    "required": 0,
+    "weight": 0.02381
+   },
+   "Rust": {
+    "count": 2,
+    "other": 0.024675,
+    "preferred": 0,
+    "rate": 0.010582,
+    "required": 0.005291,
+    "weight": 0.00873
+   },
+   "SQL": {
+    "count": 5,
+    "other": 0.475134,
+    "preferred": 0,
+    "rate": 0.087302,
+    "required": 0.039683,
+    "weight": 0.070635
+   },
+   "Snowflake": {
+    "count": 6,
+    "other": 0.221934,
+    "preferred": 0.071429,
+    "rate": 0.142857,
+    "required": 0.02381,
+    "weight": 0.090476
+   },
+   "TensorFlow": {
+    "count": 11,
+    "other": 0.014268,
+    "preferred": 0,
+    "rate": 0.075878,
+    "required": 0.029582,
+    "weight": 0.059674
+   },
+   "agents": {
+    "count": 53,
+    "other": 0.551277,
+    "preferred": 0.107521,
+    "rate": 0.700096,
+    "required": 0.187831,
+    "weight": 0.504675
+   },
+   "algorithms": {
+    "count": 14,
+    "other": 0.049822,
+    "preferred": 0,
+    "rate": 0.15469,
+    "required": 0.02381,
+    "weight": 0.108882
+   },
+   "automation": {
+    "count": 18,
+    "other": 0.415901,
+    "preferred": 0.030612,
+    "rate": 0.261338,
+    "required": 0.068027,
+    "weight": 0.189087
+   },
+   "automation or fine-tuning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.007937,
+    "rate": 0.007937,
+    "required": 0,
+    "weight": 0.003968
+   },
+   "causal-inference": {
+    "count": 2,
+    "other": 0.06801,
+    "preferred": 0.047619,
+    "rate": 0.095238,
+    "required": 0.047619,
+    "weight": 0.071429
+   },
+   "computer-vision": {
+    "count": 1,
+    "other": 0.007513,
+    "preferred": 0,
+    "rate": 0.009524,
+    "required": 0.009524,
+    "weight": 0.009524
+   },
+   "customers": {
+    "count": 45,
+    "other": 0.581931,
+    "preferred": 0.039683,
+    "rate": 0.611111,
+    "required": 0.083333,
+    "weight": 0.420437
+   },
+   "dashboards": {
+    "count": 3,
+    "other": 0.23808,
+    "preferred": 0,
+    "rate": 0.021164,
+    "required": 0,
+    "weight": 0.013757
+   },
+   "data-quality": {
+    "count": 10,
+    "other": 0.180219,
+    "preferred": 0,
+    "rate": 0.104875,
+    "required": 0.047619,
+    "weight": 0.084836
+   },
+   "dbt": {
+    "count": 1,
+    "other": 0.235042,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0,
+    "weight": 0.030952
+   },
+   "deep-learning": {
+    "count": 22,
+    "other": 0.053717,
+    "preferred": 0.035714,
+    "rate": 0.217701,
+    "required": 0.101732,
+    "weight": 0.171754
+   },
+   "detection": {
+    "count": 7,
+    "other": 0.156538,
+    "preferred": 0,
+    "rate": 0.088889,
+    "required": 0.007937,
+    "weight": 0.060556
+   },
+   "distributed-systems": {
+    "count": 5,
+    "other": 0.125411,
+    "preferred": 0.005291,
+    "rate": 0.051587,
+    "required": 0.011905,
+    "weight": 0.036905
+   },
+   "distributed-systems or research": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.013605,
+    "required": 0.013605,
+    "weight": 0.013605
+   },
+   "embeddings": {
+    "count": 1,
+    "other": 0.060119,
+    "preferred": 0,
+    "rate": 0.004329,
+    "required": 0.004329,
+    "weight": 0.004329
+   },
+   "evaluations": {
+    "count": 74,
+    "other": 0.551143,
+    "preferred": 0.146825,
+    "rate": 0.908369,
+    "required": 0.281883,
+    "weight": 0.667076
+   },
+   "evaluations or fine-tuning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.011905,
+    "rate": 0.011905,
+    "required": 0,
+    "weight": 0.005952
+   },
+   "evaluations or pipelines": {
+    "count": 2,
+    "other": 0.007647,
+    "preferred": 0,
+    "rate": 0.010582,
+    "required": 0,
+    "weight": 0.006878
+   },
+   "evaluations or research": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0.047619,
+    "weight": 0.047619
+   },
+   "evaluations or training": {
+    "count": 3,
+    "other": 0.0,
+    "preferred": 0.02381,
+    "rate": 0.02381,
+    "required": 0,
+    "weight": 0.011905
+   },
+   "experiments": {
+    "count": 47,
+    "other": 0.312625,
+    "preferred": 0.055556,
+    "rate": 0.586436,
+    "required": 0.264172,
+    "weight": 0.46531
+   },
+   "fine-tuning": {
+    "count": 22,
+    "other": 0.084947,
+    "preferred": 0.043651,
+    "rate": 0.307071,
+    "required": 0.060317,
+    "weight": 0.214159
+   },
+   "fine-tuning or reinforcement-learning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0.047619,
+    "weight": 0.047619
+   },
+   "forecasting": {
+    "count": 5,
+    "other": 0.096783,
+    "preferred": 0.011905,
+    "rate": 0.075397,
+    "required": 0.047619,
+    "weight": 0.063889
+   },
+   "incident-response": {
+    "count": 4,
+    "other": 0.103051,
+    "preferred": 0,
+    "rate": 0.02963,
+    "required": 0.019048,
+    "weight": 0.025926
+   },
+   "inference": {
+    "count": 30,
+    "other": 0.242668,
+    "preferred": 0.02381,
+    "rate": 0.385804,
+    "required": 0.153577,
+    "weight": 0.300953
+   },
+   "integrations": {
+    "count": 19,
+    "other": 0.350343,
+    "preferred": 0.007937,
+    "rate": 0.303937,
+    "required": 0.047619,
+    "weight": 0.213035
+   },
+   "latency": {
+    "count": 8,
+    "other": 0.157356,
+    "preferred": 0.007937,
+    "rate": 0.065457,
+    "required": 0.010582,
+    "weight": 0.04506
+   },
+   "mathematics": {
+    "count": 9,
+    "other": 0.147388,
+    "preferred": 0,
+    "rate": 0.214286,
+    "required": 0.103175,
+    "weight": 0.175397
+   },
+   "metrics": {
+    "count": 16,
+    "other": 0.388406,
+    "preferred": 0.011905,
+    "rate": 0.187607,
+    "required": 0.017934,
+    "weight": 0.126436
+   },
+   "monitoring": {
+    "count": 10,
+    "other": 0.221194,
+    "preferred": 0.031746,
+    "rate": 0.154497,
+    "required": 0.05291,
+    "weight": 0.11418
+   },
+   "papers": {
+    "count": 50,
+    "other": 0.108963,
+    "preferred": 0.214286,
+    "rate": 0.471009,
+    "required": 0.113867,
+    "weight": 0.313867
+   },
+   "pipelines": {
+    "count": 36,
+    "other": 0.500048,
+    "preferred": 0.043651,
+    "rate": 0.421061,
+    "required": 0.089002,
+    "weight": 0.298293
+   },
+   "production": {
+    "count": 53,
+    "other": 0.668641,
+    "preferred": 0.043651,
+    "rate": 0.666162,
+    "required": 0.268862,
+    "weight": 0.520559
+   },
+   "prompts": {
+    "count": 8,
+    "other": 0.101111,
+    "preferred": 0.007937,
+    "rate": 0.087302,
+    "required": 0,
+    "weight": 0.055556
+   },
+   "prototyping": {
+    "count": 16,
+    "other": 0.129623,
+    "preferred": 0.029101,
+    "rate": 0.24216,
+    "required": 0.015873,
+    "weight": 0.158594
+   },
+   "regression": {
+    "count": 6,
+    "other": 0.063219,
+    "preferred": 0,
+    "rate": 0.101058,
+    "required": 0,
+    "weight": 0.065688
+   },
+   "reinforcement-learning": {
+    "count": 34,
+    "other": 0.053823,
+    "preferred": 0.063492,
+    "rate": 0.352092,
+    "required": 0.085859,
+    "weight": 0.249387
+   },
+   "reporting": {
+    "count": 3,
+    "other": 0.252587,
+    "preferred": 0,
+    "rate": 0.039683,
+    "required": 0,
+    "weight": 0.025794
+   },
+   "research": {
+    "count": 78,
+    "other": 0.276759,
+    "preferred": 0.155123,
+    "rate": 0.892496,
+    "required": 0.454453,
+    "weight": 0.715913
+   },
+   "retrieval": {
+    "count": 8,
+    "other": 0.125267,
+    "preferred": 0.059524,
+    "rate": 0.193651,
+    "required": 0,
+    "weight": 0.116944
+   },
+   "security": {
+    "count": 21,
+    "other": 0.402666,
+    "preferred": 0.005291,
+    "rate": 0.221429,
+    "required": 0.059524,
+    "weight": 0.163968
+   },
+   "stakeholders": {
+    "count": 4,
+    "other": 0.42182,
+    "preferred": 0,
+    "rate": 0.115079,
+    "required": 0.055556,
+    "weight": 0.094246
+   },
+   "statistics": {
+    "count": 8,
+    "other": 0.220651,
+    "preferred": 0,
+    "rate": 0.192177,
+    "required": 0.132653,
+    "weight": 0.171344
+   },
+   "threats": {
+    "count": 2,
+    "other": 0.137886,
+    "preferred": 0,
+    "rate": 0.055556,
+    "required": 0,
+    "weight": 0.036111
+   },
+   "training": {
+    "count": 62,
+    "other": 0.143175,
+    "preferred": 0.053288,
+    "rate": 0.659668,
+    "required": 0.085343,
+    "weight": 0.450661
+   },
+   "visualization": {
+    "count": 1,
+    "other": 0.054738,
+    "preferred": 0,
+    "rate": 0.047619,
+    "required": 0.047619,
+    "weight": 0.047619
+   },
+   "workflows": {
+    "count": 25,
+    "other": 0.505224,
+    "preferred": 0.069161,
+    "rate": 0.316667,
+    "required": 0.08254,
+    "weight": 0.224348
+   }
+  },
+  "posts": 82,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.938889,
+   "Build a monitored pipeline with replay tests": 0.596722,
+   "Deploy a customer workflow and document adoption": 0.836724,
+   "Detect a simulated incident and write a response timeline": 0.254762,
+   "Estimate the effect of a product change": 0.260527,
+   "Publish a dashboard with a decision memo": 0.2802,
+   "Replicate a paper and publish the error analysis": 0.992063,
+   "Ship an API and measure latency": 0.823689,
+   "Test a retrieval agent on a labelled question set": 0.968254
+  }
+ },
+ "data-analytics": {
+  "companies": 17,
+  "gates": {
+   "PhD": 0.014706,
+   "authorization": 0.009804,
+   "clearance": 0.058824,
+   "degree": 0.215686,
+   "graduation": 0,
+   "location": 1.0,
+   "years": 0.632353
+  },
+  "levels": {
+   "experienced": 17,
+   "intern": 1,
+   "unspecified": 10
+  },
+  "needs": {
+   "A/B-testing": {
+    "count": 1,
+    "other": 0.063956,
+    "preferred": 0,
+    "rate": 0.009804,
+    "required": 0.009804,
+    "weight": 0.009804
+   },
+   "APIs": {
+    "count": 3,
+    "other": 0.244913,
+    "preferred": 0,
+    "rate": 0.132353,
+    "required": 0.058824,
+    "weight": 0.106618
+   },
+   "APIs or ETL": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "AWS": {
+    "count": 2,
+    "other": 0.165094,
+    "preferred": 0,
+    "rate": 0.019608,
+    "required": 0.019608,
+    "weight": 0.019608
+   },
+   "Airflow": {
+    "count": 4,
+    "other": 0.107855,
+    "preferred": 0.117647,
+    "rate": 0.235294,
+    "required": 0.117647,
+    "weight": 0.176471
+   },
+   "Airflow or dbt": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0.058824,
+    "weight": 0.058824
+   },
+   "BigQuery": {
+    "count": 1,
+    "other": 0.070352,
+    "preferred": 0.058824,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.029412
+   },
+   "ETL": {
+    "count": 4,
+    "other": 0.052061,
+    "preferred": 0.058824,
+    "rate": 0.235294,
+    "required": 0.058824,
+    "weight": 0.164706
+   },
+   "GPUs": {
+    "count": 3,
+    "other": 0.114923,
+    "preferred": 0,
+    "rate": 0.088235,
+    "required": 0,
+    "weight": 0.057353
+   },
+   "Kubernetes": {
+    "count": 2,
+    "other": 0.183736,
+    "preferred": 0,
+    "rate": 0.019608,
+    "required": 0.019608,
+    "weight": 0.019608
+   },
+   "LLMs": {
+    "count": 5,
+    "other": 0.473604,
+    "preferred": 0.088235,
+    "rate": 0.205882,
+    "required": 0.058824,
+    "weight": 0.141176
+   },
+   "Looker": {
+    "count": 4,
+    "other": 0.018478,
+    "preferred": 0.117647,
+    "rate": 0.176471,
+    "required": 0.058824,
+    "weight": 0.117647
+   },
+   "ML": {
+    "count": 5,
+    "other": 0.56583,
+    "preferred": 0.029412,
+    "rate": 0.235294,
+    "required": 0,
+    "weight": 0.148529
+   },
+   "NLP": {
+    "count": 1,
+    "other": 0.030863,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "Python": {
+    "count": 18,
+    "other": 0.51681,
+    "preferred": 0.147059,
+    "rate": 0.563725,
+    "required": 0.357843,
+    "weight": 0.469608
+   },
+   "Python or dbt": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0.058824,
+    "weight": 0.058824
+   },
+   "R": {
+    "count": 2,
+    "other": 0.009183,
+    "preferred": 0.058824,
+    "rate": 0.088235,
+    "required": 0,
+    "weight": 0.048529
+   },
+   "SQL": {
+    "count": 27,
+    "other": 0.325469,
+    "preferred": 0.058824,
+    "rate": 0.985294,
+    "required": 0.720588,
+    "weight": 0.883824
+   },
+   "Snowflake": {
+    "count": 13,
+    "other": 0.157508,
+    "preferred": 0.176471,
+    "rate": 0.529412,
+    "required": 0.294118,
+    "weight": 0.420588
+   },
+   "Spark": {
+    "count": 4,
+    "other": 0.090443,
+    "preferred": 0.029412,
+    "rate": 0.04902,
+    "required": 0.019608,
+    "weight": 0.034314
+   },
+   "Tableau": {
+    "count": 2,
+    "other": 0.021256,
+    "preferred": 0.117647,
+    "rate": 0.117647,
+    "required": 0,
+    "weight": 0.058824
+   },
+   "TypeScript": {
+    "count": 1,
+    "other": 0.089937,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0.058824,
+    "weight": 0.058824
+   },
+   "agents": {
+    "count": 13,
+    "other": 0.571555,
+    "preferred": 0.117647,
+    "rate": 0.578431,
+    "required": 0.176471,
+    "weight": 0.420098
+   },
+   "agents or automation": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.029412,
+    "required": 0,
+    "weight": 0.019118
+   },
+   "algorithms": {
+    "count": 1,
+    "other": 0.0658,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "automation": {
+    "count": 14,
+    "other": 0.387562,
+    "preferred": 0,
+    "rate": 0.431373,
+    "required": 0.29902,
+    "weight": 0.385049
+   },
+   "customers": {
+    "count": 14,
+    "other": 0.599633,
+    "preferred": 0.058824,
+    "rate": 0.504902,
+    "required": 0.058824,
+    "weight": 0.339951
+   },
+   "dashboards": {
+    "count": 21,
+    "other": 0.122327,
+    "preferred": 0,
+    "rate": 0.715686,
+    "required": 0.338235,
+    "weight": 0.583578
+   },
+   "dashboards or reporting": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.029412,
+    "required": 0,
+    "weight": 0.019118
+   },
+   "data-quality": {
+    "count": 9,
+    "other": 0.138058,
+    "preferred": 0,
+    "rate": 0.357843,
+    "required": 0.137255,
+    "weight": 0.280637
+   },
+   "dbt": {
+    "count": 17,
+    "other": 0.123697,
+    "preferred": 0.176471,
+    "rate": 0.715686,
+    "required": 0.480392,
+    "weight": 0.606863
+   },
+   "detection": {
+    "count": 2,
+    "other": 0.156647,
+    "preferred": 0,
+    "rate": 0.088235,
+    "required": 0,
+    "weight": 0.057353
+   },
+   "distributed-systems": {
+    "count": 2,
+    "other": 0.13074,
+    "preferred": 0,
+    "rate": 0.019608,
+    "required": 0.019608,
+    "weight": 0.019608
+   },
+   "embeddings": {
+    "count": 2,
+    "other": 0.046135,
+    "preferred": 0,
+    "rate": 0.088235,
+    "required": 0,
+    "weight": 0.057353
+   },
+   "evaluations": {
+    "count": 13,
+    "other": 0.621656,
+    "preferred": 0.117647,
+    "rate": 0.485294,
+    "required": 0.171569,
+    "weight": 0.357843
+   },
+   "experiments": {
+    "count": 5,
+    "other": 0.385855,
+    "preferred": 0.058824,
+    "rate": 0.147059,
+    "required": 0,
+    "weight": 0.086765
+   },
+   "fine-tuning": {
+    "count": 1,
+    "other": 0.126321,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "forecasting": {
+    "count": 5,
+    "other": 0.077486,
+    "preferred": 0.117647,
+    "rate": 0.191176,
+    "required": 0.014706,
+    "weight": 0.111765
+   },
+   "forecasting or statistics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.029412,
+    "required": 0.029412,
+    "weight": 0.029412
+   },
+   "inference": {
+    "count": 3,
+    "other": 0.282458,
+    "preferred": 0.088235,
+    "rate": 0.147059,
+    "required": 0,
+    "weight": 0.082353
+   },
+   "integrations": {
+    "count": 4,
+    "other": 0.378123,
+    "preferred": 0,
+    "rate": 0.137255,
+    "required": 0.117647,
+    "weight": 0.130392
+   },
+   "mathematics": {
+    "count": 3,
+    "other": 0.16186,
+    "preferred": 0,
+    "rate": 0.127451,
+    "required": 0.127451,
+    "weight": 0.127451
+   },
+   "metrics": {
+    "count": 21,
+    "other": 0.293857,
+    "preferred": 0.147059,
+    "rate": 0.754902,
+    "required": 0.362745,
+    "weight": 0.595588
+   },
+   "metrics or prompts": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "monitoring": {
+    "count": 9,
+    "other": 0.190571,
+    "preferred": 0.058824,
+    "rate": 0.338235,
+    "required": 0.132353,
+    "weight": 0.257353
+   },
+   "papers": {
+    "count": 3,
+    "other": 0.167857,
+    "preferred": 0,
+    "rate": 0.117647,
+    "required": 0,
+    "weight": 0.076471
+   },
+   "pipelines": {
+    "count": 18,
+    "other": 0.470552,
+    "preferred": 0,
+    "rate": 0.598039,
+    "required": 0.343137,
+    "weight": 0.508824
+   },
+   "production": {
+    "count": 7,
+    "other": 0.718394,
+    "preferred": 0,
+    "rate": 0.367647,
+    "required": 0.294118,
+    "weight": 0.341912
+   },
+   "regression": {
+    "count": 1,
+    "other": 0.070258,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "reinforcement-learning": {
+    "count": 1,
+    "other": 0.102701,
+    "preferred": 0,
+    "rate": 0.058824,
+    "required": 0,
+    "weight": 0.038235
+   },
+   "reporting": {
+    "count": 20,
+    "other": 0.142371,
+    "preferred": 0.058824,
+    "rate": 0.70098,
+    "required": 0.058824,
+    "weight": 0.467402
+   },
+   "reporting or workflows": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.029412,
+    "required": 0,
+    "weight": 0.019118
+   },
+   "research": {
+    "count": 5,
+    "other": 0.409986,
+    "preferred": 0,
+    "rate": 0.093137,
+    "required": 0.014706,
+    "weight": 0.065686
+   },
+   "retrieval": {
+    "count": 2,
+    "other": 0.137934,
+    "preferred": 0,
+    "rate": 0.117647,
+    "required": 0,
+    "weight": 0.076471
+   },
+   "security": {
+    "count": 7,
+    "other": 0.387283,
+    "preferred": 0.117647,
+    "rate": 0.313725,
+    "required": 0.117647,
+    "weight": 0.227451
+   },
+   "stakeholders": {
+    "count": 19,
+    "other": 0.328255,
+    "preferred": 0.058824,
+    "rate": 0.676471,
+    "required": 0.5,
+    "weight": 0.605882
+   },
+   "statistics": {
+    "count": 5,
+    "other": 0.226537,
+    "preferred": 0.029412,
+    "rate": 0.156863,
+    "required": 0.127451,
+    "weight": 0.142157
+   },
+   "training": {
+    "count": 2,
+    "other": 0.233512,
+    "preferred": 0,
+    "rate": 0.117647,
+    "required": 0,
+    "weight": 0.076471
+   },
+   "visualization": {
+    "count": 3,
+    "other": 0.047968,
+    "preferred": 0.014706,
+    "rate": 0.088235,
+    "required": 0.014706,
+    "weight": 0.060294
+   },
+   "warehouses": {
+    "count": 12,
+    "other": 0.083624,
+    "preferred": 0.205882,
+    "rate": 0.617647,
+    "required": 0.411765,
+    "weight": 0.514706
+   },
+   "workflows": {
+    "count": 15,
+    "other": 0.45506,
+    "preferred": 0.117647,
+    "rate": 0.617647,
+    "required": 0.323529,
+    "weight": 0.497059
+   }
+  },
+  "posts": 28,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.470588,
+   "Build a monitored pipeline with replay tests": 0.941176,
+   "Deploy a customer workflow and document adoption": 0.941176,
+   "Detect a simulated incident and write a response timeline": 0.343137,
+   "Estimate the effect of a product change": 0.406863,
+   "Publish a dashboard with a decision memo": 1.0,
+   "Replicate a paper and publish the error analysis": 0.289216,
+   "Ship an API and measure latency": 0.740196,
+   "Test a retrieval agent on a labelled question set": 0.887255
+  }
+ },
+ "data-engineering": {
+  "companies": 23,
+  "gates": {
+   "PhD": 0,
+   "authorization": 0,
+   "clearance": 0,
+   "degree": 0.275362,
+   "graduation": 0,
+   "location": 1.0,
+   "years": 0.65942
+  },
+  "levels": {
+   "experienced": 25,
+   "unspecified": 13
+  },
+  "needs": {
+   "APIs": {
+    "count": 8,
+    "other": 0.226513,
+    "preferred": 0,
+    "rate": 0.242754,
+    "required": 0.101449,
+    "weight": 0.193297
+   },
+   "APIs or agents": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0.043478,
+    "weight": 0.043478
+   },
+   "AWS": {
+    "count": 9,
+    "other": 0.123072,
+    "preferred": 0.130435,
+    "rate": 0.271739,
+    "required": 0.097826,
+    "weight": 0.191304
+   },
+   "AWS or Azure or GCP": {
+    "count": 2,
+    "other": 0.052937,
+    "preferred": 0,
+    "rate": 0.065217,
+    "required": 0.065217,
+    "weight": 0.065217
+   },
+   "AWS or GCP": {
+    "count": 1,
+    "other": 0.022536,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0.043478,
+    "weight": 0.043478
+   },
+   "Airflow": {
+    "count": 15,
+    "other": 0.077626,
+    "preferred": 0.086957,
+    "rate": 0.416667,
+    "required": 0.23913,
+    "weight": 0.341486
+   },
+   "Airflow or Kafka or Spark": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01413
+   },
+   "Airflow or Python or SQL or dbt": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.01087,
+    "required": 0.01087,
+    "weight": 0.01087
+   },
+   "Azure": {
+    "count": 5,
+    "other": 0.042086,
+    "preferred": 0.065217,
+    "rate": 0.152174,
+    "required": 0.043478,
+    "weight": 0.104348
+   },
+   "BigQuery": {
+    "count": 5,
+    "other": 0.060229,
+    "preferred": 0.021739,
+    "rate": 0.119565,
+    "required": 0.097826,
+    "weight": 0.108696
+   },
+   "C++": {
+    "count": 3,
+    "other": 0.032021,
+    "preferred": 0,
+    "rate": 0.07971,
+    "required": 0.036232,
+    "weight": 0.064493
+   },
+   "C++ or Java or Python": {
+    "count": 1,
+    "other": 0.000351,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0.021739,
+    "weight": 0.021739
+   },
+   "Docker": {
+    "count": 1,
+    "other": 0.041827,
+    "preferred": 0.014493,
+    "rate": 0.014493,
+    "required": 0,
+    "weight": 0.007246
+   },
+   "Docker or Kubernetes or Linux": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.014493,
+    "required": 0.014493,
+    "weight": 0.014493
+   },
+   "ETL": {
+    "count": 7,
+    "other": 0.056856,
+    "preferred": 0,
+    "rate": 0.206522,
+    "required": 0.130435,
+    "weight": 0.179891
+   },
+   "GCP": {
+    "count": 5,
+    "other": 0.074917,
+    "preferred": 0.036232,
+    "rate": 0.134058,
+    "required": 0.054348,
+    "weight": 0.100725
+   },
+   "GPUs": {
+    "count": 4,
+    "other": 0.111513,
+    "preferred": 0,
+    "rate": 0.108696,
+    "required": 0,
+    "weight": 0.070652
+   },
+   "Go": {
+    "count": 7,
+    "other": 0.053455,
+    "preferred": 0,
+    "rate": 0.213768,
+    "required": 0.155797,
+    "weight": 0.193478
+   },
+   "IAM": {
+    "count": 1,
+    "other": 0.045307,
+    "preferred": 0,
+    "rate": 0.01087,
+    "required": 0.01087,
+    "weight": 0.01087
+   },
+   "Java": {
+    "count": 5,
+    "other": 0.024736,
+    "preferred": 0,
+    "rate": 0.141304,
+    "required": 0.119565,
+    "weight": 0.133696
+   },
+   "Java or Scala": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0.021739,
+    "weight": 0.021739
+   },
+   "Java or Scala or Spark": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01413
+   },
+   "Kafka": {
+    "count": 11,
+    "other": 0.007596,
+    "preferred": 0.021739,
+    "rate": 0.32971,
+    "required": 0.177536,
+    "weight": 0.273188
+   },
+   "Kubernetes": {
+    "count": 10,
+    "other": 0.142318,
+    "preferred": 0.101449,
+    "rate": 0.268116,
+    "required": 0.152174,
+    "weight": 0.212319
+   },
+   "LLMs": {
+    "count": 8,
+    "other": 0.476517,
+    "preferred": 0.036232,
+    "rate": 0.188406,
+    "required": 0.065217,
+    "weight": 0.139855
+   },
+   "LLMs or agents": {
+    "count": 1,
+    "other": 0.020095,
+    "preferred": 0,
+    "rate": 0.01087,
+    "required": 0.01087,
+    "weight": 0.01087
+   },
+   "Looker": {
+    "count": 1,
+    "other": 0.046079,
+    "preferred": 0,
+    "rate": 0.01087,
+    "required": 0,
+    "weight": 0.007065
+   },
+   "Looker or Tableau": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.021739,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01087
+   },
+   "ML": {
+    "count": 18,
+    "other": 0.524128,
+    "preferred": 0.07971,
+    "rate": 0.485507,
+    "required": 0.195652,
+    "weight": 0.372101
+   },
+   "PyTorch or TensorFlow": {
+    "count": 1,
+    "other": 0.012417,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0.043478,
+    "weight": 0.043478
+   },
+   "Python": {
+    "count": 22,
+    "other": 0.504484,
+    "preferred": 0,
+    "rate": 0.637681,
+    "required": 0.521739,
+    "weight": 0.597101
+   },
+   "Python or R": {
+    "count": 1,
+    "other": 0.042659,
+    "preferred": 0.021739,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01087
+   },
+   "Rust": {
+    "count": 1,
+    "other": 0.024023,
+    "preferred": 0,
+    "rate": 0.014493,
+    "required": 0.014493,
+    "weight": 0.014493
+   },
+   "SQL": {
+    "count": 23,
+    "other": 0.39367,
+    "preferred": 0.021739,
+    "rate": 0.576087,
+    "required": 0.427536,
+    "weight": 0.520833
+   },
+   "Scala": {
+    "count": 4,
+    "other": 0.004714,
+    "preferred": 0,
+    "rate": 0.101449,
+    "required": 0.065217,
+    "weight": 0.088768
+   },
+   "Snowflake": {
+    "count": 16,
+    "other": 0.175091,
+    "preferred": 0.086957,
+    "rate": 0.423913,
+    "required": 0.195652,
+    "weight": 0.330978
+   },
+   "Snowflake or security": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.043478,
+    "rate": 0.043478,
+    "required": 0,
+    "weight": 0.021739
+   },
+   "Spark": {
+    "count": 11,
+    "other": 0.049097,
+    "preferred": 0.065217,
+    "rate": 0.297101,
+    "required": 0.152174,
+    "weight": 0.236594
+   },
+   "Tableau": {
+    "count": 1,
+    "other": 0.039052,
+    "preferred": 0,
+    "rate": 0.01087,
+    "required": 0,
+    "weight": 0.007065
+   },
+   "TypeScript": {
+    "count": 3,
+    "other": 0.078002,
+    "preferred": 0,
+    "rate": 0.130435,
+    "required": 0.130435,
+    "weight": 0.130435
+   },
+   "agents": {
+    "count": 17,
+    "other": 0.593081,
+    "preferred": 0.043478,
+    "rate": 0.449275,
+    "required": 0.141304,
+    "weight": 0.334964
+   },
+   "automation": {
+    "count": 10,
+    "other": 0.405109,
+    "preferred": 0,
+    "rate": 0.326087,
+    "required": 0.054348,
+    "weight": 0.230978
+   },
+   "customers": {
+    "count": 22,
+    "other": 0.584749,
+    "preferred": 0.014493,
+    "rate": 0.594203,
+    "required": 0.210145,
+    "weight": 0.457609
+   },
+   "dashboards": {
+    "count": 5,
+    "other": 0.218057,
+    "preferred": 0.021739,
+    "rate": 0.141304,
+    "required": 0.021739,
+    "weight": 0.096196
+   },
+   "data-quality": {
+    "count": 19,
+    "other": 0.118592,
+    "preferred": 0.021739,
+    "rate": 0.474638,
+    "required": 0.217391,
+    "weight": 0.381341
+   },
+   "dbt": {
+    "count": 14,
+    "other": 0.181384,
+    "preferred": 0.086957,
+    "rate": 0.369565,
+    "required": 0.141304,
+    "weight": 0.27663
+   },
+   "detection": {
+    "count": 4,
+    "other": 0.162295,
+    "preferred": 0.021739,
+    "rate": 0.054348,
+    "required": 0.01087,
+    "weight": 0.03587
+   },
+   "distributed-systems": {
+    "count": 10,
+    "other": 0.091134,
+    "preferred": 0.021739,
+    "rate": 0.257246,
+    "required": 0.097826,
+    "weight": 0.198188
+   },
+   "evaluations": {
+    "count": 17,
+    "other": 0.631282,
+    "preferred": 0.086957,
+    "rate": 0.427536,
+    "required": 0.086957,
+    "weight": 0.29529
+   },
+   "evaluations or pipelines": {
+    "count": 1,
+    "other": 0.002164,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0.043478,
+    "weight": 0.043478
+   },
+   "experiments": {
+    "count": 7,
+    "other": 0.37051,
+    "preferred": 0.021739,
+    "rate": 0.23913,
+    "required": 0.065217,
+    "weight": 0.175
+   },
+   "fine-tuning": {
+    "count": 1,
+    "other": 0.132502,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01413
+   },
+   "forecasting": {
+    "count": 2,
+    "other": 0.098479,
+    "preferred": 0.043478,
+    "rate": 0.065217,
+    "required": 0.021739,
+    "weight": 0.043478
+   },
+   "incident-response": {
+    "count": 4,
+    "other": 0.092892,
+    "preferred": 0,
+    "rate": 0.09058,
+    "required": 0.036232,
+    "weight": 0.071558
+   },
+   "inference": {
+    "count": 5,
+    "other": 0.279794,
+    "preferred": 0.043478,
+    "rate": 0.163043,
+    "required": 0.032609,
+    "weight": 0.11087
+   },
+   "integrations": {
+    "count": 11,
+    "other": 0.346048,
+    "preferred": 0.021739,
+    "rate": 0.32971,
+    "required": 0.07971,
+    "weight": 0.238949
+   },
+   "latency": {
+    "count": 11,
+    "other": 0.12056,
+    "preferred": 0.043478,
+    "rate": 0.286232,
+    "required": 0.134058,
+    "weight": 0.226449
+   },
+   "mathematics": {
+    "count": 1,
+    "other": 0.180687,
+    "preferred": 0,
+    "rate": 0.014493,
+    "required": 0,
+    "weight": 0.00942
+   },
+   "metrics": {
+    "count": 11,
+    "other": 0.368949,
+    "preferred": 0.076087,
+    "rate": 0.304348,
+    "required": 0.043478,
+    "weight": 0.20163
+   },
+   "monitoring": {
+    "count": 10,
+    "other": 0.209503,
+    "preferred": 0.021739,
+    "rate": 0.224638,
+    "required": 0.123188,
+    "weight": 0.18587
+   },
+   "papers": {
+    "count": 1,
+    "other": 0.180218,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0,
+    "weight": 0.028261
+   },
+   "pipelines": {
+    "count": 28,
+    "other": 0.443413,
+    "preferred": 0.076087,
+    "rate": 0.76087,
+    "required": 0.221014,
+    "weight": 0.560507
+   },
+   "production": {
+    "count": 29,
+    "other": 0.651045,
+    "preferred": 0.07971,
+    "rate": 0.771739,
+    "required": 0.471014,
+    "weight": 0.654529
+   },
+   "prototyping": {
+    "count": 3,
+    "other": 0.160925,
+    "preferred": 0,
+    "rate": 0.054348,
+    "required": 0,
+    "weight": 0.035326
+   },
+   "reinforcement-learning": {
+    "count": 1,
+    "other": 0.108882,
+    "preferred": 0,
+    "rate": 0.021739,
+    "required": 0,
+    "weight": 0.01413
+   },
+   "reporting": {
+    "count": 10,
+    "other": 0.215722,
+    "preferred": 0.065217,
+    "rate": 0.26087,
+    "required": 0.086957,
+    "weight": 0.190217
+   },
+   "research": {
+    "count": 6,
+    "other": 0.397731,
+    "preferred": 0,
+    "rate": 0.166667,
+    "required": 0.01087,
+    "weight": 0.112138
+   },
+   "retrieval": {
+    "count": 1,
+    "other": 0.155126,
+    "preferred": 0,
+    "rate": 0.014493,
+    "required": 0.014493,
+    "weight": 0.014493
+   },
+   "security": {
+    "count": 16,
+    "other": 0.380392,
+    "preferred": 0.036232,
+    "rate": 0.355072,
+    "required": 0.173913,
+    "weight": 0.286232
+   },
+   "stakeholders": {
+    "count": 14,
+    "other": 0.38786,
+    "preferred": 0.021739,
+    "rate": 0.318841,
+    "required": 0.119565,
+    "weight": 0.245833
+   },
+   "statistics": {
+    "count": 2,
+    "other": 0.243019,
+    "preferred": 0,
+    "rate": 0.057971,
+    "required": 0.043478,
+    "weight": 0.052899
+   },
+   "threats": {
+    "count": 2,
+    "other": 0.142918,
+    "preferred": 0.014493,
+    "rate": 0.025362,
+    "required": 0,
+    "weight": 0.014312
+   },
+   "training": {
+    "count": 6,
+    "other": 0.229569,
+    "preferred": 0.021739,
+    "rate": 0.141304,
+    "required": 0.01087,
+    "weight": 0.092391
+   },
+   "visualization": {
+    "count": 1,
+    "other": 0.055428,
+    "preferred": 0,
+    "rate": 0.043478,
+    "required": 0,
+    "weight": 0.028261
+   },
+   "warehouses": {
+    "count": 13,
+    "other": 0.130406,
+    "preferred": 0.065217,
+    "rate": 0.336957,
+    "required": 0.217391,
+    "weight": 0.285326
+   },
+   "workflows": {
+    "count": 17,
+    "other": 0.477687,
+    "preferred": 0.047101,
+    "rate": 0.481884,
+    "required": 0.152174,
+    "weight": 0.35942
+   }
+  },
+  "posts": 38,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.615942,
+   "Build a monitored pipeline with replay tests": 0.934783,
+   "Deploy a customer workflow and document adoption": 0.978261,
+   "Detect a simulated incident and write a response timeline": 0.40942,
+   "Estimate the effect of a product change": 0.144928,
+   "Publish a dashboard with a decision memo": 0.717391,
+   "Replicate a paper and publish the error analysis": 0.42029,
+   "Ship an API and measure latency": 1.0,
+   "Test a retrieval agent on a labelled question set": 0.724638
+  }
+ },
+ "data-science": {
+  "companies": 20,
+  "gates": {
+   "PhD": 0.35119,
+   "authorization": 0.016667,
+   "clearance": 0,
+   "degree": 0.533333,
+   "graduation": 0.108333,
+   "location": 1.0,
+   "years": 0.684524
+  },
+  "levels": {
+   "experienced": 35,
+   "intern": 7,
+   "unspecified": 5
+  },
+  "needs": {
+   "A/B-testing": {
+    "count": 9,
+    "other": 0.0144,
+    "preferred": 0,
+    "rate": 0.307143,
+    "required": 0.157143,
+    "weight": 0.254643
+   },
+   "A/B-testing or inference": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.016667,
+    "required": 0.016667,
+    "weight": 0.016667
+   },
+   "APIs": {
+    "count": 2,
+    "other": 0.250305,
+    "preferred": 0,
+    "rate": 0.1,
+    "required": 0,
+    "weight": 0.065
+   },
+   "AWS": {
+    "count": 1,
+    "other": 0.160028,
+    "preferred": 0.05,
+    "rate": 0.05,
+    "required": 0,
+    "weight": 0.025
+   },
+   "Airflow": {
+    "count": 2,
+    "other": 0.13457,
+    "preferred": 0.025,
+    "rate": 0.075,
+    "required": 0,
+    "weight": 0.045
+   },
+   "Azure": {
+    "count": 1,
+    "other": 0.059115,
+    "preferred": 0.05,
+    "rate": 0.05,
+    "required": 0,
+    "weight": 0.025
+   },
+   "BigQuery": {
+    "count": 5,
+    "other": 0.053768,
+    "preferred": 0,
+    "rate": 0.158333,
+    "required": 0.091667,
+    "weight": 0.135
+   },
+   "C++": {
+    "count": 1,
+    "other": 0.044115,
+    "preferred": 0,
+    "rate": 0.007143,
+    "required": 0.007143,
+    "weight": 0.007143
+   },
+   "ETL": {
+    "count": 1,
+    "other": 0.089193,
+    "preferred": 0,
+    "rate": 0.0125,
+    "required": 0.0125,
+    "weight": 0.0125
+   },
+   "GCP": {
+    "count": 1,
+    "other": 0.088927,
+    "preferred": 0.05,
+    "rate": 0.05,
+    "required": 0,
+    "weight": 0.025
+   },
+   "JAX or PyTorch": {
+    "count": 1,
+    "other": 0.011322,
+    "preferred": 0,
+    "rate": 0.008333,
+    "required": 0.008333,
+    "weight": 0.008333
+   },
+   "LLMs": {
+    "count": 12,
+    "other": 0.452561,
+    "preferred": 0.090476,
+    "rate": 0.332143,
+    "required": 0.116667,
+    "weight": 0.243155
+   },
+   "LLMs or ML or statistics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.008333,
+    "required": 0,
+    "weight": 0.005417
+   },
+   "Looker": {
+    "count": 2,
+    "other": 0.031223,
+    "preferred": 0,
+    "rate": 0.1,
+    "required": 0.1,
+    "weight": 0.1
+   },
+   "ML": {
+    "count": 31,
+    "other": 0.510899,
+    "preferred": 0.191667,
+    "rate": 0.564881,
+    "required": 0.198214,
+    "weight": 0.407798
+   },
+   "ML or causal-inference": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.05,
+    "required": 0,
+    "weight": 0.0325
+   },
+   "ML or causal-inference or experiments or statistics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.008333,
+    "required": 0.008333,
+    "weight": 0.008333
+   },
+   "ML or statistics": {
+    "count": 3,
+    "other": 0.010325,
+    "preferred": 0.033333,
+    "rate": 0.040476,
+    "required": 0,
+    "weight": 0.02131
+   },
+   "Power-BI": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.05,
+    "required": 0.05,
+    "weight": 0.05
+   },
+   "Python": {
+    "count": 20,
+    "other": 0.513939,
+    "preferred": 0.066667,
+    "rate": 0.580952,
+    "required": 0.405952,
+    "weight": 0.509702
+   },
+   "Python or R": {
+    "count": 19,
+    "other": 0.003623,
+    "preferred": 0,
+    "rate": 0.255952,
+    "required": 0.172619,
+    "weight": 0.226786
+   },
+   "Python or R or SQL": {
+    "count": 6,
+    "other": 0.007937,
+    "preferred": 0,
+    "rate": 0.064286,
+    "required": 0.039286,
+    "weight": 0.055536
+   },
+   "Python or R or Scala": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.05,
+    "required": 0.05,
+    "weight": 0.05
+   },
+   "R": {
+    "count": 2,
+    "other": 0.019921,
+    "preferred": 0,
+    "rate": 0.02381,
+    "required": 0.007143,
+    "weight": 0.017976
+   },
+   "SQL": {
+    "count": 40,
+    "other": 0.336311,
+    "preferred": 0.016667,
+    "rate": 0.920238,
+    "required": 0.728571,
+    "weight": 0.850655
+   },
+   "SQL or Tableau": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.025,
+    "required": 0,
+    "weight": 0.01625
+   },
+   "Snowflake": {
+    "count": 6,
+    "other": 0.213799,
+    "preferred": 0.1,
+    "rate": 0.191667,
+    "required": 0.091667,
+    "weight": 0.141667
+   },
+   "Spark": {
+    "count": 2,
+    "other": 0.093058,
+    "preferred": 0.016667,
+    "rate": 0.033333,
+    "required": 0,
+    "weight": 0.019167
+   },
+   "Tableau": {
+    "count": 4,
+    "other": 0.021419,
+    "preferred": 0,
+    "rate": 0.116667,
+    "required": 0.1,
+    "weight": 0.110833
+   },
+   "TypeScript": {
+    "count": 1,
+    "other": 0.096963,
+    "preferred": 0,
+    "rate": 0.016667,
+    "required": 0,
+    "weight": 0.010833
+   },
+   "agents": {
+    "count": 15,
+    "other": 0.583238,
+    "preferred": 0.075,
+    "rate": 0.508333,
+    "required": 0.066667,
+    "weight": 0.3425
+   },
+   "algorithms": {
+    "count": 4,
+    "other": 0.062608,
+    "preferred": 0,
+    "rate": 0.077976,
+    "required": 0.007143,
+    "weight": 0.053185
+   },
+   "automation": {
+    "count": 13,
+    "other": 0.407771,
+    "preferred": 0.058333,
+    "rate": 0.310119,
+    "required": 0.1125,
+    "weight": 0.232202
+   },
+   "causal-inference": {
+    "count": 22,
+    "other": 0.016224,
+    "preferred": 0.05,
+    "rate": 0.405952,
+    "required": 0.189286,
+    "weight": 0.322619
+   },
+   "customers": {
+    "count": 17,
+    "other": 0.592116,
+    "preferred": 0,
+    "rate": 0.55,
+    "required": 0.175,
+    "weight": 0.41875
+   },
+   "dashboards": {
+    "count": 12,
+    "other": 0.170774,
+    "preferred": 0.05,
+    "rate": 0.425,
+    "required": 0.083333,
+    "weight": 0.297917
+   },
+   "data-quality": {
+    "count": 6,
+    "other": 0.173591,
+    "preferred": 0,
+    "rate": 0.144643,
+    "required": 0.057143,
+    "weight": 0.114018
+   },
+   "dbt": {
+    "count": 8,
+    "other": 0.188812,
+    "preferred": 0.2,
+    "rate": 0.325,
+    "required": 0.025,
+    "weight": 0.19
+   },
+   "deep-learning": {
+    "count": 6,
+    "other": 0.079286,
+    "preferred": 0,
+    "rate": 0.064286,
+    "required": 0.022619,
+    "weight": 0.049702
+   },
+   "detection": {
+    "count": 6,
+    "other": 0.156769,
+    "preferred": 0.008333,
+    "rate": 0.0875,
+    "required": 0.0625,
+    "weight": 0.0775
+   },
+   "distributed-systems": {
+    "count": 1,
+    "other": 0.13123,
+    "preferred": 0,
+    "rate": 0.016667,
+    "required": 0,
+    "weight": 0.010833
+   },
+   "evaluations": {
+    "count": 30,
+    "other": 0.608887,
+    "preferred": 0.058333,
+    "rate": 0.561905,
+    "required": 0.258929,
+    "weight": 0.447113
+   },
+   "evaluations or inference": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.008333,
+    "required": 0.008333,
+    "weight": 0.008333
+   },
+   "experiments": {
+    "count": 35,
+    "other": 0.290127,
+    "preferred": 0.091667,
+    "rate": 0.721429,
+    "required": 0.332143,
+    "weight": 0.571429
+   },
+   "forecasting": {
+    "count": 9,
+    "other": 0.068377,
+    "preferred": 0.05,
+    "rate": 0.245833,
+    "required": 0.1125,
+    "weight": 0.191667
+   },
+   "inference": {
+    "count": 23,
+    "other": 0.222643,
+    "preferred": 0.1,
+    "rate": 0.505952,
+    "required": 0.197619,
+    "weight": 0.383036
+   },
+   "integrations": {
+    "count": 6,
+    "other": 0.370444,
+    "preferred": 0.008333,
+    "rate": 0.183333,
+    "required": 0.05,
+    "weight": 0.135417
+   },
+   "latency": {
+    "count": 2,
+    "other": 0.157154,
+    "preferred": 0.016667,
+    "rate": 0.066667,
+    "required": 0,
+    "weight": 0.040833
+   },
+   "mathematics": {
+    "count": 23,
+    "other": 0.113955,
+    "preferred": 0.091667,
+    "rate": 0.414881,
+    "required": 0.256548,
+    "weight": 0.345714
+   },
+   "mathematics or statistics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.025,
+    "required": 0,
+    "weight": 0.01625
+   },
+   "metrics": {
+    "count": 35,
+    "other": 0.294475,
+    "preferred": 0.183333,
+    "rate": 0.75119,
+    "required": 0.17381,
+    "weight": 0.521607
+   },
+   "monitoring": {
+    "count": 7,
+    "other": 0.229086,
+    "preferred": 0.033333,
+    "rate": 0.107143,
+    "required": 0.041667,
+    "weight": 0.079226
+   },
+   "papers": {
+    "count": 4,
+    "other": 0.175163,
+    "preferred": 0.016667,
+    "rate": 0.07381,
+    "required": 0.007143,
+    "weight": 0.047976
+   },
+   "pipelines": {
+    "count": 14,
+    "other": 0.520622,
+    "preferred": 0.016667,
+    "rate": 0.297619,
+    "required": 0.02381,
+    "weight": 0.199286
+   },
+   "production": {
+    "count": 22,
+    "other": 0.700403,
+    "preferred": 0.05,
+    "rate": 0.475595,
+    "required": 0.14881,
+    "weight": 0.35372
+   },
+   "production or stakeholders": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.05,
+    "required": 0,
+    "weight": 0.0325
+   },
+   "prompts": {
+    "count": 3,
+    "other": 0.106634,
+    "preferred": 0,
+    "rate": 0.054167,
+    "required": 0.054167,
+    "weight": 0.054167
+   },
+   "prototyping": {
+    "count": 10,
+    "other": 0.148158,
+    "preferred": 0,
+    "rate": 0.130952,
+    "required": 0,
+    "weight": 0.085119
+   },
+   "regression": {
+    "count": 2,
+    "other": 0.063396,
+    "preferred": 0,
+    "rate": 0.1,
+    "required": 0.05,
+    "weight": 0.0825
+   },
+   "reinforcement-learning": {
+    "count": 1,
+    "other": 0.111116,
+    "preferred": 0.008333,
+    "rate": 0.008333,
+    "required": 0,
+    "weight": 0.004167
+   },
+   "reporting": {
+    "count": 11,
+    "other": 0.205927,
+    "preferred": 0,
+    "rate": 0.319643,
+    "required": 0.091667,
+    "weight": 0.239851
+   },
+   "research": {
+    "count": 24,
+    "other": 0.333743,
+    "preferred": 0.166667,
+    "rate": 0.550595,
+    "required": 0.254762,
+    "weight": 0.422054
+   },
+   "retrieval": {
+    "count": 3,
+    "other": 0.14643,
+    "preferred": 0,
+    "rate": 0.066667,
+    "required": 0.058333,
+    "weight": 0.06375
+   },
+   "security": {
+    "count": 10,
+    "other": 0.406237,
+    "preferred": 0.016667,
+    "rate": 0.2,
+    "required": 0.125,
+    "weight": 0.17125
+   },
+   "stakeholders": {
+    "count": 27,
+    "other": 0.34596,
+    "preferred": 0.016667,
+    "rate": 0.570238,
+    "required": 0.27381,
+    "weight": 0.463988
+   },
+   "statistics": {
+    "count": 39,
+    "other": 0.110816,
+    "preferred": 0.091667,
+    "rate": 0.85119,
+    "required": 0.542857,
+    "weight": 0.729524
+   },
+   "threats": {
+    "count": 1,
+    "other": 0.144368,
+    "preferred": 0,
+    "rate": 0.016667,
+    "required": 0,
+    "weight": 0.010833
+   },
+   "training": {
+    "count": 4,
+    "other": 0.239231,
+    "preferred": 0,
+    "rate": 0.083333,
+    "required": 0,
+    "weight": 0.054167
+   },
+   "visualization": {
+    "count": 8,
+    "other": 0.037872,
+    "preferred": 0,
+    "rate": 0.14881,
+    "required": 0.132143,
+    "weight": 0.142976
+   },
+   "warehouses": {
+    "count": 2,
+    "other": 0.175454,
+    "preferred": 0,
+    "rate": 0.066667,
+    "required": 0.066667,
+    "weight": 0.066667
+   },
+   "workflows": {
+    "count": 16,
+    "other": 0.479033,
+    "preferred": 0.058333,
+    "rate": 0.47381,
+    "required": 0.141667,
+    "weight": 0.34881
+   }
+  },
+  "posts": 47,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.781548,
+   "Build a monitored pipeline with replay tests": 0.663095,
+   "Deploy a customer workflow and document adoption": 0.855357,
+   "Detect a simulated incident and write a response timeline": 0.254167,
+   "Estimate the effect of a product change": 0.984524,
+   "Publish a dashboard with a decision memo": 0.983333,
+   "Replicate a paper and publish the error analysis": 0.908333,
+   "Ship an API and measure latency": 0.992857,
+   "Test a retrieval agent on a labelled question set": 0.786905
+  }
+ },
+ "machine-learning": {
+  "companies": 25,
+  "gates": {
+   "PhD": 0.271631,
+   "authorization": 0.013714,
+   "clearance": 0.024,
+   "degree": 0.527131,
+   "graduation": 0.025667,
+   "location": 1.0,
+   "years": 0.520893
+  },
+  "levels": {
+   "entry": 1,
+   "experienced": 110,
+   "intern": 23,
+   "unspecified": 56
+  },
+  "needs": {
+   "A/B-testing": {
+    "count": 7,
+    "other": 0.059368,
+    "preferred": 0.013333,
+    "rate": 0.037333,
+    "required": 0.004,
+    "weight": 0.023667
+   },
+   "A/B-testing or metrics": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.008889,
+    "rate": 0.008889,
+    "required": 0,
+    "weight": 0.004444
+   },
+   "APIs": {
+    "count": 35,
+    "other": 0.233231,
+    "preferred": 0.006667,
+    "rate": 0.202445,
+    "required": 0.032577,
+    "weight": 0.141991
+   },
+   "AWS": {
+    "count": 13,
+    "other": 0.14516,
+    "preferred": 0.014667,
+    "rate": 0.139206,
+    "required": 0.07254,
+    "weight": 0.113673
+   },
+   "AWS or Azure or GCP": {
+    "count": 8,
+    "other": 0.053551,
+    "preferred": 0.043077,
+    "rate": 0.061538,
+    "required": 0.018462,
+    "weight": 0.04
+   },
+   "AWS or GCP": {
+    "count": 3,
+    "other": 0.025116,
+    "preferred": 0.008,
+    "rate": 0.028,
+    "required": 0.02,
+    "weight": 0.024
+   },
+   "Airflow": {
+    "count": 19,
+    "other": 0.124594,
+    "preferred": 0.068,
+    "rate": 0.134857,
+    "required": 0.042857,
+    "weight": 0.092457
+   },
+   "Azure": {
+    "count": 5,
+    "other": 0.060269,
+    "preferred": 0.003077,
+    "rate": 0.043077,
+    "required": 0.04,
+    "weight": 0.041538
+   },
+   "BigQuery": {
+    "count": 9,
+    "other": 0.070823,
+    "preferred": 0.048,
+    "rate": 0.056,
+    "required": 0,
+    "weight": 0.0292
+   },
+   "C++": {
+    "count": 31,
+    "other": 0.032924,
+    "preferred": 0.001667,
+    "rate": 0.074292,
+    "required": 0.03453,
+    "weight": 0.060125
+   },
+   "C++ or Go or Java or Python": {
+    "count": 1,
+    "other": 0.003806,
+    "preferred": 0,
+    "rate": 0.01,
+    "required": 0,
+    "weight": 0.0065
+   },
+   "C++ or Go or Java or Rust": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.002,
+    "rate": 0.002,
+    "required": 0,
+    "weight": 0.001
+   },
+   "C++ or Go or Python": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.006667,
+    "required": 0.006667,
+    "weight": 0.006667
+   },
+   "C++ or Go or Python or Rust": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004444,
+    "required": 0.004444,
+    "weight": 0.004444
+   },
+   "C++ or Java": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "C++ or Java or Python": {
+    "count": 1,
+    "other": 0.003623,
+    "preferred": 0,
+    "rate": 0.002105,
+    "required": 0.002105,
+    "weight": 0.002105
+   },
+   "C++ or Java or Python or Scala": {
+    "count": 3,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.012,
+    "required": 0,
+    "weight": 0.0078
+   },
+   "C++ or Python": {
+    "count": 12,
+    "other": 0.003367,
+    "preferred": 0,
+    "rate": 0.059881,
+    "required": 0.059881,
+    "weight": 0.059881
+   },
+   "CUDA": {
+    "count": 14,
+    "other": 0.013448,
+    "preferred": 0.065714,
+    "rate": 0.100394,
+    "required": 0.03468,
+    "weight": 0.067537
+   },
+   "Docker": {
+    "count": 6,
+    "other": 0.025132,
+    "preferred": 0.108,
+    "rate": 0.114667,
+    "required": 0.006667,
+    "weight": 0.060667
+   },
+   "ETL": {
+    "count": 1,
+    "other": 0.08461,
+    "preferred": 0.04,
+    "rate": 0.04,
+    "required": 0,
+    "weight": 0.02
+   },
+   "GCP": {
+    "count": 9,
+    "other": 0.088705,
+    "preferred": 0.010667,
+    "rate": 0.051333,
+    "required": 0.026667,
+    "weight": 0.0411
+   },
+   "GPUs": {
+    "count": 46,
+    "other": 0.078444,
+    "preferred": 0.091963,
+    "rate": 0.307109,
+    "required": 0.177773,
+    "weight": 0.248047
+   },
+   "GPUs or ML": {
+    "count": 3,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.014167,
+    "required": 0.014167,
+    "weight": 0.014167
+   },
+   "Go": {
+    "count": 11,
+    "other": 0.078659,
+    "preferred": 0,
+    "rate": 0.062548,
+    "required": 0.028167,
+    "weight": 0.050514
+   },
+   "Go or Java or Python": {
+    "count": 1,
+    "other": 0.002137,
+    "preferred": 0,
+    "rate": 0.013333,
+    "required": 0.013333,
+    "weight": 0.013333
+   },
+   "Go or Java or Python or Scala": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.002,
+    "required": 0.002,
+    "weight": 0.002
+   },
+   "Go or JavaScript or Python": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.006667,
+    "rate": 0.006667,
+    "required": 0,
+    "weight": 0.003333
+   },
+   "Go or Python": {
+    "count": 2,
+    "other": 0.007426,
+    "preferred": 0,
+    "rate": 0.013333,
+    "required": 0.013333,
+    "weight": 0.013333
+   },
+   "Go or Python or Rust or TypeScript": {
+    "count": 1,
+    "other": 0.000868,
+    "preferred": 0,
+    "rate": 0.006667,
+    "required": 0.006667,
+    "weight": 0.006667
+   },
+   "JAX": {
+    "count": 21,
+    "other": 0.013812,
+    "preferred": 0.006667,
+    "rate": 0.037778,
+    "required": 0.030278,
+    "weight": 0.034153
+   },
+   "JAX or PyTorch": {
+    "count": 11,
+    "other": 0.011183,
+    "preferred": 0,
+    "rate": 0.009167,
+    "required": 0.009167,
+    "weight": 0.009167
+   },
+   "JAX or PyTorch or Python": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "JAX or PyTorch or TensorFlow": {
+    "count": 9,
+    "other": 0.002044,
+    "preferred": 0,
+    "rate": 0.050714,
+    "required": 0.025,
+    "weight": 0.041714
+   },
+   "JAX or TensorFlow": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0,
+    "weight": 0.000542
+   },
+   "Java": {
+    "count": 12,
+    "other": 0.03912,
+    "preferred": 0.003077,
+    "rate": 0.054998,
+    "required": 0.025254,
+    "weight": 0.044126
+   },
+   "Java or Python or Scala": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.003077,
+    "required": 0.003077,
+    "weight": 0.003077
+   },
+   "JavaScript": {
+    "count": 2,
+    "other": 0.013172,
+    "preferred": 0,
+    "rate": 0.014667,
+    "required": 0.014667,
+    "weight": 0.014667
+   },
+   "JavaScript or TypeScript": {
+    "count": 1,
+    "other": 0.000153,
+    "preferred": 0.04,
+    "rate": 0.04,
+    "required": 0,
+    "weight": 0.02
+   },
+   "Kafka": {
+    "count": 11,
+    "other": 0.058035,
+    "preferred": 0.008,
+    "rate": 0.027077,
+    "required": 0.005077,
+    "weight": 0.018177
+   },
+   "Kubernetes": {
+    "count": 32,
+    "other": 0.148031,
+    "preferred": 0.124444,
+    "rate": 0.233839,
+    "required": 0.076728,
+    "weight": 0.160183
+   },
+   "LLMs": {
+    "count": 94,
+    "other": 0.401319,
+    "preferred": 0.158451,
+    "rate": 0.639593,
+    "required": 0.353462,
+    "weight": 0.51568
+   },
+   "LLMs or ML": {
+    "count": 5,
+    "other": 0.001602,
+    "preferred": 0.01641,
+    "rate": 0.060855,
+    "required": 0.044444,
+    "weight": 0.05265
+   },
+   "LLMs or NLP": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.002,
+    "rate": 0.002,
+    "required": 0,
+    "weight": 0.001
+   },
+   "LLMs or agents": {
+    "count": 2,
+    "other": 0.01924,
+    "preferred": 0.008,
+    "rate": 0.016,
+    "required": 0,
+    "weight": 0.0092
+   },
+   "LLMs or deep-learning": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.008,
+    "rate": 0.018,
+    "required": 0.01,
+    "weight": 0.014
+   },
+   "LLMs or reinforcement-learning": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.016,
+    "required": 0.016,
+    "weight": 0.016
+   },
+   "Linux": {
+    "count": 5,
+    "other": 0.025027,
+    "preferred": 0.018095,
+    "rate": 0.030476,
+    "required": 0.012381,
+    "weight": 0.021429
+   },
+   "ML": {
+    "count": 178,
+    "other": 0.448071,
+    "preferred": 0.083619,
+    "rate": 0.941849,
+    "required": 0.69759,
+    "weight": 0.843816
+   },
+   "ML or computer-vision": {
+    "count": 5,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004167,
+    "required": 0.004167,
+    "weight": 0.004167
+   },
+   "ML or deep-learning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "ML or distributed-systems": {
+    "count": 1,
+    "other": 0.003149,
+    "preferred": 0,
+    "rate": 0.004444,
+    "required": 0.004444,
+    "weight": 0.004444
+   },
+   "ML or evaluations": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004444,
+    "required": 0.004444,
+    "weight": 0.004444
+   },
+   "ML or inference": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.013333,
+    "required": 0,
+    "weight": 0.008667
+   },
+   "ML or pipelines": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004,
+    "required": 0,
+    "weight": 0.0026
+   },
+   "ML or retrieval": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.002105,
+    "required": 0.002105,
+    "weight": 0.002105
+   },
+   "ML or statistics": {
+    "count": 1,
+    "other": 0.015404,
+    "preferred": 0,
+    "rate": 0.01,
+    "required": 0.01,
+    "weight": 0.01
+   },
+   "ML or warehouses": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.003077,
+    "required": 0.003077,
+    "weight": 0.003077
+   },
+   "ML or workflows": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.008,
+    "rate": 0.008,
+    "required": 0,
+    "weight": 0.004
+   },
+   "NLP": {
+    "count": 16,
+    "other": 0.026603,
+    "preferred": 0.018994,
+    "rate": 0.084387,
+    "required": 0.031393,
+    "weight": 0.06299
+   },
+   "PyTorch": {
+    "count": 61,
+    "other": 0.045211,
+    "preferred": 0.06422,
+    "rate": 0.273882,
+    "required": 0.173662,
+    "weight": 0.229172
+   },
+   "PyTorch or TensorFlow": {
+    "count": 10,
+    "other": 0.007246,
+    "preferred": 0.056,
+    "rate": 0.0745,
+    "required": 0.0085,
+    "weight": 0.043
+   },
+   "Python": {
+    "count": 100,
+    "other": 0.509321,
+    "preferred": 0.063839,
+    "rate": 0.60866,
+    "required": 0.395964,
+    "weight": 0.524641
+   },
+   "Python or Spark or experiments": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.003077,
+    "required": 0,
+    "weight": 0.002
+   },
+   "R": {
+    "count": 2,
+    "other": 0.023399,
+    "preferred": 0,
+    "rate": 0.002939,
+    "required": 0.000833,
+    "weight": 0.002202
+   },
+   "Rust": {
+    "count": 7,
+    "other": 0.020301,
+    "preferred": 0.015556,
+    "rate": 0.036825,
+    "required": 0.008889,
+    "weight": 0.024714
+   },
+   "SQL": {
+    "count": 22,
+    "other": 0.477442,
+    "preferred": 0.014298,
+    "rate": 0.073457,
+    "required": 0.041825,
+    "weight": 0.060241
+   },
+   "SQL or Snowflake": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.02,
+    "required": 0.02,
+    "weight": 0.02
+   },
+   "Scala": {
+    "count": 4,
+    "other": 0.017776,
+    "preferred": 0.003077,
+    "rate": 0.023077,
+    "required": 0.02,
+    "weight": 0.021538
+   },
+   "Snowflake": {
+    "count": 7,
+    "other": 0.23641,
+    "preferred": 0,
+    "rate": 0.056,
+    "required": 0.026667,
+    "weight": 0.045733
+   },
+   "Spark": {
+    "count": 37,
+    "other": 0.069844,
+    "preferred": 0.016791,
+    "rate": 0.172616,
+    "required": 0.134748,
+    "weight": 0.156843
+   },
+   "TensorFlow": {
+    "count": 33,
+    "other": 0.012646,
+    "preferred": 0.01,
+    "rate": 0.085609,
+    "required": 0.052776,
+    "weight": 0.072617
+   },
+   "TypeScript": {
+    "count": 5,
+    "other": 0.087408,
+    "preferred": 0,
+    "rate": 0.074,
+    "required": 0.05,
+    "weight": 0.0656
+   },
+   "agents": {
+    "count": 71,
+    "other": 0.584688,
+    "preferred": 0.123278,
+    "rate": 0.499635,
+    "required": 0.239064,
+    "weight": 0.389944
+   },
+   "agents or evaluations": {
+    "count": 1,
+    "other": 0.003472,
+    "preferred": 0.008,
+    "rate": 0.008,
+    "required": 0,
+    "weight": 0.004
+   },
+   "agents or retrieval": {
+    "count": 5,
+    "other": 0.003917,
+    "preferred": 0.017333,
+    "rate": 0.024855,
+    "required": 0.004444,
+    "weight": 0.015111
+   },
+   "agents or training": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.008,
+    "required": 0,
+    "weight": 0.0052
+   },
+   "algorithms": {
+    "count": 27,
+    "other": 0.058865,
+    "preferred": 0.016,
+    "rate": 0.100436,
+    "required": 0.012458,
+    "weight": 0.067244
+   },
+   "automation": {
+    "count": 50,
+    "other": 0.403662,
+    "preferred": 0.055439,
+    "rate": 0.334768,
+    "required": 0.0645,
+    "weight": 0.231858
+   },
+   "causal-inference": {
+    "count": 1,
+    "other": 0.083532,
+    "preferred": 0,
+    "rate": 0.002105,
+    "required": 0,
+    "weight": 0.001368
+   },
+   "computer-vision": {
+    "count": 15,
+    "other": 0.001587,
+    "preferred": 0.014154,
+    "rate": 0.045079,
+    "required": 0.009211,
+    "weight": 0.030402
+   },
+   "computer-vision or deep-learning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "computer-vision or reinforcement-learning": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.016,
+    "rate": 0.016,
+    "required": 0,
+    "weight": 0.008
+   },
+   "customers": {
+    "count": 63,
+    "other": 0.600276,
+    "preferred": 0.039897,
+    "rate": 0.501042,
+    "required": 0.205705,
+    "weight": 0.39169
+   },
+   "dashboards": {
+    "count": 5,
+    "other": 0.237941,
+    "preferred": 0,
+    "rate": 0.022,
+    "required": 0,
+    "weight": 0.0143
+   },
+   "data-quality": {
+    "count": 11,
+    "other": 0.189915,
+    "preferred": 0.008,
+    "rate": 0.046701,
+    "required": 0.0095,
+    "weight": 0.03248
+   },
+   "deep-learning": {
+    "count": 66,
+    "other": 0.049516,
+    "preferred": 0.052571,
+    "rate": 0.242907,
+    "required": 0.103214,
+    "weight": 0.186129
+   },
+   "deep-learning or reinforcement-learning": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "detection": {
+    "count": 31,
+    "other": 0.142443,
+    "preferred": 0.034,
+    "rate": 0.173458,
+    "required": 0.017244,
+    "weight": 0.113683
+   },
+   "distributed-systems": {
+    "count": 33,
+    "other": 0.096244,
+    "preferred": 0.057722,
+    "rate": 0.226588,
+    "required": 0.149408,
+    "weight": 0.190917
+   },
+   "embeddings": {
+    "count": 21,
+    "other": 0.038908,
+    "preferred": 0.028,
+    "rate": 0.131593,
+    "required": 0.033393,
+    "weight": 0.093023
+   },
+   "evaluations": {
+    "count": 124,
+    "other": 0.597762,
+    "preferred": 0.101651,
+    "rate": 0.628654,
+    "required": 0.313259,
+    "weight": 0.503018
+   },
+   "evaluations or experiments": {
+    "count": 1,
+    "other": 0.001602,
+    "preferred": 0.04,
+    "rate": 0.04,
+    "required": 0,
+    "weight": 0.02
+   },
+   "experiments": {
+    "count": 84,
+    "other": 0.327627,
+    "preferred": 0.018632,
+    "rate": 0.496424,
+    "required": 0.219272,
+    "weight": 0.396626
+   },
+   "fine-tuning": {
+    "count": 44,
+    "other": 0.083561,
+    "preferred": 0.085333,
+    "rate": 0.315387,
+    "required": 0.160615,
+    "weight": 0.248417
+   },
+   "fine-tuning or inference or training": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "forecasting": {
+    "count": 8,
+    "other": 0.097922,
+    "preferred": 0.006154,
+    "rate": 0.068564,
+    "required": 0.004,
+    "weight": 0.045044
+   },
+   "incident-response": {
+    "count": 4,
+    "other": 0.102989,
+    "preferred": 0,
+    "rate": 0.03,
+    "required": 0.01,
+    "weight": 0.023
+   },
+   "inference": {
+    "count": 77,
+    "other": 0.232573,
+    "preferred": 0.131302,
+    "rate": 0.446369,
+    "required": 0.183809,
+    "weight": 0.334778
+   },
+   "inference or mathematics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.000833,
+    "required": 0.000833,
+    "weight": 0.000833
+   },
+   "integrations": {
+    "count": 53,
+    "other": 0.343948,
+    "preferred": 0.040833,
+    "rate": 0.342308,
+    "required": 0.059855,
+    "weight": 0.237324
+   },
+   "latency": {
+    "count": 64,
+    "other": 0.094304,
+    "preferred": 0.008,
+    "rate": 0.443766,
+    "required": 0.185268,
+    "weight": 0.352092
+   },
+   "mathematics": {
+    "count": 17,
+    "other": 0.153586,
+    "preferred": 0.065333,
+    "rate": 0.177095,
+    "required": 0.072048,
+    "weight": 0.130529
+   },
+   "metrics": {
+    "count": 45,
+    "other": 0.38687,
+    "preferred": 0.005714,
+    "rate": 0.196821,
+    "required": 0.089343,
+    "weight": 0.158347
+   },
+   "monitoring": {
+    "count": 51,
+    "other": 0.188729,
+    "preferred": 0.014,
+    "rate": 0.349284,
+    "required": 0.138994,
+    "weight": 0.273582
+   },
+   "papers": {
+    "count": 54,
+    "other": 0.14938,
+    "preferred": 0.156206,
+    "rate": 0.228506,
+    "required": 0.044871,
+    "weight": 0.140803
+   },
+   "pipelines": {
+    "count": 101,
+    "other": 0.49085,
+    "preferred": 0.036886,
+    "rate": 0.476252,
+    "required": 0.229894,
+    "weight": 0.384494
+   },
+   "production": {
+    "count": 154,
+    "other": 0.626973,
+    "preferred": 0.09272,
+    "rate": 0.916174,
+    "required": 0.583497,
+    "weight": 0.785829
+   },
+   "prompts": {
+    "count": 16,
+    "other": 0.092588,
+    "preferred": 0.053333,
+    "rate": 0.138441,
+    "required": 0.055108,
+    "weight": 0.101275
+   },
+   "prototyping": {
+    "count": 29,
+    "other": 0.144783,
+    "preferred": 0.022667,
+    "rate": 0.151198,
+    "required": 0.050577,
+    "weight": 0.112581
+   },
+   "prototyping or research": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.01,
+    "required": 0,
+    "weight": 0.0065
+   },
+   "regression": {
+    "count": 10,
+    "other": 0.060795,
+    "preferred": 0.018,
+    "rate": 0.115605,
+    "required": 0.006105,
+    "weight": 0.07458
+   },
+   "reinforcement-learning": {
+    "count": 44,
+    "other": 0.084544,
+    "preferred": 0.041816,
+    "rate": 0.167765,
+    "required": 0.033854,
+    "weight": 0.114624
+   },
+   "reinforcement-learning or training": {
+    "count": 1,
+    "other": 0.001602,
+    "preferred": 0,
+    "rate": 0.01,
+    "required": 0,
+    "weight": 0.0065
+   },
+   "reporting": {
+    "count": 7,
+    "other": 0.256506,
+    "preferred": 0.002,
+    "rate": 0.016169,
+    "required": 0.002105,
+    "weight": 0.010947
+   },
+   "research": {
+    "count": 77,
+    "other": 0.358974,
+    "preferred": 0.0779,
+    "rate": 0.399205,
+    "required": 0.123224,
+    "weight": 0.290927
+   },
+   "retrieval": {
+    "count": 55,
+    "other": 0.105291,
+    "preferred": 0.059778,
+    "rate": 0.313505,
+    "required": 0.144273,
+    "weight": 0.245307
+   },
+   "security": {
+    "count": 21,
+    "other": 0.411116,
+    "preferred": 0.012,
+    "rate": 0.170726,
+    "required": 0.019649,
+    "weight": 0.116049
+   },
+   "stakeholders": {
+    "count": 33,
+    "other": 0.400987,
+    "preferred": 0.04,
+    "rate": 0.240073,
+    "required": 0.11322,
+    "weight": 0.189674
+   },
+   "statistics": {
+    "count": 33,
+    "other": 0.216748,
+    "preferred": 0.065333,
+    "rate": 0.215599,
+    "required": 0.139718,
+    "weight": 0.179241
+   },
+   "threats": {
+    "count": 4,
+    "other": 0.143562,
+    "preferred": 0,
+    "rate": 0.0215,
+    "required": 0,
+    "weight": 0.013975
+   },
+   "training": {
+    "count": 65,
+    "other": 0.196606,
+    "preferred": 0.030187,
+    "rate": 0.33908,
+    "required": 0.107174,
+    "weight": 0.253385
+   },
+   "visualization": {
+    "count": 4,
+    "other": 0.060931,
+    "preferred": 0,
+    "rate": 0.010458,
+    "required": 0.001667,
+    "weight": 0.007381
+   },
+   "warehouses": {
+    "count": 5,
+    "other": 0.183719,
+    "preferred": 0,
+    "rate": 0.017077,
+    "required": 0.003077,
+    "weight": 0.012177
+   },
+   "workflows": {
+    "count": 54,
+    "other": 0.509949,
+    "preferred": 0.080756,
+    "rate": 0.288317,
+    "required": 0.100197,
+    "weight": 0.210362
+   }
+  },
+  "posts": 190,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.984667,
+   "Build a monitored pipeline with replay tests": 0.729077,
+   "Deploy a customer workflow and document adoption": 0.810041,
+   "Detect a simulated incident and write a response timeline": 0.307993,
+   "Estimate the effect of a product change": 0.319479,
+   "Publish a dashboard with a decision memo": 0.289967,
+   "Replicate a paper and publish the error analysis": 0.822008,
+   "Ship an API and measure latency": 0.975152,
+   "Test a retrieval agent on a labelled question set": 0.917157
+  }
+ },
+ "security": {
+  "companies": 32,
+  "gates": {
+   "PhD": 0.027083,
+   "authorization": 0,
+   "clearance": 0.022321,
+   "degree": 0.26756,
+   "graduation": 0.012798,
+   "location": 1.0,
+   "years": 0.516741
+  },
+  "levels": {
+   "entry": 1,
+   "experienced": 55,
+   "intern": 2,
+   "unspecified": 40
+  },
+  "needs": {
+   "A/B-testing": {
+    "count": 2,
+    "other": 0.063854,
+    "preferred": 0.010417,
+    "rate": 0.010417,
+    "required": 0,
+    "weight": 0.005208
+   },
+   "APIs": {
+    "count": 29,
+    "other": 0.221957,
+    "preferred": 0.025298,
+    "rate": 0.270089,
+    "required": 0.154688,
+    "weight": 0.225904
+   },
+   "AWS": {
+    "count": 34,
+    "other": 0.100789,
+    "preferred": 0.152902,
+    "rate": 0.405432,
+    "required": 0.162128,
+    "weight": 0.29734
+   },
+   "AWS or Azure": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.007812,
+    "rate": 0.015625,
+    "required": 0.007812,
+    "weight": 0.011719
+   },
+   "AWS or Azure or GCP": {
+    "count": 15,
+    "other": 0.041907,
+    "preferred": 0.029762,
+    "rate": 0.131399,
+    "required": 0.042708,
+    "weight": 0.095893
+   },
+   "AWS or GCP": {
+    "count": 8,
+    "other": 0.015373,
+    "preferred": 0,
+    "rate": 0.086458,
+    "required": 0.070833,
+    "weight": 0.08099
+   },
+   "AWS or GCP or Linux": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.010417,
+    "required": 0,
+    "weight": 0.006771
+   },
+   "Azure": {
+    "count": 13,
+    "other": 0.051959,
+    "preferred": 0.025298,
+    "rate": 0.092932,
+    "required": 0.03192,
+    "weight": 0.067783
+   },
+   "Azure or GCP": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.015625,
+    "rate": 0.046875,
+    "required": 0.03125,
+    "weight": 0.039062
+   },
+   "C++": {
+    "count": 2,
+    "other": 0.043818,
+    "preferred": 0,
+    "rate": 0.008929,
+    "required": 0.004464,
+    "weight": 0.007366
+   },
+   "C++ or Go or Java or Python": {
+    "count": 1,
+    "other": 0.002869,
+    "preferred": 0,
+    "rate": 0.015625,
+    "required": 0,
+    "weight": 0.010156
+   },
+   "C++ or JavaScript": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004464,
+    "required": 0.004464,
+    "weight": 0.004464
+   },
+   "Docker": {
+    "count": 7,
+    "other": 0.0355,
+    "preferred": 0.015625,
+    "rate": 0.052455,
+    "required": 0.012277,
+    "weight": 0.036049
+   },
+   "GCP": {
+    "count": 21,
+    "other": 0.062984,
+    "preferred": 0.030506,
+    "rate": 0.205655,
+    "required": 0.082143,
+    "weight": 0.15785
+   },
+   "GPUs": {
+    "count": 8,
+    "other": 0.114872,
+    "preferred": 0.041667,
+    "rate": 0.088542,
+    "required": 0.007812,
+    "weight": 0.054036
+   },
+   "Go": {
+    "count": 23,
+    "other": 0.055688,
+    "preferred": 0,
+    "rate": 0.200372,
+    "required": 0.121949,
+    "weight": 0.172924
+   },
+   "Go or JavaScript or Python or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.039062,
+    "required": 0.039062,
+    "weight": 0.039062
+   },
+   "Go or JavaScript or TypeScript": {
+    "count": 2,
+    "other": 0.0,
+    "preferred": 0.015625,
+    "rate": 0.015625,
+    "required": 0,
+    "weight": 0.007812
+   },
+   "Go or Python": {
+    "count": 5,
+    "other": 0.003138,
+    "preferred": 0,
+    "rate": 0.039062,
+    "required": 0.039062,
+    "weight": 0.039062
+   },
+   "Go or Python or Rust": {
+    "count": 2,
+    "other": 0.000583,
+    "preferred": 0,
+    "rate": 0.013542,
+    "required": 0.010417,
+    "weight": 0.012448
+   },
+   "Go or Python or Rust or TypeScript": {
+    "count": 1,
+    "other": 0.001111,
+    "preferred": 0,
+    "rate": 0.005208,
+    "required": 0.005208,
+    "weight": 0.005208
+   },
+   "Go or Python or SQL": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.015625,
+    "required": 0,
+    "weight": 0.010156
+   },
+   "Go or Python or TypeScript": {
+    "count": 4,
+    "other": 0.001832,
+    "preferred": 0,
+    "rate": 0.085938,
+    "required": 0.085938,
+    "weight": 0.085938
+   },
+   "IAM": {
+    "count": 21,
+    "other": 0.010511,
+    "preferred": 0.052083,
+    "rate": 0.219643,
+    "required": 0.085193,
+    "weight": 0.164773
+   },
+   "Java": {
+    "count": 8,
+    "other": 0.039854,
+    "preferred": 0,
+    "rate": 0.050595,
+    "required": 0.046131,
+    "weight": 0.049033
+   },
+   "JavaScript": {
+    "count": 6,
+    "other": 0.009491,
+    "preferred": 0.015625,
+    "rate": 0.036756,
+    "required": 0.013542,
+    "weight": 0.026287
+   },
+   "JavaScript or Python or Scala or TypeScript": {
+    "count": 2,
+    "other": 0.001832,
+    "preferred": 0,
+    "rate": 0.015625,
+    "required": 0,
+    "weight": 0.010156
+   },
+   "JavaScript or Python or TypeScript": {
+    "count": 1,
+    "other": 0.00365,
+    "preferred": 0,
+    "rate": 0.010417,
+    "required": 0.010417,
+    "weight": 0.010417
+   },
+   "Kafka": {
+    "count": 3,
+    "other": 0.05977,
+    "preferred": 0.00625,
+    "rate": 0.016667,
+    "required": 0.010417,
+    "weight": 0.013542
+   },
+   "Kubernetes": {
+    "count": 40,
+    "other": 0.113405,
+    "preferred": 0.122693,
+    "rate": 0.441592,
+    "required": 0.193006,
+    "weight": 0.336183
+   },
+   "LLMs": {
+    "count": 43,
+    "other": 0.431938,
+    "preferred": 0.148735,
+    "rate": 0.455878,
+    "required": 0.196131,
+    "weight": 0.342656
+   },
+   "LLMs or agents": {
+    "count": 5,
+    "other": 0.012358,
+    "preferred": 0.015625,
+    "rate": 0.057292,
+    "required": 0.03125,
+    "weight": 0.045833
+   },
+   "LLMs or agents or evaluations": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.010417,
+    "required": 0.010417,
+    "weight": 0.010417
+   },
+   "Linux": {
+    "count": 15,
+    "other": 0.007946,
+    "preferred": 0.059896,
+    "rate": 0.132961,
+    "required": 0.03497,
+    "weight": 0.08968
+   },
+   "ML": {
+    "count": 26,
+    "other": 0.564545,
+    "preferred": 0.109375,
+    "rate": 0.243006,
+    "required": 0.073438,
+    "weight": 0.167251
+   },
+   "Python": {
+    "count": 48,
+    "other": 0.535975,
+    "preferred": 0.115699,
+    "rate": 0.448735,
+    "required": 0.24122,
+    "weight": 0.35875
+   },
+   "R": {
+    "count": 3,
+    "other": 0.019549,
+    "preferred": 0.010417,
+    "rate": 0.026042,
+    "required": 0,
+    "weight": 0.015365
+   },
+   "Rust": {
+    "count": 5,
+    "other": 0.017708,
+    "preferred": 0,
+    "rate": 0.052381,
+    "required": 0.004464,
+    "weight": 0.03561
+   },
+   "SIEM": {
+    "count": 23,
+    "other": 0.0,
+    "preferred": 0.056548,
+    "rate": 0.212649,
+    "required": 0.102604,
+    "weight": 0.165651
+   },
+   "SQL": {
+    "count": 18,
+    "other": 0.465627,
+    "preferred": 0.053199,
+    "rate": 0.144345,
+    "required": 0.050521,
+    "weight": 0.103527
+   },
+   "Scala": {
+    "count": 1,
+    "other": 0.020754,
+    "preferred": 0,
+    "rate": 0.005208,
+    "required": 0.005208,
+    "weight": 0.005208
+   },
+   "Snowflake": {
+    "count": 10,
+    "other": 0.23359,
+    "preferred": 0.017857,
+    "rate": 0.072917,
+    "required": 0.02381,
+    "weight": 0.053051
+   },
+   "Spark": {
+    "count": 1,
+    "other": 0.096877,
+    "preferred": 0,
+    "rate": 0.010417,
+    "required": 0.010417,
+    "weight": 0.010417
+   },
+   "TypeScript": {
+    "count": 11,
+    "other": 0.083794,
+    "preferred": 0.066964,
+    "rate": 0.095685,
+    "required": 0.014881,
+    "weight": 0.057359
+   },
+   "agents": {
+    "count": 54,
+    "other": 0.581452,
+    "preferred": 0.136533,
+    "rate": 0.519048,
+    "required": 0.19561,
+    "weight": 0.385365
+   },
+   "agents or evaluations": {
+    "count": 2,
+    "other": 0.001333,
+    "preferred": 0,
+    "rate": 0.020833,
+    "required": 0.020833,
+    "weight": 0.020833
+   },
+   "automation": {
+    "count": 70,
+    "other": 0.342381,
+    "preferred": 0.133854,
+    "rate": 0.702455,
+    "required": 0.29933,
+    "weight": 0.541283
+   },
+   "automation or metrics": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.010417,
+    "rate": 0.010417,
+    "required": 0,
+    "weight": 0.005208
+   },
+   "automation or security": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.004464,
+    "rate": 0.004464,
+    "required": 0,
+    "weight": 0.002232
+   },
+   "customers": {
+    "count": 62,
+    "other": 0.590802,
+    "preferred": 0.066592,
+    "rate": 0.557887,
+    "required": 0.150074,
+    "weight": 0.405164
+   },
+   "dashboards": {
+    "count": 6,
+    "other": 0.231104,
+    "preferred": 0.03125,
+    "rate": 0.063021,
+    "required": 0,
+    "weight": 0.036276
+   },
+   "data-quality": {
+    "count": 1,
+    "other": 0.196397,
+    "preferred": 0,
+    "rate": 0.007812,
+    "required": 0,
+    "weight": 0.005078
+   },
+   "detection": {
+    "count": 46,
+    "other": 0.082377,
+    "preferred": 0.059449,
+    "rate": 0.533854,
+    "required": 0.265104,
+    "weight": 0.430874
+   },
+   "detection or incident-response": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.004464,
+    "required": 0,
+    "weight": 0.002902
+   },
+   "detection or research": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.003125,
+    "required": 0,
+    "weight": 0.002031
+   },
+   "detection or security": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0,
+    "rate": 0.005208,
+    "required": 0.005208,
+    "weight": 0.005208
+   },
+   "distributed-systems": {
+    "count": 13,
+    "other": 0.114428,
+    "preferred": 0.010417,
+    "rate": 0.117485,
+    "required": 0.066443,
+    "weight": 0.098058
+   },
+   "embeddings": {
+    "count": 6,
+    "other": 0.052768,
+    "preferred": 0,
+    "rate": 0.048437,
+    "required": 0.015625,
+    "weight": 0.036953
+   },
+   "evaluations": {
+    "count": 42,
+    "other": 0.623259,
+    "preferred": 0.101562,
+    "rate": 0.47567,
+    "required": 0.167039,
+    "weight": 0.352414
+   },
+   "experiments": {
+    "count": 13,
+    "other": 0.39717,
+    "preferred": 0,
+    "rate": 0.079167,
+    "required": 0.020833,
+    "weight": 0.05875
+   },
+   "fine-tuning": {
+    "count": 1,
+    "other": 0.133521,
+    "preferred": 0,
+    "rate": 0.015625,
+    "required": 0.015625,
+    "weight": 0.015625
+   },
+   "incident-response": {
+    "count": 36,
+    "other": 0.032319,
+    "preferred": 0.021949,
+    "rate": 0.454018,
+    "required": 0.191146,
+    "weight": 0.35872
+   },
+   "incident-response or security": {
+    "count": 4,
+    "other": 0.0,
+    "preferred": 0.008929,
+    "rate": 0.021205,
+    "required": 0.007812,
+    "weight": 0.015179
+   },
+   "inference": {
+    "count": 8,
+    "other": 0.295163,
+    "preferred": 0,
+    "rate": 0.070833,
+    "required": 0.010417,
+    "weight": 0.049688
+   },
+   "integrations": {
+    "count": 49,
+    "other": 0.31929,
+    "preferred": 0.0375,
+    "rate": 0.490253,
+    "required": 0.159152,
+    "weight": 0.368743
+   },
+   "latency": {
+    "count": 3,
+    "other": 0.165314,
+    "preferred": 0,
+    "rate": 0.017708,
+    "required": 0.0125,
+    "weight": 0.015885
+   },
+   "mathematics": {
+    "count": 2,
+    "other": 0.17715,
+    "preferred": 0,
+    "rate": 0.035714,
+    "required": 0,
+    "weight": 0.023214
+   },
+   "metrics": {
+    "count": 9,
+    "other": 0.40457,
+    "preferred": 0,
+    "rate": 0.090625,
+    "required": 0.020833,
+    "weight": 0.066198
+   },
+   "monitoring": {
+    "count": 17,
+    "other": 0.221372,
+    "preferred": 0.036458,
+    "rate": 0.153423,
+    "required": 0.032292,
+    "weight": 0.105558
+   },
+   "network-security": {
+    "count": 4,
+    "other": 0.000583,
+    "preferred": 0,
+    "rate": 0.045089,
+    "required": 0.041964,
+    "weight": 0.043996
+   },
+   "papers": {
+    "count": 15,
+    "other": 0.166284,
+    "preferred": 0.055729,
+    "rate": 0.127083,
+    "required": 0.028646,
+    "weight": 0.084271
+   },
+   "pipelines": {
+    "count": 45,
+    "other": 0.492584,
+    "preferred": 0.076563,
+    "rate": 0.465848,
+    "required": 0.056845,
+    "weight": 0.311213
+   },
+   "production": {
+    "count": 56,
+    "other": 0.683302,
+    "preferred": 0.072917,
+    "rate": 0.578199,
+    "required": 0.344345,
+    "weight": 0.485413
+   },
+   "production or security": {
+    "count": 1,
+    "other": 0.0,
+    "preferred": 0.015625,
+    "rate": 0.015625,
+    "required": 0,
+    "weight": 0.007812
+   },
+   "prompts": {
+    "count": 12,
+    "other": 0.094568,
+    "preferred": 0.041667,
+    "rate": 0.126562,
+    "required": 0.025,
+    "weight": 0.084766
+   },
+   "prototyping": {
+    "count": 8,
+    "other": 0.158946,
+    "preferred": 0,
+    "rate": 0.06622,
+    "required": 0.010417,
+    "weight": 0.046689
+   },
+   "regression": {
+    "count": 4,
+    "other": 0.076069,
+    "preferred": 0,
+    "rate": 0.023958,
+    "required": 0.010417,
+    "weight": 0.019219
+   },
+   "reporting": {
+    "count": 16,
+    "other": 0.234089,
+    "preferred": 0.015625,
+    "rate": 0.15067,
+    "required": 0.021875,
+    "weight": 0.103248
+   },
+   "research": {
+    "count": 34,
+    "other": 0.380221,
+    "preferred": 0.094271,
+    "rate": 0.271726,
+    "required": 0.074033,
+    "weight": 0.188393
+   },
+   "retrieval": {
+    "count": 3,
+    "other": 0.151899,
+    "preferred": 0,
+    "rate": 0.033854,
+    "required": 0.026042,
+    "weight": 0.03112
+   },
+   "security": {
+    "count": 96,
+    "other": 0.275161,
+    "preferred": 0.127455,
+    "rate": 0.986458,
+    "required": 0.743006,
+    "weight": 0.882132
+   },
+   "stakeholders": {
+    "count": 29,
+    "other": 0.397833,
+    "preferred": 0.044271,
+    "rate": 0.259003,
+    "required": 0.109152,
+    "weight": 0.199914
+   },
+   "statistics": {
+    "count": 1,
+    "other": 0.251379,
+    "preferred": 0,
+    "rate": 0.007812,
+    "required": 0.007812,
+    "weight": 0.007812
+   },
+   "threats": {
+    "count": 74,
+    "other": 0.022567,
+    "preferred": 0.164435,
+    "rate": 0.74747,
+    "required": 0.294792,
+    "weight": 0.564368
+   },
+   "training": {
+    "count": 4,
+    "other": 0.245121,
+    "preferred": 0,
+    "rate": 0.047991,
+    "required": 0,
+    "weight": 0.031194
+   },
+   "visualization": {
+    "count": 3,
+    "other": 0.060331,
+    "preferred": 0,
+    "rate": 0.014062,
+    "required": 0,
+    "weight": 0.009141
+   },
+   "vulnerabilities": {
+    "count": 54,
+    "other": 0.000128,
+    "preferred": 0.097693,
+    "rate": 0.578348,
+    "required": 0.152902,
+    "weight": 0.414788
+   },
+   "warehouses": {
+    "count": 2,
+    "other": 0.185077,
+    "preferred": 0.008929,
+    "rate": 0.008929,
+    "required": 0,
+    "weight": 0.004464
+   },
+   "workflows": {
+    "count": 51,
+    "other": 0.467166,
+    "preferred": 0.06131,
+    "rate": 0.545015,
+    "required": 0.240923,
+    "weight": 0.429386
+   }
+  },
+  "posts": 98,
+  "projects": {
+   "Benchmark a model against a simpler baseline": 0.350893,
+   "Build a monitored pipeline with replay tests": 0.587054,
+   "Deploy a customer workflow and document adoption": 0.933036,
+   "Detect a simulated incident and write a response timeline": 0.989583,
+   "Estimate the effect of a product change": 0.057812,
+   "Publish a dashboard with a decision memo": 0.412202,
+   "Replicate a paper and publish the error analysis": 0.349851,
+   "Ship an API and measure latency": 0.954613,
+   "Test a retrieval agent on a labelled question set": 0.817039
+  }
+ }
+}

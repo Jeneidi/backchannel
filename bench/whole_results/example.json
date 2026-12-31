@@ -1,0 +1,30 @@
+{
+  "role": "ai-engineering",
+  "order": [
+    "inbox",
+    "trends",
+    "relay",
+    "pulse"
+  ],
+  "coverage": 66.6667,
+  "passed": true,
+  "met": [
+    {
+      "id": "0",
+      "line": 7,
+      "quote": "Built a retrieval agent that returns citations with its answers.",
+      "match": "Built a retrieval agent that returns citations with its answers.",
+      "grade": 2
+    },
+    {
+      "id": "0",
+      "line": 8,
+      "quote": "Compared answer quality on a fixed test set before and after a change, from 72% to 86%.",
+      "match": "Compared answer quality on a fixed test set before and after a change, from 72% to 86%.",
+      "grade": 3
+    }
+  ],
+  "claims": [
+    "Python"
+  ]
+}

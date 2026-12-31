@@ -1,0 +1,174 @@
+{
+  "pages": [
+    {
+      "id": "1005",
+      "votes": [
+        "data-analytics",
+        "data-science"
+      ]
+    },
+    {
+      "id": "1092",
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": "1113",
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": "1160",
+      "votes": [
+        "none",
+        "ai-engineering"
+      ]
+    },
+    {
+      "id": "1177",
+      "votes": [
+        "none",
+        "data-engineering"
+      ]
+    },
+    {
+      "id": "1180",
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": "1183",
+      "votes": [
+        "none",
+        "security"
+      ]
+    },
+    {
+      "id": "1190",
+      "votes": [
+        "none",
+        "data-analytics"
+      ]
+    },
+    {
+      "id": "1200",
+      "votes": [
+        "none",
+        "ai-engineering"
+      ]
+    },
+    {
+      "id": "1208",
+      "votes": [
+        "none",
+        "ai-engineering"
+      ]
+    },
+    {
+      "id": "1214",
+      "votes": [
+        "none",
+        "data-engineering"
+      ]
+    },
+    {
+      "id": "1224",
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": "1230",
+      "votes": [
+        "none",
+        "ai-programs"
+      ]
+    },
+    {
+      "id": "1231",
+      "votes": [
+        "none",
+        "security"
+      ]
+    },
+    {
+      "id": "1233",
+      "votes": [
+        "none",
+        "data-analytics"
+      ]
+    },
+    {
+      "id": "1304",
+      "votes": [
+        "none",
+        "ai-engineering"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": 14,
+      "votes": [
+        "ai-programs",
+        "data-analytics"
+      ]
+    },
+    {
+      "id": 19,
+      "votes": [
+        "none",
+        "machine-learning"
+      ]
+    },
+    {
+      "id": 40,
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": 54,
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": 55,
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": 57,
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    },
+    {
+      "id": 65,
+      "votes": [
+        "none",
+        "data-engineering"
+      ]
+    },
+    {
+      "id": 67,
+      "votes": [
+        "none",
+        "data-science"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,8 @@
-:root { --field: #9BE564; }
+:root { --field: #9BE564; --concrete: #EFF1F3; --grey: #5A5F66; }
+/* Three sizes: titles, headings, text. */
+.lead, .prose, .card p, .stat span, .count, table { font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem); line-height: 1.5; }
+.stats + .prose, .split + .h3, .h2 + .split { margin-top: clamp(2rem, 4vw, 3rem); }
+.prose + table, table + .prose, .prose + .btn, .prose + .hero-actions { margin-top: 1.75rem; }
 #game { margin-top: 2.5rem; padding-top: 1.1rem; border-top: 5px solid var(--ink); }
 .count { font-weight: 700; }
 .claim { max-width: 22em; min-height: 4.2em; margin-top: 1rem; font-size: clamp(1.6rem, 1.35rem + 0.9vw, 2.2rem); font-weight: 650; line-height: 1.2; text-wrap: balance; }
@@ -21,3 +25,5 @@
   .site-footer { flex-direction: column; align-items: center; text-align: center; }
 }
 @media (max-width: 1023px) { .header-row { justify-content: space-between; } }
+
+.hero-sub, .stat span { font-weight: 400; }

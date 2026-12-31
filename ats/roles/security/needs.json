@@ -1,0 +1,316 @@
+{
+  "order": 5,
+  "title": "Security",
+  "needs": [
+    {
+      "name": "Investigate and contain an incident",
+      "experienced": {
+        "companies": 50,
+        "required": 48,
+        "preferred": 2,
+        "lift": 3.926
+      },
+      "student": {
+        "companies": 11,
+        "required": 10,
+        "preferred": 1,
+        "lift": 9.515
+      }
+    },
+    {
+      "name": "Write rules for suspicious events",
+      "experienced": {
+        "companies": 44,
+        "required": 44,
+        "preferred": 0,
+        "lift": 2.831
+      },
+      "student": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 6.427
+      }
+    },
+    {
+      "name": "Triage security alerts",
+      "experienced": {
+        "companies": 38,
+        "required": 36,
+        "preferred": 2,
+        "lift": 4.789
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 5.233
+      }
+    },
+    {
+      "name": "Review access permissions and remove excess",
+      "experienced": {
+        "companies": 40,
+        "required": 39,
+        "preferred": 1,
+        "lift": 2.858
+      },
+      "student": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 4.652
+      }
+    },
+    {
+      "name": "Inspect logs for threats",
+      "experienced": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 4.513
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 2.907
+      }
+    },
+    {
+      "name": "Prioritize vulnerabilities by impact",
+      "experienced": {
+        "companies": 48,
+        "required": 47,
+        "preferred": 1,
+        "lift": 13.302
+      },
+      "student": {
+        "companies": 20,
+        "required": 17,
+        "preferred": 3,
+        "lift": 61.056
+      }
+    },
+    {
+      "name": "Model threats to a design",
+      "experienced": {
+        "companies": 39,
+        "required": 39,
+        "preferred": 0,
+        "lift": 3.62
+      },
+      "student": {
+        "companies": 5,
+        "required": 4,
+        "preferred": 1,
+        "lift": 8.722
+      }
+    },
+    {
+      "name": "Check defensive controls against policy",
+      "experienced": {
+        "companies": 32,
+        "required": 31,
+        "preferred": 1,
+        "lift": 6.547
+      },
+      "student": {
+        "companies": 12,
+        "required": 11,
+        "preferred": 1,
+        "lift": 12.599
+      }
+    },
+    {
+      "name": "Recognize and report deceptive messages",
+      "experienced": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 12.895
+      },
+      "student": {
+        "companies": 4,
+        "required": 3,
+        "preferred": 1,
+        "lift": 7.269
+      }
+    },
+    {
+      "name": "Verify a fix after code review",
+      "experienced": {
+        "companies": 49,
+        "required": 49,
+        "preferred": 0,
+        "lift": 10.746
+      },
+      "student": {
+        "companies": 15,
+        "required": 14,
+        "preferred": 1,
+        "lift": 69.778
+      }
+    },
+    {
+      "name": "Audit cloud configuration",
+      "experienced": {
+        "companies": 38,
+        "required": 37,
+        "preferred": 1,
+        "lift": 50.289
+      },
+      "student": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 47.972
+      }
+    },
+    {
+      "name": "Inspect network traffic for anomalies",
+      "experienced": {
+        "companies": 14,
+        "required": 13,
+        "preferred": 1,
+        "lift": 12.895
+      },
+      "student": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 23.259
+      }
+    },
+    {
+      "name": "Document an incident response procedure",
+      "experienced": {
+        "companies": 19,
+        "required": 19,
+        "preferred": 0,
+        "lift": 2.149
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 3.271
+      }
+    },
+    {
+      "name": "Analyze threat intelligence",
+      "experienced": {
+        "companies": 24,
+        "required": 23,
+        "preferred": 1,
+        "lift": 25.789
+      },
+      "student": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 39.25
+      }
+    },
+    {
+      "name": "Measure noisy detections",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 5.158
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 8.722
+      }
+    },
+    {
+      "name": "Protect sensitive records",
+      "experienced": {
+        "companies": 19,
+        "required": 16,
+        "preferred": 3,
+        "lift": 3.684
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 3.271
+      }
+    },
+    {
+      "name": "Test recovery procedures",
+      "experienced": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 4.012
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 17.444
+      }
+    },
+    {
+      "name": "Assess governance and audit evidence",
+      "experienced": {
+        "companies": 40,
+        "required": 37,
+        "preferred": 3,
+        "lift": 1.33
+      },
+      "student": {
+        "companies": 21,
+        "required": 19,
+        "preferred": 2,
+        "lift": 2.781
+      }
+    },
+    {
+      "name": "Check device protection",
+      "experienced": {
+        "companies": 19,
+        "required": 17,
+        "preferred": 2,
+        "lift": 51.579
+      },
+      "student": {
+        "companies": 5,
+        "required": 4,
+        "preferred": 1,
+        "lift": 26.167
+      }
+    },
+    {
+      "name": "Teach staff safe practices",
+      "experienced": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 23.211
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 13.083
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 286,
+    "companies": 55,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 35,
+    "companies": 34,
+    "borrowed": false
+  }
+}

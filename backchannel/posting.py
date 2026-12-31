@@ -10,6 +10,8 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .resume import sized
+
 
 @dataclass
 class Posting:
@@ -40,16 +42,16 @@ def _plain(markup: str) -> str:
 def load(where: str) -> Posting:
     """where is a Greenhouse or Ashby posting URL, or a text file whose first line is the title."""
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if m := re.match(r"https://(?:job-boards|boards)\.greenhouse\.io/([\w-]+)/jobs/(\d+)", where):
+    if m := re.match(r"https://(?:job-boards|boards)\.greenhouse\.io/([\w-]+)/jobs/(\d+)", where, re.I):
         d = _get(f"https://boards-api.greenhouse.io/v1/boards/{m[1]}/jobs/{m[2]}?questions=true")
         asks = [q["label"].strip() + (" (required)" if q.get("required") else "") for q in d.get("questions") or []]
         return Posting(d["title"], m[1], _plain(d["content"]), where, now, asks)
-    if m := re.match(r"https://jobs\.ashbyhq\.com/([\w.-]+)/([0-9a-f-]{36})", where):
+    if m := re.match(r"https://jobs\.ashbyhq\.com/([\w.-]+)/([0-9a-f-]{36})", where, re.I):
         for d in _get(f"https://api.ashbyhq.com/posting-api/job-board/{m[1]}")["jobs"]:
             if d["id"] == m[2]:
                 return Posting(d["title"], m[1], d.get("descriptionPlain") or _plain(d.get("descriptionHtml", "")), where, now)
         raise ValueError(f"{where} is not on the board any more")
-    if where.startswith("http"):
+    if where.lower().startswith("http"):
         raise ValueError("Only Greenhouse and Ashby postings can be fetched. Save the text to a file and pass that instead.")
-    text = Path(where).read_text(encoding="utf-8")
+    text = sized(where).read_text(encoding="utf-8")
     return Posting(text.strip().splitlines()[0][:120], "", text, str(Path(where).name), now)

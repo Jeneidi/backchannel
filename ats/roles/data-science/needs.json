@@ -1,0 +1,316 @@
+{
+  "order": 1,
+  "title": "Data science",
+  "needs": [
+    {
+      "name": "Design a controlled test and choose its outcome",
+      "experienced": {
+        "companies": 21,
+        "required": 21,
+        "preferred": 0,
+        "lift": 4.118
+      },
+      "student": {
+        "companies": 5,
+        "required": 3,
+        "preferred": 2,
+        "lift": 4.303
+      }
+    },
+    {
+      "name": "Estimate how an intervention changes outcomes",
+      "experienced": {
+        "companies": 22,
+        "required": 22,
+        "preferred": 0,
+        "lift": 2.631
+      },
+      "student": {
+        "companies": 9,
+        "required": 9,
+        "preferred": 0,
+        "lift": 2.531
+      }
+    },
+    {
+      "name": "Quantify uncertainty in an estimate",
+      "experienced": {
+        "companies": 9,
+        "required": 9,
+        "preferred": 0,
+        "lift": 3.432
+      },
+      "student": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 2.869
+      }
+    },
+    {
+      "name": "Fit and interpret a regression",
+      "experienced": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 1.454
+      },
+      "student": {
+        "companies": 17,
+        "required": 15,
+        "preferred": 2,
+        "lift": 4.841
+      }
+    },
+    {
+      "name": "Test whether a change is statistically significant",
+      "experienced": {
+        "companies": 14,
+        "required": 14,
+        "preferred": 0,
+        "lift": 3.168
+      },
+      "student": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 3.873
+      }
+    },
+    {
+      "name": "Choose a sample size for a study",
+      "experienced": {
+        "companies": 6,
+        "required": 5,
+        "preferred": 1,
+        "lift": 11.532
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 4.303
+      }
+    },
+    {
+      "name": "Compare groups while controlling for bias",
+      "experienced": {
+        "companies": 6,
+        "required": 5,
+        "preferred": 1,
+        "lift": 5.242
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 4.303
+      }
+    },
+    {
+      "name": "Forecast outcomes over time",
+      "experienced": {
+        "companies": 18,
+        "required": 18,
+        "preferred": 0,
+        "lift": 2.371
+      },
+      "student": {
+        "companies": 15,
+        "required": 13,
+        "preferred": 2,
+        "lift": 4.303
+      }
+    },
+    {
+      "name": "Model time until an event",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 8.237
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 4.303
+      }
+    },
+    {
+      "name": "Analyze patterns in observational data",
+      "experienced": {
+        "companies": 32,
+        "required": 31,
+        "preferred": 1,
+        "lift": 4.607
+      },
+      "student": {
+        "companies": 51,
+        "required": 49,
+        "preferred": 2,
+        "lift": 3.152
+      }
+    },
+    {
+      "name": "Explore distributions before modeling",
+      "experienced": {
+        "companies": 9,
+        "required": 9,
+        "preferred": 0,
+        "lift": 1.961
+      },
+      "student": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 3.496
+      }
+    },
+    {
+      "name": "Measure relationships between variables",
+      "experienced": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 2.471
+      },
+      "student": {
+        "companies": 2,
+        "required": 1,
+        "preferred": 1,
+        "lift": 2.152
+      }
+    },
+    {
+      "name": "Segment users by behavior",
+      "experienced": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 1.224
+      },
+      "student": {
+        "companies": 6,
+        "required": 2,
+        "preferred": 4,
+        "lift": 1.434
+      }
+    },
+    {
+      "name": "Define a metric for a product decision",
+      "experienced": {
+        "companies": 20,
+        "required": 20,
+        "preferred": 0,
+        "lift": 1.966
+      },
+      "student": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 2.582
+      }
+    },
+    {
+      "name": "Check sensitivity to assumptions",
+      "experienced": {
+        "companies": 10,
+        "required": 9,
+        "preferred": 1,
+        "lift": 1.438
+      },
+      "student": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 2.459
+      }
+    },
+    {
+      "name": "Assess the accuracy of a prediction",
+      "experienced": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 3.138
+      },
+      "student": {
+        "companies": 14,
+        "required": 13,
+        "preferred": 1,
+        "lift": 4.965
+      }
+    },
+    {
+      "name": "Clean and join study datasets",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 2.746
+      },
+      "student": {
+        "companies": 7,
+        "required": 5,
+        "preferred": 2,
+        "lift": 8.606
+      }
+    },
+    {
+      "name": "Explain findings to decision makers",
+      "experienced": {
+        "companies": 25,
+        "required": 25,
+        "preferred": 0,
+        "lift": 1.622
+      },
+      "student": {
+        "companies": 29,
+        "required": 28,
+        "preferred": 1,
+        "lift": 1.634
+      }
+    },
+    {
+      "name": "Model risk with probability distributions",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 2.746
+      },
+      "student": {
+        "companies": 6,
+        "required": 5,
+        "preferred": 1,
+        "lift": 2.317
+      }
+    },
+    {
+      "name": "Evaluate experiments against measured outcomes",
+      "experienced": {
+        "companies": 28,
+        "required": 28,
+        "preferred": 0,
+        "lift": 1.823
+      },
+      "student": {
+        "companies": 17,
+        "required": 17,
+        "preferred": 0,
+        "lift": 1.061
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 108,
+    "companies": 36,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 72,
+    "companies": 64,
+    "borrowed": false
+  }
+}

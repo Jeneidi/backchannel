@@ -1,0 +1,316 @@
+{
+  "order": 3,
+  "title": "Machine learning",
+  "needs": [
+    {
+      "name": "Train a prediction model on examples",
+      "experienced": {
+        "companies": 27,
+        "required": 27,
+        "preferred": 0,
+        "lift": 3.844
+      },
+      "student": {
+        "companies": 18,
+        "required": 18,
+        "preferred": 0,
+        "lift": 5.542
+      }
+    },
+    {
+      "name": "Build a classifier for labeled inputs",
+      "experienced": {
+        "companies": 16,
+        "required": 15,
+        "preferred": 1,
+        "lift": 2.979
+      },
+      "student": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 2.707
+      }
+    },
+    {
+      "name": "Learn to rank or recommend items",
+      "experienced": {
+        "companies": 16,
+        "required": 15,
+        "preferred": 1,
+        "lift": 6.088
+      },
+      "student": {
+        "companies": 13,
+        "required": 10,
+        "preferred": 3,
+        "lift": 14.804
+      }
+    },
+    {
+      "name": "Serve predictions on new requests",
+      "experienced": {
+        "companies": 31,
+        "required": 30,
+        "preferred": 1,
+        "lift": 2.375
+      },
+      "student": {
+        "companies": 19,
+        "required": 19,
+        "preferred": 0,
+        "lift": 4.7
+      }
+    },
+    {
+      "name": "Detect changes in model behavior",
+      "experienced": {
+        "companies": 21,
+        "required": 20,
+        "preferred": 1,
+        "lift": 4.53
+      },
+      "student": {
+        "companies": 2,
+        "required": 1,
+        "preferred": 1,
+        "lift": 6.345
+      }
+    },
+    {
+      "name": "Reduce compute cost of inference",
+      "experienced": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 3.454
+      },
+      "student": {
+        "companies": 6,
+        "required": 4,
+        "preferred": 2,
+        "lift": 8.459
+      }
+    },
+    {
+      "name": "Train a vision system",
+      "experienced": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 3.902
+      },
+      "student": {
+        "companies": 11,
+        "required": 8,
+        "preferred": 3,
+        "lift": 6.768
+      }
+    },
+    {
+      "name": "Measure precision and recall",
+      "experienced": {
+        "companies": 16,
+        "required": 16,
+        "preferred": 0,
+        "lift": 1.49
+      },
+      "student": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 1.074
+      }
+    },
+    {
+      "name": "Build neural network architectures",
+      "experienced": {
+        "companies": 23,
+        "required": 21,
+        "preferred": 2,
+        "lift": 5.814
+      },
+      "student": {
+        "companies": 14,
+        "required": 11,
+        "preferred": 3,
+        "lift": 4.532
+      }
+    },
+    {
+      "name": "Tune training parameters",
+      "experienced": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 10.982
+      },
+      "student": {
+        "companies": 3,
+        "required": 2,
+        "preferred": 1,
+        "lift": 11.279
+      }
+    },
+    {
+      "name": "Engineer features for prediction",
+      "experienced": {
+        "companies": 14,
+        "required": 14,
+        "preferred": 0,
+        "lift": 8.237
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 8.459
+      }
+    },
+    {
+      "name": "Adapt a pretrained model",
+      "experienced": {
+        "companies": 20,
+        "required": 19,
+        "preferred": 1,
+        "lift": 3.035
+      },
+      "student": {
+        "companies": 3,
+        "required": 1,
+        "preferred": 2,
+        "lift": 1.88
+      }
+    },
+    {
+      "name": "Evaluate generalization to unseen samples",
+      "experienced": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 3.844
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 2.82
+      }
+    },
+    {
+      "name": "Refresh a model as data changes",
+      "experienced": {
+        "companies": 15,
+        "required": 14,
+        "preferred": 1,
+        "lift": 8.237
+      },
+      "student": {
+        "companies": 3,
+        "required": 2,
+        "preferred": 1,
+        "lift": 5.64
+      }
+    },
+    {
+      "name": "Parallelize training on accelerators",
+      "experienced": {
+        "companies": 17,
+        "required": 16,
+        "preferred": 1,
+        "lift": 2.746
+      },
+      "student": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 6.345
+      }
+    },
+    {
+      "name": "Build a speech or audio recognizer",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 5.491
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 4.23
+      }
+    },
+    {
+      "name": "Run predictions on edge devices",
+      "experienced": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 4.707
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 8.459
+      }
+    },
+    {
+      "name": "Detect unusual patterns automatically",
+      "experienced": {
+        "companies": 9,
+        "required": 9,
+        "preferred": 0,
+        "lift": 3.168
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 1.88
+      }
+    },
+    {
+      "name": "Build repeatable training pipelines",
+      "experienced": {
+        "companies": 23,
+        "required": 23,
+        "preferred": 0,
+        "lift": 4.393
+      },
+      "student": {
+        "companies": 5,
+        "required": 4,
+        "preferred": 1,
+        "lift": 4.23
+      }
+    },
+    {
+      "name": "Balance speed against model performance",
+      "experienced": {
+        "companies": 31,
+        "required": 31,
+        "preferred": 0,
+        "lift": 1.712
+      },
+      "student": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 2.618
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 213,
+    "companies": 36,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 63,
+    "companies": 35,
+    "borrowed": false
+  }
+}

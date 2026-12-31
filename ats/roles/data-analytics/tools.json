@@ -1,0 +1,167 @@
+[
+  {
+    "name": "SQL",
+    "experienced": {
+      "companies": 35,
+      "required": 33,
+      "preferred": 2,
+      "lift": 1.563
+    },
+    "student": {
+      "companies": 34,
+      "required": 27,
+      "preferred": 7,
+      "lift": 1.656
+    }
+  },
+  {
+    "name": "Excel",
+    "experienced": {
+      "companies": 12,
+      "required": 12,
+      "preferred": 0,
+      "lift": 2.899
+    },
+    "student": {
+      "companies": 19,
+      "required": 14,
+      "preferred": 5,
+      "lift": 2.097
+    }
+  },
+  {
+    "name": "Power BI",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 6.468
+    },
+    "student": {
+      "companies": 22,
+      "required": 16,
+      "preferred": 6,
+      "lift": 4.824
+    }
+  },
+  {
+    "name": "Tableau",
+    "experienced": {
+      "companies": 13,
+      "required": 10,
+      "preferred": 3,
+      "lift": 5.327
+    },
+    "student": {
+      "companies": 20,
+      "required": 12,
+      "preferred": 8,
+      "lift": 4.556
+    }
+  },
+  {
+    "name": "Looker",
+    "experienced": {
+      "companies": 9,
+      "required": 6,
+      "preferred": 3,
+      "lift": 4.312
+    },
+    "student": {
+      "companies": 3,
+      "required": 3,
+      "preferred": 0,
+      "lift": 8.389
+    }
+  },
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 28,
+      "required": 22,
+      "preferred": 6,
+      "lift": 0.775
+    },
+    "student": {
+      "companies": 33,
+      "required": 26,
+      "preferred": 7,
+      "lift": 0.914
+    }
+  },
+  {
+    "name": "dbt",
+    "experienced": {
+      "companies": 18,
+      "required": 17,
+      "preferred": 1,
+      "lift": 2.997
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 0.968
+    }
+  },
+  {
+    "name": "Snowflake",
+    "experienced": {
+      "companies": 18,
+      "required": 17,
+      "preferred": 1,
+      "lift": 1.731
+    },
+    "student": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 0.651
+    }
+  },
+  {
+    "name": "BigQuery",
+    "experienced": {
+      "companies": 6,
+      "required": 5,
+      "preferred": 1,
+      "lift": 1.332
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 1.258
+    }
+  },
+  {
+    "name": "Databricks",
+    "experienced": {
+      "companies": 7,
+      "required": 5,
+      "preferred": 2,
+      "lift": 1.203
+    },
+    "student": {
+      "companies": 3,
+      "required": 1,
+      "preferred": 2,
+      "lift": 0.968
+    }
+  },
+  {
+    "name": "R",
+    "experienced": {
+      "companies": 7,
+      "required": 6,
+      "preferred": 1,
+      "lift": 1.522
+    },
+    "student": {
+      "companies": 15,
+      "required": 10,
+      "preferred": 5,
+      "lift": 1.936
+    }
+  }
+]

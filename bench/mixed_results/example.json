@@ -1,0 +1,149 @@
+{
+  "classifier": {
+    "role": "ai-engineering",
+    "shares": {
+      "ai-engineering": 35,
+      "ai-programs": 0,
+      "data-science": 25,
+      "machine-learning": 0,
+      "data-analytics": 15,
+      "security": 0,
+      "data-engineering": 25,
+      "ai-research": 0,
+      "none": 0
+    },
+    "clarity": "mixed",
+    "confidence": 0.698019801980198,
+    "probabilities": {
+      "ai-engineering": 0.698019801980198,
+      "ai-programs": 0.0,
+      "data-science": 0.11614623000761616,
+      "machine-learning": 0.0,
+      "data-analytics": 0.0696877380045697,
+      "security": 0.0,
+      "data-engineering": 0.11614623000761616,
+      "ai-research": 0.0,
+      "none": 0.0
+    },
+    "between": [
+      "ai-engineering",
+      "data-science",
+      "data-engineering"
+    ],
+    "method": [
+      "shares"
+    ]
+  },
+  "target": {
+    "other_shares": {
+      "ai-engineering": 35,
+      "data-science": 25,
+      "data-engineering": 25
+    },
+    "pulls": "Competing work first: Inbox supports AI engineering (built and deployed a retrieval agent); Trends supports data science (randomized trial, effect estimates, and regression); Relay supports data engineering (warehouse pipelines and schema/freshness checks). Pull Route counts from the library: it supports data analytics with reconciled route totals, a weekly dispatcher dashboard, and investigation of a missed-stops spike. The Service Desk job also supports analytics through weekly reporting and review of totals with a shift lead.",
+    "drop": [],
+    "move_up": [
+      "Pulse"
+    ],
+    "order": [
+      "Pulse",
+      "Trends",
+      "Relay",
+      "Inbox"
+    ],
+    "swaps": [
+      [
+        "Inbox",
+        "Route counts"
+      ]
+    ],
+    "role": "data-analytics",
+    "share": 15,
+    "pass": false
+  },
+  "order": [
+    "inbox",
+    "relay",
+    "trends",
+    "pulse"
+  ],
+  "job_pass": true,
+  "job_score": 56.6667,
+  "runs": [
+    {
+      "job_pass": true,
+      "shares": {
+        "ai-engineering": 35,
+        "data-science": 25,
+        "data-analytics": 15,
+        "data-engineering": 25
+      },
+      "swaps": [
+        [
+          "Inbox",
+          "Route counts"
+        ]
+      ]
+    },
+    {
+      "job_pass": true,
+      "shares": {
+        "ai-engineering": 30,
+        "data-science": 25,
+        "data-analytics": 20,
+        "data-engineering": 25
+      },
+      "swaps": [
+        [
+          "Inbox",
+          "Route counts"
+        ]
+      ]
+    },
+    {
+      "job_pass": true,
+      "shares": {
+        "ai-engineering": 30,
+        "data-science": 25,
+        "data-analytics": 20,
+        "data-engineering": 25
+      },
+      "swaps": [
+        [
+          "Trends",
+          "Route counts"
+        ]
+      ]
+    },
+    {
+      "job_pass": true,
+      "shares": {
+        "ai-engineering": 35,
+        "data-science": 25,
+        "data-analytics": 15,
+        "data-engineering": 25
+      },
+      "swaps": [
+        [
+          "Inbox",
+          "Route counts"
+        ]
+      ]
+    },
+    {
+      "job_pass": true,
+      "shares": {
+        "ai-engineering": 30,
+        "data-science": 25,
+        "data-analytics": 20,
+        "data-engineering": 25
+      },
+      "swaps": [
+        [
+          "Inbox",
+          "Route counts"
+        ]
+      ]
+    }
+  ]
+}

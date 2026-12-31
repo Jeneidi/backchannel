@@ -1,108 +1,106 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo.svg">
-    <img src="assets/logo-light.svg" alt="Backchannel" width="120" height="120">
-  </picture>
-</p>
-
 # Backchannel
 
-**Live: https://backchannel.mjeneidi.com** (guess which resume lines are true, then see the code)
+Which role does your resume show? Backchannel divides 100 points across eight fields and work outside them. It reads jobs and projects. Tool lists earn no points.
 
-AI agents that review a resume the way a careful hiring team would. They read the job posting, open the candidate's repositories, and check each claim against the code. Every verdict points to a line in a file, and a program confirms that the line is really there.
+**On job posts, Backchannel matched 47 of 48 roles that two blind readers agreed on. The same model with only the role names also matched 47 of 48.** The model does the sorting. Backchannel adds duties with quotes, eligibility gates, project picks, proof and a privacy step. On mixed resumes, it matched at least one reader on 95.0% of pages. The same model with role names got 90.0%. That gap counts as a tie.
 
-It is for candidates. You run it on your own resume before someone else reads it.
+## One page, two goals
 
-## What I measured
+Mira is an invented student. She built a retrieval app called Inbox. She also ran an experiment, built a warehouse pipeline and made a dashboard called Pulse.
 
-**Opening the code is what matters. Adding more agents was not shown to help.**
+| Work | Points |
+| --- | ---: |
+| AI engineering | 35 |
+| Data science | 25 |
+| Data engineering | 25 |
+| Data analytics | 15 |
 
-I wrote 192 resume claims about 24 public repositories: true ones, false ones, and ones no file can settle. Five kinds of reviewer judged each claim 3 times, all on the same small model (Claude Haiku 5.5).
+The [sample page](bench/sample-page.txt) passed for the AI engineering post. It fell short for analytics. For analytics, move Pulse up. Swap Inbox for Route counts from her [library](bench/sample-blocks.json). That project explains a spike in missed stops to dispatchers. [Read the saved report](site/field-report.html).
 
-| Reviewer | Score | False claims caught | True claims believed | Cost per repository |
-|---|---|---|---|---|
-| Reads the README, cannot open files | 51.9 (50.0 to 53.9) | 216 of 216 | 8 of 216 | 0.1 cents |
-| **One agent that opens files** | 98.4 (95.8 to 100) | 216 of 216 | 209 of 216 | 1.5 cents |
-| One agent rechecking itself, same money as the panel | 97.7 (95.4 to 99.5) | 216 of 216 | 206 of 216 | 2.4 cents |
-| Three agents, majority wins | 99.3 (98.1 to 100) | 216 of 216 | 213 of 216 | 4.0 cents |
-| Panel: investigator, skeptic, arbiter | 99.8 (99.3 to 100) | 216 of 216 | 215 of 216 | 2.2 cents |
+This is one real run. Numbers vary a little between runs. In five fresh runs, the job passed each time and analytics got 15 to 20 points. Every run added Route counts, but one swapped out Trends instead of Inbox.
 
-The score averages two things: how often a claim that should not be believed is flagged, and how often a true one is believed. Flagging everything scores 50. Brackets are 95% intervals. Costs are at API list prices.
+## Try it
 
-- A reviewer that cannot open files has no way to tell a true claim from a false one. It flagged nearly everything.
-- The panel scored 2.1 points above one agent given the same money. The interval is 0.0 to 4.4. It touches zero, so I do not count it as proven.
-- My plan said the default would change if the panel did not win. It did: a review uses one investigator per repository, and `--second-look` adds the skeptic and the arbiter.
+Use Python 3.11 or newer. Use a signed-in Codex CLI with Terra and Luna. Version 0.174.0 is tested. Version 0.154.0 fails. Add `--model` to use Claude Haiku instead. The model receives the full filtered page and any supplied library. Check the text first. Names, streets and links can be missed. A warning appears when no name is found. Then add `--name`. Keep run folders private.
 
-This test was easy in one way. Each planted claim is clearly true or false once you read the right code, and one agent already scores 98. Real resume lines are vaguer, so expect worse on yours. The [plan](bench/PLAN.md) was committed before the first scored run. Every [verdict](bench/grades.csv) is published.
+Resumes and posts can hold planted orders, so Backchannel turns off the Codex tools, web search, hooks and plugins, and your connected apps such as mail and files. On macOS it also hides your global AGENTS.md from the model. On other systems the CLI still sends that file.
 
-## How a review works
-
-```
-job posting -> analyst        criteria, each quoting the posting
-resume      -> clerk          claims, each quoting the resume
-
-at the same time
-  3 screeners      judge the criteria from the resume alone
-  recruiter        a 30 second read: what stuck, what meant nothing
-  investigators    one per repository, checking the claims made about it
-  engineers        one per repository, looking for proof of the criteria and for risks
-
-  3 assessors      judge the criteria again with all the evidence
-  chair            what to fix first
+```sh
+python -m pip install -e '.[test]'
+backchannel check
+backchannel screen bench/sample-page.txt --field data-analytics --library bench/sample-blocks.json --out runs/analytics.json
+backchannel pick --field data-analytics --library bench/sample-blocks.json --slots 4 --out runs/target.json
+backchannel job bench/sample-job.txt --out runs/job.json
+backchannel pick --job runs/job.json --library bench/sample-blocks.json --slots 4 --out runs/pick.json
+backchannel screen bench/sample-page.txt --job runs/job.json --out runs/screen.json
 ```
 
-- **Agents propose, code decides.** An agent has to give a file, a line and the exact text. A program opens the file and looks. A quote that is not there is thrown away, and a verdict with no evidence left becomes "not shown".
-- **A README is not proof.** A claim that only the README repeats is marked "only stated". Code, tests, data or git history make it "proven".
-- **Two scores for each criterion.** The gap between "from the resume alone" and "with the code open" shows what your resume fails to say.
-- **The resume is treated as untrusted.** Hidden text and instructions aimed at the reviewer are reported to you. Repository paths cannot leave the repository.
-- **Every call is logged and paid once.** The log is a hash chain, so a careless edit shows. A crashed review continues from its log. A budget stops new calls.
+Exit code 1 means below the bar, as for analytics here. It is not an error.
 
-## What it will not do
+A share measures how much work a field accounts for. Confidence estimates whether another reader would pick the same field first. The report shows the overall result first. A pass needs two proven duties in a leading field. Machine learning, data science and data engineering must come first. A post also needs evidence for half its duties and half its required skills, when listed. If a post only asks for a tool, naming it in a skills list is enough. The report marks it as listed, not proven. Check eligibility separately. A pass says nothing about hiring odds.
 
-- It does not predict whether you will be hired. Nobody outside a company can measure that, so it never gives a percentage chance.
-- It does not copy a company's private screening system. I read the postings and what companies have published. OpenAI says automation [may assist initial screening](https://jobs.ashbyhq.com/openai/automation-notice) and that people make the decisions.
-- It is not affiliated with OpenAI, Anthropic, HackerRank or any other employer.
-- "Not shown" does not mean false. A job, a customer or a private project leaves nothing in a public repository.
-- It should not be used to reject people. It was tested on software claims in public code, never on hiring outcomes.
+The job reader quotes up to eight duties in order. It puts eligibility in `gates`. Older job files still work. The picker reads each project once and reuses the result until the text changes. It tries an order based on role share and proof. It checks whole orders against the job. A `gap` shows the best share it found and which duties lack proof. It may miss a better combination. A pick can change between fresh runs. [Commands, JSON, cache and resume steps](ats/JOB-MODE.md).
 
-## Where the idea came from
+## Blind test
 
-I read the code of open resume checkers first. The best known is HackerRank's open source [hiring-agent](https://github.com/interviewstreet/hiring-agent) (read at commit `e0ece80`), which scores open source work, projects, production experience and skills. It adds GitHub profile data. I found no step in it that opens the candidate's code to check a claim. HackerRank says it built this to rank its own intern applications, that it is not a product for its customers, and that the public setup is a demo version. I did not find that step in the other tools I read either, so that is the part I built:
+Astra and Opus read 140 fictional pages written by Haiku. We asked for 120 mixed pages and 20 clear ones. On mixed pages, the planned lead was 40 to 65 points. Astra put 73 in that range. Opus put 76 there. Both called all 20 clear pages clear.
 
-- [Resume-Matcher](https://github.com/srbhr/Resume-Matcher/tree/d7ec192) scores keywords, skills and layout with plain code.
-- [career-ops](https://github.com/career-ops-hq/career-ops/tree/af0fcae) comes closest. It matches skills to a candidate's repositories, but reads file names, READMEs and package lists, not the code itself.
-- [HirePanel](https://github.com/punit2911/Hirepanel/tree/ec23f20) has two AI scorers and a judge, and removes links before any of them reads the resume.
-- [resume-job-matcher](https://github.com/sliday/resume-job-matcher/tree/9c06bb1), [AI-Recruitment-Agent](https://github.com/Ancastal/AI-Recruitment-Agent/tree/15cd50a), [Resume-Screening-RAG-Pipeline](https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline/tree/7ebf3e6) and [CVAurum](https://github.com/akhil-dara/CVAurum/tree/1bd4c75) work from the resume text.
+| Best role | All pages | Mixed briefs |
+| --- | ---: | ---: |
+| Readers agree with each other | 90.7% | 89.2% |
+| Backchannel | 95.7% | 95.0% |
+| Role names, same model (Terra) | 90.7% | 90.0% |
+| Role names, smaller model (Luna) | 74.3% | 70.8% |
+| Previous version | 90.0% | 88.3% |
 
-This covers only these versions. Other tools, including closed ones, may check code.
+A match counts if both readers agree with the result or either does when they split. One Luna answer failed the share checks and counted as a miss. We resampled people or employers for each 95% interval. The mixed result had a 95% interval of 90.8 to 98.3%. We added the Terra comparison after the test, on the same pages. On mixed pages Backchannel led it by 5.0 points (0.0 to 10.8). The interval reaches zero, so we call it a tie. The lead over Luna was 24.2 points (16.7 to 32.5).
 
-## Run it
+On agreed pages, Backchannel put data science first on 24 of 24, machine learning on 29 of 30 and analytics on 13 of 15. Machine learning wrongly passed 2.1% of other agreed pages. AI engineering had the highest rate at 4.4% (0.9 to 8.8%). Each measured rate was below the 5% limit, but the range for AI engineering goes above it.
 
-You need Python 3.11, git, and either [Claude Code](https://claude.com/claude-code) signed in or an Anthropic API key.
+Confidence was too low in that test. Calibration error was 14.3 points against the average of the two individual readers. It missed the limit of 6 by 8.3 points. We refitted the chance of agreement on all 220 mixed pages already used. This fit has no new test.
 
+## Aiming at a role
+
+We tried 24 invented libraries. Half were designed with only two or three projects in the target role. Astra scored the pages without seeing the target. Both pickers averaged 80.2 points (70.8 to 88.5). The paired difference was 0.0 points (0.0 to 0.0). Both averaged 60.4 points in the thinner libraries.
+
+The previous picker won more blind votes. Astra and Opus gave the new picker 3 wins, 33 ties and 12 losses. Identical orders counted as ties. Wins minus losses came to -18.8 percentage points (-37.5 to 0.0). The interval reached zero. The test showed no gain in preference. In every lost case the first proposal already read as the role. The picker now keeps such a proposal and reorders only when the role does not clearly lead. This now holds with a job or a field alone. The change came after the vote and has not been voted on.
+
+## Posts and project choices
+
+We tested 50 student posts from 50 new employers. Astra and Opus agreed on 48 roles. Backchannel matched 47 of 48, or 97.9% (93.8 to 100.0%). The goal was 90%.
+
+| Role names alone | Matched | Rate |
+| --- | ---: | ---: |
+| Backchannel, Terra gives shares | 47 of 48 | 97.9% (93.8 to 100.0%) |
+| Terra picks one role | 47 of 48 | 97.9% (93.8 to 100.0%) |
+| Luna picks one role | 31 of 48 | 64.6% (50.0 to 77.1%) |
+
+We added the second row after the test, on the same posts. The difference is 0.0 points (-6.2 to 6.2). The lead over Luna, 33.3 points (20.8 to 47.9), comes from the larger model. Both Terra arms in both tests ran with the same global AGENTS.md loaded. We picked the simpler prompt after trying five versions with both models on the previous 100 posts.
+
+All 50 posts returned a profile. One batch needed a retry. Backchannel got the level right on 49 of 50 posts. It found at least three verified duties in 49 of 50. Both rates were 98.0% (94.0 to 100.0%). The goal for each was 95%.
+
+The quote check dropped 17 items. One post had only two verified duties. A separate Terra check found no eligibility conditions among 697 needs. A verified quote shows that the words appear in the post. It cannot show that every task was found.
+
+[Protocol](PLAN.md) · [History](HISTORY.md) · [Development](bench/duty_results/development.json) · [95% intervals](bench/duty_results/summary.json) · [Mistakes](bench/duty_results/errors.json) · [Costs](bench/duty_results/usage.json) · [Page test](bench/robust_results/summary.json) · [Terra comparison](bench/rival.json)
+
+## Check claims against code
+
+```sh
+backchannel review --resume candidate.pdf --posting job.txt --repo ./inbox --out runs/review
 ```
-pip install -e .
-backchannel review --resume me.pdf \
-  --posting https://jobs.ashbyhq.com/company/job-id \
-  --repo https://github.com/you/project \
-  --about "Graduates May 2028" --out runs/me
+
+This separate check uses Git and the Claude CLI. In the [original test](bench/PLAN.md), one investigator accepted 209 of 216 true claims and flagged 216 of 216 false claims. Reading only the README confirmed 8 of 216 true claims. The panel had a 2.1-point lead over one investigator at the same budget. The interval included zero.
+
+## Replay without model calls
+
+```sh
+python -m pytest -q
+python -m bench.duties
+python -m bench.robust
+python -m bench.mixed
+python -m bench.calibrate
+python -m bench.whole
+python -m bench.rival
 ```
 
-`--posting` takes a Greenhouse or Ashby link, or a text file. Repeat `--repo` for each project on the resume. `--also` adds a project that is not on it, so the review can tell you if it belongs there. The report is one HTML file in `runs/me`. Your resume goes to the model you choose and nowhere else.
-
-The default model is Claude Opus 5.6 with a $10 budget. The benchmark used Claude Haiku 5.5, which you can pick with `--model claude-haiku-5-5`.
-
-## Tests and benchmark
-
-```
-pip install -e ".[test]" && pytest
-python bench/validate.py          # checks that the answer key matches the pinned repositories
-python bench/run.py               # 360 runs, about $7 at list prices
-python bench/analyze.py
-```
-
-The claims were written by GPT-6.3 Astra and labelled again by Claude Opus 5.6 without the key. The two agreed on all 192. Half of the repositories are mine. The other half were picked by a fixed search rule, and **the false claims about them were planted for this test: their authors never said them.**
-
-## License
-
-MIT
+Replay uses saved predictions. Shared writing styles and model errors limit what these tests can tell us. The code uses the MIT license.

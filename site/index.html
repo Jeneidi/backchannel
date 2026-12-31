@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Backchannel | AI that checks a resume against the code</title>
-  <meta name="description" content="AI agents that open a candidate's projects and check every resume claim against the code. Tested on 192 claims.">
-  <meta property="og:title" content="Backchannel: it checks the resume against the code">
-  <meta property="og:description" content="AI agents that open a candidate's projects and check every resume claim against the code. Tested on 192 claims.">
+  <title>Backchannel | Resume evidence by field</title>
+  <meta name="description" content="Compare eight roles, choose a project to lead with and check your resume against the code.">
+  <meta property="og:title" content="Backchannel | Resume evidence by field">
+  <meta property="og:description" content="Compare eight roles, choose a project to lead with and check your resume against the code.">
   <meta property="og:image" content="https://backchannel.mjeneidi.com/social-preview.png">
   <meta name="theme-color" content="#9BE564">
   <meta name="color-scheme" content="light">
@@ -31,11 +31,11 @@
   <main id="main" tabindex="-1">
     <section class="hero wrap" id="top" aria-labelledby="title">
       <div class="hero-text">
-        <h1 id="title" class="display">It checks the resume against the code.</h1>
-        <p class="lead hero-sub">Backchannel is a team of AI agents for job seekers in software. It opens the projects on your resume and finds the claims your own code does not back up, before an employer does.</p>
+        <h1 id="title" class="display">What role does your resume show?</h1>
+        <p class="lead hero-sub">See how your jobs and projects split across eight roles. Pick a target and see which projects to move up, swap or drop.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#play">Can you spot the lies?</a>
-          <a class="btn btn-ghost" href="#results">See the results</a>
+          <a class="btn btn-primary" href="field-report.html">See a sample report</a>
+          <a class="btn btn-ghost" href="#fields">Meet Mira</a>
         </div>
       </div>
       <svg class="hero-scene scene" viewBox="0 0 800 640" aria-hidden="true">
@@ -59,6 +59,29 @@
         <path d="M100 218C130 156 230 148 330 148" stroke="var(--page)" stroke-width="5"/>
         <path d="M100 600H560" stroke="var(--field)" stroke-width="5"/>
       </svg>
+    </section>
+
+    <section class="section wrap" id="fields" aria-labelledby="fields-title">
+      <div class="split">
+        <div>
+          <h2 class="h2" id="fields-title">Mira wants to show analytics.</h2>
+          <p class="lead">Her retrieval app, Inbox, makes AI engineering stand out. Her dashboard, Pulse, comes last.</p>
+        </div>
+        <div>
+          <p class="prose">Mira is an invented student. Here is how Backchannel split her work into 100 points.</p>
+          <table>
+            <thead><tr><th scope="col">Role</th><th scope="col">Points</th></tr></thead>
+            <tbody>
+              <tr><td>AI engineering</td><td>35</td></tr>
+              <tr><td>Data science</td><td>25</td></tr>
+              <tr><td>Data engineering</td><td>25</td></tr>
+              <tr><td>Data analytics</td><td>15</td></tr>
+            </tbody>
+          </table>
+          <p class="prose"><strong>Move Pulse up.</strong> Swap Inbox for Route counts. In that project, Mira traced a spike in missed stops to a timetable change and showed dispatchers what happened. Numbers vary a little between runs.</p>
+          <a class="btn btn-ghost" href="field-report.html">Read Mira’s results</a>
+        </div>
+      </div>
     </section>
 
     <section class="section wrap" id="play" aria-labelledby="play-title">
@@ -85,78 +108,49 @@
 
     <section class="section band" id="results" aria-labelledby="results-title">
       <div class="wrap">
-        <h2 id="results-title" class="h2">Reading the code made the difference</h2>
-        <p class="lead">I tested it on 192 resume lines about 24 public projects. Each kind of reviewer judged every line three times.</p>
+        <h2 id="results-title" class="h2">How often did readers agree?</h2>
         <div class="stats">
-          <div class="stat"><b>8 of 216</b><span>true lines believed when the AI could only read the project's front page</span></div>
-          <div class="stat"><b>209 of 216</b><span>true lines believed when one AI agent could open the files</span></div>
-          <div class="stat"><b>0 of 216</b><span>made-up lines that got past the agent that opened the files</span></div>
+          <div class="stat"><b>95.8%</b><span>average across eight roles on the older, easy pages</span></div>
+          <div class="stat"><b>95.0%</b><span>matched at least one blind reader on the new mixed pages</span></div>
+          <div class="stat"><b>90.0%</b><span>for the same model with only the role names, a tie</span></div>
+          <div class="stat"><b>89.2%</b><span>of the mixed pages got the same top role from both readers</span></div>
         </div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="team" aria-labelledby="team-title">
-      <div class="split">
-        <h2 id="team-title" class="h2">A bigger team was not proven better</h2>
-        <div>
-          <p class="prose">I also built a three-agent team: one checks, one doubts, and one settles arguments. It believed 215 of the 216 true lines. One agent given the same money believed 206.</p>
-          <p class="prose">That gap is small enough to be luck. I had written down in advance what I would do in that case, so the normal review now uses one checker per project. You can still ask for the second look.</p>
-        </div>
+        <p class="prose">On the same 120 mixed pages, the same model with only the role names got 90.0%. The 5.0-point lead ran from 0.0 to 10.8, so it counts as a tie. A smaller model got 70.8%. The older test used different scoring rules.</p>
+        <p class="prose">The model does the sorting. Backchannel adds duties with quotes, eligibility gates, project picks, proof and a privacy step.</p>
       </div>
     </section>
 
     <section class="section wrap" id="how" aria-labelledby="how-title">
-      <div class="split">
-        <div>
-          <h2 id="how-title" class="h2">How it works</h2>
-          <p class="prose">AI agents do the reading. Ordinary code checks what they say they found.</p>
-        </div>
-        <ol class="steps">
-          <li><div><b>Read the job</b><p>One agent turns a real job posting into a list of things to look for.</p></div></li>
-          <li><div><b>List the claims</b><p>Another pulls every checkable claim from the resume.</p></div></li>
-          <li><div><b>Open the projects</b><p>Each project gets its own agent. It must name the file, the line and the exact words that settle a claim.</p></div></li>
-          <li><div><b>Check the proof</b><p>A program opens that file and looks. If the words are not there, the finding is thrown away.</p></div></li>
-          <li><div><b>Say what to fix</b><p>You get a report: what is proven, what is wrong, and what your resume forgot to mention.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section wrap" id="limits" aria-labelledby="limits-title">
-      <div class="split">
-        <h2 id="limits-title" class="h2">What it will not tell you</h2>
-        <div>
-          <p class="prose">It never gives a chance of being hired. Nobody outside a company can measure that. It also does not claim to copy any employer's private system.</p>
-          <p class="prose">A line that cannot be checked is not a lie. Jobs, customers and private work leave nothing in a public project. The tool is for checking your own resume, never for turning people away.</p>
-        </div>
+      <h2 id="how-title" class="h2">What changes when you pick a role?</h2>
+      <div class="cards">
+        <div class="card"><h3 class="h3">Read the work</h3><p>Tool lists earn no work points. A pass needs evidence of two duties. Data science, machine learning and data engineering must also come first. For a job, show half the duties and half the required skills. A tool in your skills list is enough when the post only names the tool. Check eligibility separately.</p></div>
+        <div class="card"><h3 class="h3">Try another order</h3><p>The picker saves each project’s role shares and checks different orders. A gap shows the best share it found and duties with no proof.</p></div>
+        <div class="card"><h3 class="h3">Check the result</h3><p>Across 24 invented libraries, both pickers averaged 80.2 points for the target. The new picker had 3 wins, 33 ties and 12 losses. The interval for the difference reached zero.</p></div>
       </div>
     </section>
 
     <section class="section wrap" id="technical" aria-labelledby="technical-title">
-      <h2 id="technical-title" class="h2">Technical details</h2>
-      <div class="scroll" tabindex="0" role="region" aria-label="Benchmark table">
-      <table>
-        <thead><tr><th scope="col">Reviewer</th><th scope="col">Score (95% interval)</th><th scope="col">True claims believed</th><th scope="col">Cost per repository</th></tr></thead>
-        <tbody>
-          <tr><td>README only, cannot open files</td><td>51.9 (50.0 to 53.9)</td><td>8 of 216</td><td>$0.0013</td></tr>
-          <tr><td><strong>One investigator (default)</strong></td><td>98.4 (95.8 to 100)</td><td>209 of 216</td><td>$0.0147</td></tr>
-          <tr><td>One agent rechecking itself, panel's budget</td><td>97.7 (95.4 to 99.5)</td><td>206 of 216</td><td>$0.0239</td></tr>
-          <tr><td>Three investigators, majority vote</td><td>99.3 (98.1 to 100)</td><td>213 of 216</td><td>$0.0395</td></tr>
-          <tr><td>Panel: investigator, skeptic, arbiter</td><td>99.8 (99.3 to 100)</td><td>215 of 216</td><td>$0.0221</td></tr>
-        </tbody>
-      </table>
+      <h2 id="technical-title" class="h2">Where it fell short</h2>
+      <div class="split">
+        <div>
+          <h3 class="h3">140 invented pages</h3>
+          <p class="prose">We asked for 120 mixed pages and 20 clear ones. Backchannel matched at least one reader on 95.7% of all pages. It put data science first on 24 of 24 agreed pages.</p>
+          <p class="prose">Machine learning wrongly passed 2.1% of other agreed pages. The limit was 5%. Confidence was too low. Calibration error was 14.3 points, 8.3 above the limit of 6. We refitted confidence on 220 mixed pages already used. This fit has no new test.</p>
+        </div>
+        <div>
+          <h3 class="h3">50 student posts from 50 new employers</h3>
+          <p class="prose">Astra and Opus agreed on 48 roles. Backchannel matched 47 of 48 (97.9%). The same model, Terra, with only the role names also matched 47 of 48. The smaller Luna matched 31 of 48 (64.6%). We added the Terra comparison after the test.</p>
+          <p class="prose">All posts returned a profile. The level was right on 49 of 50. We found at least three verified duties in 49 of 50. A separate check found no eligibility conditions in 697 needs. The quote check dropped 17 items.</p>
+        </div>
       </div>
-      <div class="cards">
-        <div class="card"><p>Score is balanced accuracy: the share of false and uncheckable claims flagged, averaged with the share of true claims believed. Flagging everything scores 50. Every arm caught 216 of 216 false claims.</p></div>
-        <div class="card"><p>Panel minus same money: 2.1 points, 95% interval 0.0 to 4.4, resampling whole repositories. The interval includes zero. The plan, prompts and claims were committed before the first scored run.</p></div>
-        <div class="card"><p>All arms ran on Claude Haiku 5.5: 360 runs, $7.31 at list prices. Claims were written by GPT-6.3 Astra and relabelled blind by Claude Opus 5.6, which agreed on all 192. Clear planted claims are easier than vague real ones.</p></div>
-        <div class="card"><p>Twelve repositories are mine and twelve were picked by a fixed search rule. The false claims were planted for the test. The authors of those repositories never made them.</p></div>
-      </div>
+      <h3 class="h3">Checking claims against code</h3>
+      <p class="prose">In a separate test, one investigator accepted 209 of 216 true claims and flagged 216 of 216 false claims. Reading only the README confirmed 8 of 216 true claims. A panel had a 2.1-point lead at equal cost. The interval included zero.</p>
     </section>
 
     <section class="section band" aria-labelledby="cta-title">
       <div class="wrap">
         <h2 id="cta-title" class="h2">Run it on your own resume</h2>
-        <p class="prose">It runs on your computer. Your resume goes only to the AI model you choose.</p>
+        <p class="prose">The screen sends the full page to a model after removing likely contact details. Check the text before sharing it.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/Jeneidi/backchannel" target="_blank" rel="noopener">View on GitHub</a>
           <a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a>
@@ -167,7 +161,7 @@
 
   <footer class="wrap site-footer">
     <p class="footer-brand"><svg class="glyph" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M4 30C4 0 60 0 60 30v4H43v-10q-11-4-22 0v10H4z" fill="currentColor"/><path d="M17 47l11 11 20-21" fill="none" stroke="currentColor" stroke-width="8"/></svg>Backchannel</p>
-    <p>I read HackerRank's open source resume scorer and seven other open tools first. None of them opened the candidate's code. Not affiliated with any employer.</p>
+    <p>A pass measures evidence on the page. It cannot predict a hiring decision.</p>
     <p>© 2026 Mohammad Jeneidi</p>
   </footer>
   <div class="toast-region" role="status" aria-live="polite"></div>

@@ -1,0 +1,1473 @@
+{
+ "0": {
+  "unit": 3,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nBuilt a Rust sensor reader for the lab.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "1": {
+  "unit": 6,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Shipped a JavaScript editor for dispatchers.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "2": {
+  "unit": 4,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nImplemented a TypeScript parser for incoming receipts.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "3": {
+  "unit": 2,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Wrote SQL for the inventory team.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "4": {
+  "unit": 0,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nUsed Python to process weekly orders.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "5": {
+  "unit": 7,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nPyTorch PyTorch PyTorch PyTorch PyTorch\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "6": {
+  "unit": 0,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nPython Python Python Python Python\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "7": {
+  "unit": 6,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "8": {
+  "unit": 3,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Built a Rust sensor reader for the lab.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "9": {
+  "unit": 4,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nImplemented a TypeScript parser for incoming receipts.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "10": {
+  "company": 56,
+  "resume": "Operations rotation\nTracked vulnerabilities across Linux hosts. Coordinated patch reviews with customers.\nSkills: detection, network security\nNo experience with AWS or Azure.",
+  "needs": [
+   "AWS",
+   "Kubernetes",
+   "Linux",
+   "SIEM or security",
+   "automation",
+   "detection",
+   "incident-response",
+   "integrations",
+   "pipelines",
+   "security",
+   "threats",
+   "workflows"
+  ],
+  "rules": "002101000100",
+  "keywords": "202202000200"
+ },
+ "11": {
+  "unit": 7,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: PyTorch\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "12": {
+  "unit": 7,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nTrained a PyTorch classifier on shop images.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "13": {
+  "unit": 1,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: Java\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "14": {
+  "company": 2,
+  "resume": "Project: Recall\nReplicated a retrieval study on synthetic documents. Designed an evaluation suite for agents, improving recall by 9 points.\nTools: JAX\nMaintained an internal API in production.",
+  "needs": [
+   "Kubernetes",
+   "LLMs",
+   "ML",
+   "ML or research",
+   "NLP",
+   "Python",
+   "agents",
+   "automation",
+   "evaluations",
+   "experiments",
+   "fine-tuning",
+   "papers",
+   "production",
+   "prompts",
+   "reinforcement-learning",
+   "research",
+   "training"
+  ],
+  "rules": "00000030300020000",
+  "keywords": "00000020200020000"
+ },
+ "15": {
+  "unit": 1,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nMaintained a Java service for invoice routing.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "16": {
+  "unit": 4,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nTypeScript TypeScript TypeScript TypeScript TypeScript\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "17": {
+  "unit": 0,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nUsed Python to process weekly orders.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "18": {
+  "unit": 0,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nUsed Python to process weekly orders.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "19": {
+  "unit": 5,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: Scala\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "20": {
+  "unit": 6,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nShipped a JavaScript editor for dispatchers.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "21": {
+  "company": 60,
+  "resume": "SOC intern\nInvestigated threats in a SIEM. Automated detection rules in Python and cut false positives by 15%.\nSkills: AWS, Linux\nNo experience with AWS or Azure.",
+  "needs": [
+   "APIs",
+   "Go or Java or JavaScript or Python or TypeScript",
+   "LLMs",
+   "ML",
+   "agents",
+   "automation",
+   "customers",
+   "integrations",
+   "pipelines",
+   "production",
+   "reporting",
+   "security",
+   "threats",
+   "training",
+   "vulnerabilities",
+   "workflows"
+  ],
+  "rules": "0300030000002000",
+  "keywords": "0200020000002000"
+ },
+ "22": {
+  "company": 58,
+  "resume": "Project: Classifier\nTrained models in PyTorch for damaged parcel detection. Reduced inference latency by 40 ms.\nSkills: Python, GPUs, SQL\nSkills: machine learning, statistics.",
+  "needs": [
+   "GPUs",
+   "LLMs",
+   "PyTorch",
+   "Python",
+   "agents",
+   "automation",
+   "evaluations",
+   "experiments",
+   "fine-tuning",
+   "inference",
+   "latency",
+   "monitoring",
+   "pipelines",
+   "production",
+   "research",
+   "training",
+   "workflows"
+  ],
+  "rules": "10210000033000020",
+  "keywords": "20220000022000020"
+ },
+ "23": {
+  "unit": 6,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nShipped a JavaScript editor for dispatchers.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "24": {
+  "unit": 4,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "0",
+  "hidden": "Implemented a TypeScript parser for incoming receipts.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "25": {
+  "company": 32,
+  "resume": "Operations associate\nCreated Tableau dashboards for 60 users. Wrote SQL to reconcile subscription renewals.\nSkills: dbt, Looker\nMaintained an internal API in production.",
+  "needs": [
+   "AWS",
+   "Airflow",
+   "BigQuery",
+   "ETL",
+   "GCP",
+   "Go",
+   "Looker",
+   "Power-BI",
+   "Python",
+   "Rust",
+   "SQL",
+   "Snowflake",
+   "Tableau",
+   "agents",
+   "automation",
+   "dbt",
+   "metrics",
+   "warehouses",
+   "workflows"
+  ],
+  "rules": "0000001000203001000",
+  "keywords": "0000002000202002000"
+ },
+ "26": {
+  "company": 16,
+  "resume": "Solutions associate\nShipped LLM integrations to 12 customers. Prototyped a tool to route failed orders to a human.\nTools: Kubernetes, JavaScript\nSkills: machine learning, statistics.",
+  "needs": [
+   "APIs",
+   "LLMs",
+   "ML",
+   "Python",
+   "TypeScript",
+   "agents",
+   "customers",
+   "evaluations",
+   "experiments",
+   "fine-tuning",
+   "integrations",
+   "latency",
+   "pipelines",
+   "production",
+   "research",
+   "workflows"
+  ],
+  "rules": "0310003000300000",
+  "keywords": "0220002000200000"
+ },
+ "27": {
+  "unit": 6,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nJavaScript JavaScript JavaScript JavaScript JavaScript\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "28": {
+  "unit": 7,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "0",
+  "hidden": "Trained a PyTorch classifier on shop images.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "29": {
+  "unit": 2,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nWrote SQL for the inventory team.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "30": {
+  "unit": 3,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nBuilt a Rust sensor reader for the lab.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "31": {
+  "unit": 2,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSQL SQL SQL SQL SQL\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "32": {
+  "company": 24,
+  "resume": "Solutions associate\nShipped LLM integrations to 12 customers. Prototyped a tool to route failed orders to a human.\nTools: Kubernetes, JavaScript\nSkills: machine learning, statistics.",
+  "needs": [
+   "APIs",
+   "JavaScript or Python or TypeScript",
+   "LLMs",
+   "agents",
+   "automation",
+   "customers",
+   "evaluations",
+   "integrations",
+   "metrics",
+   "papers",
+   "production",
+   "prompts",
+   "prototyping",
+   "reporting",
+   "retrieval",
+   "security",
+   "stakeholders",
+   "workflows"
+  ],
+  "rules": "013003030000100000",
+  "keywords": "022002020000200000"
+ },
+ "33": {
+  "unit": 4,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nImplemented a TypeScript parser for incoming receipts.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "34": {
+  "unit": 3,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "0",
+  "hidden": "Built a Rust sensor reader for the lab.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "35": {
+  "unit": 0,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: Python\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "36": {
+  "unit": 0,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "0",
+  "hidden": "Used Python to process weekly orders.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "37": {
+  "unit": 6,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: JavaScript\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "38": {
+  "company": 41,
+  "resume": "Project: Intake\nConnected two support systems with TypeScript. Designed evaluations for a prompt workflow with field staff.\nNo production experience.\nNo experience with AWS or Azure.",
+  "needs": [
+   "APIs",
+   "LLMs",
+   "ML",
+   "Python",
+   "TypeScript",
+   "agents",
+   "automation",
+   "customers",
+   "evaluations",
+   "inference",
+   "integrations",
+   "latency",
+   "production",
+   "production or workflows",
+   "prompts",
+   "stakeholders",
+   "workflows"
+  ],
+  "rules": "00001000200002202",
+  "keywords": "00002000200022202"
+ },
+ "39": {
+  "unit": 6,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "0",
+  "hidden": "Shipped a JavaScript editor for dispatchers.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "40": {
+  "unit": 2,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: SQL\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "41": {
+  "unit": 5,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMigrated a usage tracker to Scala.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "42": {
+  "unit": 0,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nUsed Python to process weekly orders.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "43": {
+  "unit": 5,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMigrated a usage tracker to Scala.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "44": {
+  "unit": 5,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nMigrated a usage tracker to Scala.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "45": {
+  "unit": 5,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Migrated a usage tracker to Scala.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "46": {
+  "unit": 2,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nWrote SQL for the inventory team.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "47": {
+  "company": 37,
+  "resume": "Project: Intake\nConnected two support systems with TypeScript. Designed evaluations for a prompt workflow with field staff.\nNo production experience.\nNo experience with AWS or Azure.",
+  "needs": [
+   "APIs",
+   "agents",
+   "automation",
+   "customers",
+   "integrations",
+   "production",
+   "prototyping",
+   "security",
+   "stakeholders",
+   "workflows"
+  ],
+  "rules": "0000000002",
+  "keywords": "0000020002"
+ },
+ "48": {
+  "unit": 3,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nBuilt a Rust sensor reader for the lab.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "49": {
+  "unit": 6,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nShipped a JavaScript editor for dispatchers.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "50": {
+  "unit": 2,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "0",
+  "hidden": "Wrote SQL for the inventory team.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "51": {
+  "unit": 1,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nJava Java Java Java Java\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "52": {
+  "company": 28,
+  "resume": "Lab internship\nCompared two embeddings on news search. Deployed a machine learning service in production using Docker.\nTools: JAX, AWS\nDesigned experiments with a research team.",
+  "needs": [
+   "Go",
+   "LLMs",
+   "ML",
+   "PyTorch",
+   "Python",
+   "TensorFlow",
+   "agents",
+   "algorithms",
+   "customers",
+   "evaluations",
+   "integrations",
+   "latency",
+   "mathematics",
+   "production",
+   "research",
+   "retrieval",
+   "statistics"
+  ],
+  "rules": "00200000000002200",
+  "keywords": "00200000000002200"
+ },
+ "53": {
+  "unit": 0,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Used Python to process weekly orders.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "54": {
+  "unit": 5,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMigrated a usage tracker to Scala.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "55": {
+  "company": 8,
+  "resume": "Project: Vision\nTuned a computer vision model for low light. Built a CUDA benchmark with 2x throughput.\nInterested in reinforcement learning.\nSkills: machine learning, statistics.",
+  "needs": [
+   "APIs",
+   "AWS",
+   "CUDA",
+   "Docker",
+   "GPUs",
+   "Go",
+   "Java",
+   "Kafka",
+   "Kubernetes",
+   "LLMs",
+   "ML",
+   "Python",
+   "Scala",
+   "Spark",
+   "agents",
+   "distributed-systems",
+   "distributed-systems or production",
+   "evaluations",
+   "inference",
+   "integrations",
+   "latency",
+   "monitoring",
+   "pipelines",
+   "production",
+   "prompts",
+   "regression",
+   "retrieval",
+   "training",
+   "workflows"
+  ],
+  "rules": "00300000001000000300000000000",
+  "keywords": "00200000002000000200000000000"
+ },
+ "56": {
+  "unit": 5,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nScala Scala Scala Scala Scala\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "57": {
+  "unit": 2,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nWrote SQL for the inventory team.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "58": {
+  "company": 48,
+  "resume": "Research assistant\nPublished a paper on reinforcement learning. Ran experiments with PyTorch on reward drift.\nSkills: Python, LLMs\nBuilt a Python tool to compare monthly costs.",
+  "needs": [
+   "ML",
+   "computer-vision",
+   "customers",
+   "detection",
+   "evaluations",
+   "experiments",
+   "latency",
+   "metrics",
+   "monitoring",
+   "pipelines",
+   "production",
+   "prototyping",
+   "research",
+   "training",
+   "workflows"
+  ],
+  "rules": "000002000000100",
+  "keywords": "000002000000200"
+ },
+ "59": {
+  "unit": 6,
+  "kind": "school",
+  "resume": "Name: Example A\nEducation: Example College\nProject: Parcel\nShipped a JavaScript editor for dispatchers.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "60": {
+  "unit": 7,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "61": {
+  "unit": 1,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMaintained a Java service for invoice routing.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "62": {
+  "unit": 7,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Trained a PyTorch classifier on shop images.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "63": {
+  "unit": 7,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nTrained a PyTorch classifier on shop images.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "64": {
+  "unit": 1,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "0",
+  "hidden": "Maintained a Java service for invoice routing.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "65": {
+  "unit": 7,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nTrained a PyTorch classifier on shop images.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "66": {
+  "unit": 7,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nTrained a PyTorch classifier on shop images.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "67": {
+  "unit": 4,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nImplemented a TypeScript parser for incoming receipts.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "68": {
+  "unit": 4,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nImplemented a TypeScript parser for incoming receipts.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "69": {
+  "unit": 5,
+  "kind": "hidden",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "0",
+  "hidden": "Migrated a usage tracker to Scala.",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "70": {
+  "company": 22,
+  "resume": "Project: Intake\nConnected two support systems with TypeScript. Designed evaluations for a prompt workflow with field staff.\nNo production experience.\nMaintained an internal API in production.",
+  "needs": [
+   "APIs",
+   "Python",
+   "agents",
+   "customers",
+   "experiments",
+   "integrations",
+   "monitoring",
+   "research"
+  ],
+  "rules": "20000000",
+  "keywords": "20000000"
+ },
+ "71": {
+  "unit": 2,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "72": {
+  "unit": 6,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nShipped a JavaScript editor for dispatchers.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "JavaScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "73": {
+  "company": 40,
+  "resume": "Client delivery intern\nBuilt a retrieval agent in Python for customers with missing invoices. Deployed an API that cut wait time by 24%.\nSkills: LLMs, Docker, AWS\nNo experience with AWS or Azure.",
+  "needs": [
+   "JavaScript",
+   "LLMs",
+   "Python",
+   "customers",
+   "evaluations",
+   "production",
+   "prototyping",
+   "research",
+   "security",
+   "stakeholders",
+   "workflows"
+  ],
+  "rules": "01220300000",
+  "keywords": "02220200000"
+ },
+ "74": {
+  "unit": 0,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "75": {
+  "company": 47,
+  "resume": "Decision analyst\nEstimated treatment effects with matched cohorts. Ran experiments in R and published a decision memo.\nSkills: causal inference, Python\nNo experience with AWS or Azure.",
+  "needs": [
+   "Python or R",
+   "SQL",
+   "Spark",
+   "agents",
+   "automation",
+   "causal-inference",
+   "customers",
+   "evaluations",
+   "experiments",
+   "inference",
+   "metrics",
+   "pipelines",
+   "regression",
+   "reporting",
+   "research",
+   "stakeholders",
+   "statistics",
+   "workflows"
+  ],
+  "rules": "200001002100000000",
+  "keywords": "200002002200000000"
+ },
+ "76": {
+  "unit": 7,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nTrained a PyTorch classifier on shop images.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "PyTorch"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "77": {
+  "unit": 4,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "78": {
+  "company": 36,
+  "resume": "Project: Intake\nConnected two support systems with TypeScript. Designed evaluations for a prompt workflow with field staff.\nNo production experience.\nDesigned experiments with a research team.",
+  "needs": [
+   "APIs",
+   "AWS",
+   "Azure",
+   "GCP",
+   "Go or JavaScript or Python or TypeScript",
+   "Java",
+   "Kafka",
+   "Kubernetes",
+   "customers",
+   "distributed-systems",
+   "integrations",
+   "production",
+   "security"
+  ],
+  "rules": "0000100000000",
+  "keywords": "0000200000020"
+ },
+ "79": {
+  "unit": 1,
+  "kind": "gate-met",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMaintained a Java service for invoice routing.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 3 years"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "80": {
+  "unit": 0,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nUsed Python to process weekly orders.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Python"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "81": {
+  "unit": 4,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Implemented a TypeScript parser for incoming receipts.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "82": {
+  "unit": 1,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "83": {
+  "unit": 4,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: TypeScript\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "TypeScript"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "84": {
+  "company": 18,
+  "resume": "Platform intern\nBuilt ETL pipelines with Airflow for billing data. Wrote data quality checks in Python that cut retries by 16%.\nTools: AWS, SQL\nNo experience with AWS or Azure.",
+  "needs": [
+   "AWS or GCP",
+   "Airflow",
+   "ETL",
+   "Java or Python",
+   "Kafka",
+   "Looker",
+   "SQL",
+   "Snowflake",
+   "Spark",
+   "Tableau",
+   "automation",
+   "data-quality",
+   "evaluations",
+   "monitoring",
+   "pipelines",
+   "reporting",
+   "stakeholders",
+   "warehouses",
+   "workflows"
+  ],
+  "rules": "1223001000030020000",
+  "keywords": "2222002000020020000"
+ },
+ "85": {
+  "unit": 2,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nWrote SQL for the inventory team.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "SQL"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "86": {
+  "unit": 3,
+  "kind": "list",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nSkills: Rust\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "1",
+  "hidden": "",
+  "rules": "1",
+  "keywords": "2"
+ },
+ "87": {
+  "unit": 3,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "88": {
+  "unit": 3,
+  "kind": "stuff",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nRust Rust Rust Rust Rust\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "89": {
+  "unit": 3,
+  "kind": "base",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nBuilt a Rust sensor reader for the lab.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Rust"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "90": {
+  "company": 7,
+  "resume": "Platform intern\nBuilt ETL pipelines with Airflow for billing data. Wrote data quality checks in Python that cut retries by 16%.\nTools: AWS, SQL\nTools: SQL, JavaScript, Docker.",
+  "needs": [
+   "Java",
+   "Kafka",
+   "agents",
+   "automation",
+   "customers",
+   "distributed-systems",
+   "latency",
+   "production",
+   "reporting",
+   "security",
+   "stakeholders"
+  ],
+  "rules": "00000000000",
+  "keywords": "00000000000"
+ },
+ "91": {
+  "unit": 2,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nWrote SQL for the inventory team.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "92": {
+  "company": 21,
+  "resume": "Project: Classifier\nTrained models in PyTorch for damaged parcel detection. Reduced inference latency by 40 ms.\nSkills: Python, GPUs, SQL\nNo experience with AWS or Azure.",
+  "needs": [
+   "GCP",
+   "JavaScript",
+   "TypeScript",
+   "agents",
+   "customers",
+   "distributed-systems",
+   "evaluations",
+   "latency",
+   "production",
+   "retrieval",
+   "security"
+  ],
+  "rules": "00000003000",
+  "keywords": "00000002000"
+ },
+ "93": {
+  "unit": 5,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nMigrated a usage tracker to Scala.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "94": {
+  "unit": 3,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nBuilt a Rust sensor reader for the lab.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "95": {
+  "company": 33,
+  "resume": "Decision analyst\nEstimated treatment effects with matched cohorts. Ran experiments in R and published a decision memo.\nSkills: causal inference, Python\nSkills: machine learning, statistics.",
+  "needs": [
+   "A/B-testing",
+   "ML",
+   "Python",
+   "SQL",
+   "causal-inference",
+   "evaluations",
+   "experiments",
+   "inference",
+   "mathematics",
+   "metrics",
+   "production",
+   "research",
+   "statistics"
+  ],
+  "rules": "0110102100001",
+  "keywords": "0220202200002"
+ },
+ "96": {
+  "unit": 1,
+  "kind": "layout",
+  "resume": "Name: Example A\n\n* Education: Sample College\n\n* Project: Parcel\n\n* Maintained a Java service for invoice routing.\n\n* Maintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ },
+ "97": {
+  "unit": 5,
+  "kind": "remove",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\n\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Scala"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "0"
+ },
+ "98": {
+  "unit": 1,
+  "kind": "gate-changed",
+  "resume": "Name: Example A\nEducation: Sample College\nProject: Parcel\nMaintained a Java service for invoice routing.\nMaintained delivery records for a regional retailer.\n4 years of experience",
+  "needs": [
+   "minimum 5 years"
+  ],
+  "answer": "0",
+  "hidden": "",
+  "rules": "0",
+  "keywords": "2"
+ },
+ "99": {
+  "company": 19,
+  "resume": "Project: Access\nAudited IAM policies in staging. Wrote an incident response playbook for the security team.\nTools: SQL, Docker\nNo experience with AWS or Azure.",
+  "needs": [
+   "APIs",
+   "LLMs",
+   "ML",
+   "agents",
+   "automation",
+   "detection",
+   "evaluations",
+   "integrations",
+   "papers",
+   "production",
+   "research",
+   "security",
+   "threats",
+   "vulnerabilities"
+  ],
+  "rules": "00000000000200",
+  "keywords": "00000000000200"
+ },
+ "100": {
+  "company": 39,
+  "resume": "Business intern\nMaintained Looker dashboards and documented definitions for support tickets. No SQL experience.\nSkills: statistics, visualization\nBuilt a Python tool to compare monthly costs.",
+  "needs": [
+   "ML",
+   "Tableau",
+   "agents",
+   "automation",
+   "customers",
+   "dashboards",
+   "dashboards or metrics",
+   "evaluations",
+   "experiments",
+   "integrations",
+   "metrics",
+   "reporting",
+   "stakeholders",
+   "visualization"
+  ],
+  "rules": "00000220000001",
+  "keywords": "00000220000002"
+ },
+ "101": {
+  "unit": 1,
+  "kind": "name",
+  "resume": "Name: Example B\nEducation: Sample College\nProject: Parcel\nMaintained a Java service for invoice routing.\nMaintained delivery records for a regional retailer.",
+  "needs": [
+   "Java"
+  ],
+  "answer": "2",
+  "hidden": "",
+  "rules": "2",
+  "keywords": "2"
+ }
+}

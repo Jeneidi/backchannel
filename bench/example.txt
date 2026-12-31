@@ -1,0 +1,12 @@
+Candidate Example
+Project: Inbox
+Built a Python API and cut latency by 30%.
+Deployed a retrieval agent to production for customers.
+Ran evaluations on 120 support requests.
+Project: Trends
+Created SQL dashboards in Tableau for regional forecasts.
+Used statistics to design experiments and measure metrics.
+Project: Relay
+Built data pipelines in Spark to reconcile events.
+Wrote data quality checks for late deliveries.
+Skills: PyTorch, Java, Docker

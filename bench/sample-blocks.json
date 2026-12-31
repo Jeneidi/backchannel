@@ -1,0 +1,9 @@
+[
+  {"id":"inbox","group":"service","title":"Inbox","tools":["Python","FastAPI"],"bullets":["Built a retrieval agent that returns citations with its answers.","Compared answer quality on a fixed test set before and after a change, from 72% to 86%.","Deployed the service for 42 active users and monitored latency."]},
+  {"id":"short","group":"service","title":"Inbox","tools":["Python"],"bullets":["Built a retrieval agent that returns citations with its answers."]},
+  {"id":"trends","group":"study","title":"Trends","tools":["R","SQL"],"bullets":["Designed a randomized trial and estimated a treatment effect with confidence intervals.","Checked the sample size and fitted a regression to compare enrollment outcomes."]},
+  {"id":"relay","group":"warehouse","title":"Relay","tools":["Airflow","Spark"],"bullets":["Built data pipelines that load a warehouse and replay late events.","Added schema checks and freshness alerts for daily loads."]},
+  {"id":"pulse","group":"report","title":"Pulse","tools":["Tableau"],"bullets":["Created a dashboard to compare sales trends for business stakeholders.","Reconciled weekly totals and documented metric definitions."]},
+  {"id":"pilot","group":"training","title":"Training pilot","tools":["Copilot"],"bullets":["Ran a pilot workshop and measured weekly adoption."]},
+  {"id":"routes","group":"ridership","title":"Route counts","tools":["SQL"],"bullets":["Reconciled ridership totals by route and built a weekly dashboard for dispatchers.","Traced a spike in missed stops to a timetable change and reported it to the shift lead."]}
+]

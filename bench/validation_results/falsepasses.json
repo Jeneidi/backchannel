@@ -1,0 +1,298 @@
+{
+  "plain": {
+    "ai-programs": {
+      "negative": 301,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "data-science": {
+      "negative": 289,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "ai-engineering": {
+      "negative": 290,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "machine-learning": {
+      "negative": 290,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "data-analytics": {
+      "negative": 290,
+      "passes": 7,
+      "rate": [
+        0.02414,
+        0.0069,
+        0.04138
+      ]
+    },
+    "security": {
+      "negative": 293,
+      "passes": 1,
+      "rate": [
+        0.00341,
+        0.0,
+        0.01024
+      ]
+    },
+    "data-engineering": {
+      "negative": 290,
+      "passes": 2,
+      "rate": [
+        0.0069,
+        0.0,
+        0.01724
+      ]
+    },
+    "ai-research": {
+      "negative": 292,
+      "passes": 3,
+      "rate": [
+        0.01027,
+        0.0,
+        0.02397
+      ]
+    }
+  },
+  "tfidf": {
+    "ai-programs": {
+      "negative": 301,
+      "passes": 122,
+      "rate": [
+        0.40532,
+        0.34884,
+        0.45847
+      ]
+    },
+    "data-science": {
+      "negative": 289,
+      "passes": 7,
+      "rate": [
+        0.02422,
+        0.00692,
+        0.04152
+      ]
+    },
+    "ai-engineering": {
+      "negative": 290,
+      "passes": 3,
+      "rate": [
+        0.01034,
+        0.0,
+        0.02414
+      ]
+    },
+    "machine-learning": {
+      "negative": 290,
+      "passes": 3,
+      "rate": [
+        0.01034,
+        0.0,
+        0.02414
+      ]
+    },
+    "data-analytics": {
+      "negative": 290,
+      "passes": 11,
+      "rate": [
+        0.03793,
+        0.01724,
+        0.06207
+      ]
+    },
+    "security": {
+      "negative": 293,
+      "passes": 13,
+      "rate": [
+        0.04437,
+        0.02389,
+        0.06826
+      ]
+    },
+    "data-engineering": {
+      "negative": 290,
+      "passes": 4,
+      "rate": [
+        0.01379,
+        0.00345,
+        0.03103
+      ]
+    },
+    "ai-research": {
+      "negative": 292,
+      "passes": 9,
+      "rate": [
+        0.03082,
+        0.0137,
+        0.05137
+      ]
+    }
+  },
+  "local": {
+    "ai-programs": {
+      "negative": 301,
+      "passes": 4,
+      "rate": [
+        0.01329,
+        0.00332,
+        0.02658
+      ]
+    },
+    "data-science": {
+      "negative": 289,
+      "passes": 3,
+      "rate": [
+        0.01038,
+        0.0,
+        0.02422
+      ]
+    },
+    "ai-engineering": {
+      "negative": 290,
+      "passes": 4,
+      "rate": [
+        0.01379,
+        0.00345,
+        0.02759
+      ]
+    },
+    "machine-learning": {
+      "negative": 290,
+      "passes": 2,
+      "rate": [
+        0.0069,
+        0.0,
+        0.01724
+      ]
+    },
+    "data-analytics": {
+      "negative": 290,
+      "passes": 3,
+      "rate": [
+        0.01034,
+        0.0,
+        0.02414
+      ]
+    },
+    "security": {
+      "negative": 293,
+      "passes": 3,
+      "rate": [
+        0.01024,
+        0.0,
+        0.02389
+      ]
+    },
+    "data-engineering": {
+      "negative": 290,
+      "passes": 1,
+      "rate": [
+        0.00345,
+        0.0,
+        0.01034
+      ]
+    },
+    "ai-research": {
+      "negative": 292,
+      "passes": 7,
+      "rate": [
+        0.02397,
+        0.01027,
+        0.04452
+      ]
+    }
+  },
+  "selected": {
+    "ai-programs": {
+      "negative": 301,
+      "passes": 4,
+      "rate": [
+        0.01329,
+        0.00332,
+        0.02658
+      ]
+    },
+    "data-science": {
+      "negative": 289,
+      "passes": 4,
+      "rate": [
+        0.01384,
+        0.00346,
+        0.02768
+      ]
+    },
+    "ai-engineering": {
+      "negative": 290,
+      "passes": 6,
+      "rate": [
+        0.02069,
+        0.0069,
+        0.03793
+      ]
+    },
+    "machine-learning": {
+      "negative": 290,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "data-analytics": {
+      "negative": 290,
+      "passes": 3,
+      "rate": [
+        0.01034,
+        0.0,
+        0.02414
+      ]
+    },
+    "security": {
+      "negative": 293,
+      "passes": 0,
+      "rate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "data-engineering": {
+      "negative": 290,
+      "passes": 1,
+      "rate": [
+        0.00345,
+        0.0,
+        0.01034
+      ]
+    },
+    "ai-research": {
+      "negative": 292,
+      "passes": 10,
+      "rate": [
+        0.03425,
+        0.0137,
+        0.05479
+      ]
+    }
+  }
+}

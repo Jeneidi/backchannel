@@ -7,11 +7,13 @@ from __future__ import annotations
 
 import json
 import os
+from functools import cache
 import subprocess
 import tempfile
 import time
 from dataclasses import dataclass
 from typing import Callable, Protocol
+from .classify import MODELS
 
 
 @dataclass
@@ -33,18 +35,32 @@ class ModelError(Exception):
     pass
 
 
+@cache
+def supports_schema():
+    help_text = subprocess.run(["claude", "--help"], capture_output=True, text=True, timeout=15)
+    return "--json-schema" in help_text.stdout
+
+
 class ClaudeCLI:
     """Claude Code in print mode, as close to a bare model as a subscription login allows.
 
     Safe mode matters: without it your own hooks, plugins and CLAUDE.md leak into every prompt.
     """
 
-    def __init__(self, name: str = "claude-opus-5-6", timeout: int = 900, tries: int = 4):
+    def __init__(self, name: str = MODELS["review"], timeout: int = 900, tries: int = 4):
         self.name, self.timeout, self.tries = name, timeout, tries
 
-    def __call__(self, system: str, prompt: str) -> Reply:
-        cmd = ["claude", "-p", "--model", self.name, "--output-format", "json", "--tools", "", "--safe-mode",
+    def __call__(self, system: str, prompt: str, schema=None) -> Reply:
+        cmd = ["claude", "-p", "--setting-sources", "", "--model", self.name, "--output-format", "json", "--tools", "", "--safe-mode",
                "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--system-prompt", system]
+        if schema is not None:
+            from .models import BASE
+            cmd[-1] = BASE
+            prompt = system + "\n" + prompt
+            if supports_schema():
+                cmd.extend(["--json-schema", json.dumps(schema)])
+            else:
+                prompt = "Required JSON schema: " + json.dumps(schema) + "\n" + prompt
         error = ""
         for attempt in range(self.tries):
             start = time.time()
@@ -52,6 +68,8 @@ class ClaudeCLI:
                 with tempfile.TemporaryDirectory() as empty:
                     p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=self.timeout, cwd=empty)
                 d = json.loads(p.stdout[p.stdout.index("{"):])
+                if schema is not None and "structured_output" in d:
+                    d["result"] = json.dumps(d["structured_output"])
                 if d.get("is_error") or not d.get("result"):
                     raise ModelError(str(d.get("result") or d.get("subtype"))[:300])
                 u, mine = d["usage"], d["modelUsage"][self.name]
@@ -90,6 +108,6 @@ class Scripted:
     def __init__(self, fn: Callable[[str, str], str]):
         self.fn, self.calls = fn, 0
 
-    def __call__(self, system: str, prompt: str) -> Reply:
+    def __call__(self, system: str, prompt: str, schema=None) -> Reply:
         self.calls += 1
         return Reply(self.fn(system, prompt), len(prompt) // 4, 10, 0.001, 0.0)

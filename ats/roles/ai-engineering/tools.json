@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 54,
+      "required": 51,
+      "preferred": 3,
+      "lift": 1.164
+    },
+    "student": {
+      "companies": 44,
+      "required": 39,
+      "preferred": 5,
+      "lift": 0.995
+    }
+  },
+  {
+    "name": "TypeScript",
+    "experienced": {
+      "companies": 39,
+      "required": 35,
+      "preferred": 4,
+      "lift": 4.942
+    },
+    "student": {
+      "companies": 15,
+      "required": 13,
+      "preferred": 2,
+      "lift": 7.174
+    }
+  },
+  {
+    "name": "JavaScript",
+    "experienced": {
+      "companies": 24,
+      "required": 22,
+      "preferred": 2,
+      "lift": 6.723
+    },
+    "student": {
+      "companies": 14,
+      "required": 12,
+      "preferred": 2,
+      "lift": 3.523
+    }
+  },
+  {
+    "name": "LangChain",
+    "experienced": {
+      "companies": 9,
+      "required": 9,
+      "preferred": 0,
+      "lift": 3.81
+    },
+    "student": {
+      "companies": 4,
+      "required": 2,
+      "preferred": 2,
+      "lift": 4.932
+    }
+  },
+  {
+    "name": "FastAPI",
+    "experienced": {
+      "companies": 3,
+      "required": 2,
+      "preferred": 1,
+      "lift": 9.143
+    },
+    "student": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 4.932
+    }
+  },
+  {
+    "name": "MCP",
+    "experienced": {
+      "companies": 36,
+      "required": 31,
+      "preferred": 5,
+      "lift": 6.265
+    },
+    "student": {
+      "companies": 8,
+      "required": 7,
+      "preferred": 1,
+      "lift": 6.341
+    }
+  },
+  {
+    "name": "OpenAI",
+    "experienced": {
+      "companies": 19,
+      "required": 17,
+      "preferred": 2,
+      "lift": 5.079
+    },
+    "student": {
+      "companies": 4,
+      "required": 3,
+      "preferred": 1,
+      "lift": 4.932
+    }
+  },
+  {
+    "name": "Docker",
+    "experienced": {
+      "companies": 15,
+      "required": 10,
+      "preferred": 5,
+      "lift": 3.18
+    },
+    "student": {
+      "companies": 4,
+      "required": 2,
+      "preferred": 2,
+      "lift": 3.083
+    }
+  },
+  {
+    "name": "AWS",
+    "experienced": {
+      "companies": 29,
+      "required": 27,
+      "preferred": 2,
+      "lift": 1.306
+    },
+    "student": {
+      "companies": 13,
+      "required": 5,
+      "preferred": 8,
+      "lift": 1.606
+    }
+  },
+  {
+    "name": "PostgreSQL",
+    "experienced": {
+      "companies": 8,
+      "required": 8,
+      "preferred": 0,
+      "lift": 4.114
+    },
+    "student": {
+      "companies": 2,
+      "required": 1,
+      "preferred": 1,
+      "lift": 7.398
+    }
+  },
+  {
+    "name": "LangGraph",
+    "experienced": {
+      "companies": 12,
+      "required": 6,
+      "preferred": 6,
+      "lift": 5.403
+    },
+    "student": {
+      "companies": 5,
+      "required": 3,
+      "preferred": 2,
+      "lift": 29.593
+    }
+  }
+]

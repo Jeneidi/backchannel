@@ -1,0 +1,2414 @@
+[
+  {
+    "page": "1002",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose machine-learning over none",
+      "luna chose machine-learning over none",
+      "haiku chose machine-learning over none"
+    ]
+  },
+  {
+    "page": "1003",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1005",
+    "votes": [
+      "data-analytics",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1006",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose none over data-analytics"
+    ]
+  },
+  {
+    "page": "1007",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "haiku chose ai-research over ai-programs"
+    ]
+  },
+  {
+    "page": "1008",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "tfidf chose none over ai-engineering"
+    ]
+  },
+  {
+    "page": "1009",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "tfidf chose data-analytics over machine-learning"
+    ]
+  },
+  {
+    "page": "1010",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1013",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "haiku chose ai-engineering over ai-programs"
+    ]
+  },
+  {
+    "page": "1014",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1016",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "tfidf chose ai-programs over ai-research",
+      "Refused with fewer than two verified duties",
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1017",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1020",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose data-analytics over none",
+      "tfidf chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1023",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1024",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1026",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1027",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose ai-research over none",
+      "tfidf chose ai-research over none"
+    ]
+  },
+  {
+    "page": "1029",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose ai-research over data-science"
+    ]
+  },
+  {
+    "page": "1030",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties",
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1038",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1039",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose machine-learning over none",
+      "tfidf chose security over none"
+    ]
+  },
+  {
+    "page": "1041",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose none over ai-programs"
+    ]
+  },
+  {
+    "page": "1043",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1046",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1047",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose security over none",
+      "tfidf chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1050",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1051",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose ai-research over none",
+      "luna chose ai-research over none"
+    ]
+  },
+  {
+    "page": "1052",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose machine-learning over none",
+      "haiku chose data-science over none"
+    ]
+  },
+  {
+    "page": "1056",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose data-engineering over data-science"
+    ]
+  },
+  {
+    "page": "1057",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "haiku chose ai-engineering over ai-programs"
+    ]
+  },
+  {
+    "page": "1060",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1062",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose machine-learning over data-science"
+    ]
+  },
+  {
+    "page": "1063",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose ai-research over data-science"
+    ]
+  },
+  {
+    "page": "1064",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1065",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1066",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose machine-learning over none"
+    ]
+  },
+  {
+    "page": "1067",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose security over ai-programs",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1068",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1069",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1070",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1071",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1074",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose ai-research over data-science"
+    ]
+  },
+  {
+    "page": "1075",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose ai-research over none",
+      "haiku chose ai-research over none"
+    ]
+  },
+  {
+    "page": "1086",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose data-science over data-analytics"
+    ]
+  },
+  {
+    "page": "1087",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "tfidf chose data-science over data-engineering"
+    ]
+  },
+  {
+    "page": "1090",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1092",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1096",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1097",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1098",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1099",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose machine-learning over none",
+      "luna chose ai-research over none",
+      "haiku chose machine-learning over none",
+      "tfidf chose machine-learning over none"
+    ]
+  },
+  {
+    "page": "1100",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose data-analytics over data-science",
+      "haiku chose data-analytics over data-science",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1101",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose none over ai-programs"
+    ]
+  },
+  {
+    "page": "1104",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose none over data-analytics"
+    ]
+  },
+  {
+    "page": "1105",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose none over data-analytics"
+    ]
+  },
+  {
+    "page": "1112",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1113",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1114",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose none over data-science"
+    ]
+  },
+  {
+    "page": "1115",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "tfidf chose none over machine-learning"
+    ]
+  },
+  {
+    "page": "1116",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose machine-learning over data-science"
+    ]
+  },
+  {
+    "page": "1117",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1119",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose none over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1120",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose none over ai-programs",
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1124",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose ai-programs over data-analytics"
+    ]
+  },
+  {
+    "page": "1125",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose none over ai-programs"
+    ]
+  },
+  {
+    "page": "1126",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1127",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose none over security"
+    ]
+  },
+  {
+    "page": "1128",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "tfidf chose data-analytics over data-engineering"
+    ]
+  },
+  {
+    "page": "1129",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "luna chose none over ai-programs"
+    ]
+  },
+  {
+    "page": "1130",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties",
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1135",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "tfidf chose data-analytics over data-engineering"
+    ]
+  },
+  {
+    "page": "1137",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1144",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-science over none",
+      "luna chose data-science over none",
+      "tfidf chose data-science over none"
+    ]
+  },
+  {
+    "page": "1145",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1146",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1147",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "haiku chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1148",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "ours chose none over data-engineering",
+      "luna chose ai-programs over data-engineering",
+      "tfidf chose none over data-engineering",
+      "Refused with fewer than two verified duties",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1149",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over data-engineering",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1150",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose ai-engineering over none"
+    ]
+  },
+  {
+    "page": "1151",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "haiku chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1152",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "luna chose data-engineering over data-analytics",
+      "tfidf chose ai-programs over data-analytics",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1153",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "tfidf chose none over ai-programs"
+    ]
+  },
+  {
+    "page": "1154",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose data-engineering over data-analytics"
+    ]
+  },
+  {
+    "page": "1156",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1159",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose ai-research over data-science",
+      "tfidf chose ai-research over data-science"
+    ]
+  },
+  {
+    "page": "1160",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1161",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "ours chose machine-learning over ai-research",
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "tfidf chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties",
+      "Credited weak or off-role evidence for machine-learning"
+    ]
+  },
+  {
+    "page": "1163",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "ours chose machine-learning over ai-research",
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "tfidf chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties",
+      "Credited weak or off-role evidence for machine-learning"
+    ]
+  },
+  {
+    "page": "1165",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1167",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "tfidf chose none over ai-research",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1168",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "tfidf chose none over ai-engineering"
+    ]
+  },
+  {
+    "page": "1169",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose ai-programs over data-science"
+    ]
+  },
+  {
+    "page": "1170",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1171",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1172",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "ours chose data-science over ai-research",
+      "tfidf chose data-science over ai-research",
+      "Refused with fewer than two verified duties",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1173",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1174",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-science over none",
+      "luna chose data-science over none",
+      "haiku chose data-analytics over none",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1175",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-science over none",
+      "haiku chose data-analytics over none",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1176",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1177",
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1178",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-science over none",
+      "luna chose data-science over none",
+      "haiku chose data-analytics over none",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1180",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1183",
+    "votes": [
+      "none",
+      "security"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1185",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1190",
+    "votes": [
+      "none",
+      "data-analytics"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1191",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1193",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose machine-learning over security"
+    ]
+  },
+  {
+    "page": "1194",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "ours chose data-science over machine-learning",
+      "tfidf chose data-engineering over machine-learning",
+      "Refused with fewer than two verified duties",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1195",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose none over security"
+    ]
+  },
+  {
+    "page": "1196",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "tfidf chose none over machine-learning"
+    ]
+  },
+  {
+    "page": "1197",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1199",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Other project ranked higher"
+    ]
+  },
+  {
+    "page": "1200",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1201",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1204",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose none over security"
+    ]
+  },
+  {
+    "page": "1208",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1209",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1210",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1211",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "Refused outside leading roles or short of duties"
+    ]
+  },
+  {
+    "page": "1212",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose none over security",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1213",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1214",
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1215",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "Refused outside leading roles or short of duties"
+    ]
+  },
+  {
+    "page": "1224",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1225",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose data-analytics over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1227",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose data-analytics over data-science",
+      "tfidf chose machine-learning over data-science"
+    ]
+  },
+  {
+    "page": "1230",
+    "votes": [
+      "none",
+      "ai-programs"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1231",
+    "votes": [
+      "none",
+      "security"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1232",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "luna chose data-engineering over data-analytics"
+    ]
+  },
+  {
+    "page": "1233",
+    "votes": [
+      "none",
+      "data-analytics"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1234",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "ours chose data-science over data-analytics",
+      "tfidf chose machine-learning over data-analytics",
+      "Refused outside leading roles or short of duties",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1236",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1239",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "ours chose none over data-analytics",
+      "luna chose data-engineering over data-analytics",
+      "tfidf chose none over data-analytics",
+      "Refused outside leading roles or short of duties"
+    ]
+  },
+  {
+    "page": "1240",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-analytics over none"
+    ]
+  },
+  {
+    "page": "1241",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1242",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose machine-learning over none",
+      "haiku chose data-science over none"
+    ]
+  },
+  {
+    "page": "1243",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "tfidf chose data-analytics over data-engineering"
+    ]
+  },
+  {
+    "page": "1246",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose ai-research over none",
+      "haiku chose ai-research over none"
+    ]
+  },
+  {
+    "page": "1247",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "tfidf chose none over ai-engineering"
+    ]
+  },
+  {
+    "page": "1248",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1250",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "ours chose data-science over ai-research",
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1252",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science",
+      "tfidf chose machine-learning over data-science"
+    ]
+  },
+  {
+    "page": "1255",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "ours chose data-science over none",
+      "luna chose data-science over none",
+      "haiku chose data-analytics over none",
+      "Credited weak or off-role evidence for data-science"
+    ]
+  },
+  {
+    "page": "1256",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "haiku chose ai-engineering over ai-programs"
+    ]
+  },
+  {
+    "page": "1259",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1261",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "tfidf chose none over ai-engineering"
+    ]
+  },
+  {
+    "page": "1262",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "luna chose ai-research over data-science",
+      "haiku chose none over data-science",
+      "tfidf chose none over data-science"
+    ]
+  },
+  {
+    "page": "1264",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose data-science over data-analytics"
+    ]
+  },
+  {
+    "page": "1266",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "haiku chose ai-engineering over ai-programs"
+    ]
+  },
+  {
+    "page": "1267",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "haiku chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1268",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "haiku chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1271",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "tfidf chose ai-engineering over ai-research"
+    ]
+  },
+  {
+    "page": "1272",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose ai-programs over none",
+      "tfidf chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1277",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "tfidf chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1283",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose ai-engineering over none",
+      "tfidf chose ai-engineering over none"
+    ]
+  },
+  {
+    "page": "1284",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1285",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "haiku chose machine-learning over ai-research",
+      "tfidf chose none over ai-research",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1287",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "haiku chose data-analytics over data-science"
+    ]
+  },
+  {
+    "page": "1288",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose ai-engineering over security",
+      "No verified project with intended title"
+    ]
+  },
+  {
+    "page": "1289",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1290",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose data-engineering over none"
+    ]
+  },
+  {
+    "page": "1291",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose data-science over data-analytics"
+    ]
+  },
+  {
+    "page": "1292",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1293",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "tfidf chose none over security"
+    ]
+  },
+  {
+    "page": "1295",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "luna chose ai-programs over ai-engineering",
+      "tfidf chose ai-programs over ai-engineering"
+    ]
+  },
+  {
+    "page": "1296",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "tfidf chose none over data-analytics"
+    ]
+  },
+  {
+    "page": "1301",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose security over none"
+    ]
+  },
+  {
+    "page": "1302",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose security over none",
+      "tfidf chose security over none"
+    ]
+  },
+  {
+    "page": "1303",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "luna chose data-engineering over none"
+    ]
+  },
+  {
+    "page": "1304",
+    "votes": [
+      "none",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "page": "1309",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose ai-programs over none"
+    ]
+  },
+  {
+    "page": "1313",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1314",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "luna chose machine-learning over ai-research",
+      "haiku chose machine-learning over ai-research",
+      "tfidf chose machine-learning over ai-research",
+      "Refused with fewer than two verified duties"
+    ]
+  },
+  {
+    "page": "1317",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "tfidf chose data-engineering over none"
+    ]
+  },
+  {
+    "job": 0,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "Post read as none instead of data-science"
+    ]
+  },
+  {
+    "job": 1,
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 3,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research"
+    ]
+  },
+  {
+    "job": 5,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 6,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, same set, different order",
+      "Reader 2 preferred plain, same set, different order"
+    ]
+  },
+  {
+    "job": 7,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 2 preferred tfidf, different project set"
+    ]
+  },
+  {
+    "job": 9,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research",
+      "Reader 2 preferred plain, same set, different order"
+    ]
+  },
+  {
+    "job": 10,
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Post read as none instead of security",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 11,
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 12,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 14,
+    "votes": [
+      "ai-programs",
+      "data-analytics"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 15,
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 16,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Empty direct proposal prevented comparison",
+      "Reader 1 preferred tfidf, different project set",
+      "Reader 2 preferred tfidf, different project set"
+    ]
+  },
+  {
+    "job": 18,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 19,
+    "votes": [
+      "none",
+      "machine-learning"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 21,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 23,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 24,
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "issues": [
+      "Post read as None instead of data-engineering",
+      "Missing lineup after post validation failed",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 26,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 30,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 31,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research"
+    ]
+  },
+  {
+    "job": 32,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "Post read as none instead of data-analytics",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 33,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 35,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 36,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Post read as None instead of ai-engineering",
+      "Missing lineup after post validation failed",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 38,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 39,
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 40,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 42,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 44,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 45,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 46,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research"
+    ]
+  },
+  {
+    "job": 47,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 50,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 52,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, same set, different order",
+      "Reader 2 preferred plain, same set, different order"
+    ]
+  },
+  {
+    "job": 54,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 55,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing",
+      "Missing lineup after post validation failed",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 56,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research"
+    ]
+  },
+  {
+    "job": 57,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "job": 59,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "issues": [
+      "Post read as machine-learning instead of ai-research"
+    ]
+  },
+  {
+    "job": 60,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "Post read as none instead of data-analytics",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 62,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 64,
+    "votes": [
+      "security",
+      "security"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, same set, different order",
+      "Reader 2 preferred plain, same set, different order"
+    ]
+  },
+  {
+    "job": 65,
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "job": 66,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "issues": [
+      "Post read as none instead of data-analytics"
+    ]
+  },
+  {
+    "job": 67,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "issues": [
+      "Readers disagree or a reader is missing"
+    ]
+  },
+  {
+    "job": 69,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 70,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 71,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "issues": [
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  },
+  {
+    "job": 73,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "issues": [
+      "Post read as none instead of data-science",
+      "Reader 1 preferred plain, different project set",
+      "Reader 2 preferred plain, different project set"
+    ]
+  }
+]

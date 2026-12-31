@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "0",
+    "employer": 0,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 5,
+    "needs": 11,
+    "eligibility": [],
+    "dropped": 2
+  },
+  {
+    "id": "1",
+    "employer": 1,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 5,
+    "needs": 9,
+    "eligibility": [],
+    "dropped": 3
+  },
+  {
+    "id": "2",
+    "employer": 2,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "experienced",
+    "names": "ai-programs",
+    "duties": 4,
+    "needs": 10,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "3",
+    "employer": 3,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 100,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 6,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "4",
+    "employer": 4,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 6,
+    "needs": 19,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "5",
+    "employer": 5,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 7,
+    "needs": 7,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "6",
+    "employer": 6,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 100,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "machine-learning",
+    "duties": 4,
+    "needs": 9,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "7",
+    "employer": 7,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 100,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 5,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "8",
+    "employer": 8,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 100,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "machine-learning",
+    "duties": 8,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "9",
+    "employer": 9,
+    "student": true,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 100,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 11,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "10",
+    "employer": 10,
+    "student": true,
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-research",
+    "shares": {
+      "ai-research": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "machine-learning",
+    "duties": 3,
+    "needs": 14,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "11",
+    "employer": 11,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "none",
+    "duties": 8,
+    "needs": 21,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "12",
+    "employer": 12,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 13,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "13",
+    "employer": 13,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 17,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "14",
+    "employer": 14,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 7,
+    "needs": 13,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "15",
+    "employer": 15,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-research",
+    "duties": 6,
+    "needs": 9,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "16",
+    "employer": 16,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "none",
+    "duties": 3,
+    "needs": 9,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "17",
+    "employer": 17,
+    "student": true,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "machine-learning",
+    "shares": {
+      "machine-learning": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "machine-learning",
+    "duties": 6,
+    "needs": 14,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "18",
+    "employer": 18,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 3,
+    "needs": 5,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "19",
+    "employer": 19,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 100,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 16,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "20",
+    "employer": 20,
+    "student": true,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 55,
+      "data-science": 0,
+      "ai-engineering": 5,
+      "machine-learning": 0,
+      "data-analytics": 30,
+      "security": 0,
+      "data-engineering": 5,
+      "ai-research": 0,
+      "none": 5
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 8,
+    "needs": 18,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "21",
+    "employer": 21,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 85,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 15,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 2,
+    "needs": 8,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "22",
+    "employer": 22,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 90,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 5,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 5,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 5,
+    "needs": 18,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "23",
+    "employer": 23,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "none",
+    "shares": {
+      "none": 70,
+      "ai-programs": 0,
+      "data-science": 0,
+      "ai-engineering": 15,
+      "machine-learning": 15,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 5,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "24",
+    "employer": 24,
+    "student": true,
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "machine-learning",
+    "shares": {
+      "machine-learning": 75,
+      "ai-programs": 0,
+      "data-science": 10,
+      "ai-engineering": 15,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "machine-learning",
+    "duties": 3,
+    "needs": 11,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "25",
+    "employer": 25,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 70,
+      "ai-programs": 5,
+      "data-science": 0,
+      "machine-learning": 5,
+      "data-analytics": 5,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 15
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 7,
+    "needs": 12,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "26",
+    "employer": 26,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 85,
+      "ai-programs": 5,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 10
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 25,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "27",
+    "employer": 27,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 75,
+      "ai-programs": 0,
+      "data-science": 20,
+      "ai-engineering": 0,
+      "machine-learning": 5,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 4,
+    "needs": 11,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "28",
+    "employer": 28,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 50,
+      "ai-programs": 20,
+      "data-science": 0,
+      "ai-engineering": 25,
+      "machine-learning": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 5
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 8,
+    "needs": 10,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "29",
+    "employer": 29,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 90,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 10,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 7,
+    "needs": 21,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "30",
+    "employer": 30,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 40,
+      "ai-programs": 0,
+      "data-science": 5,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "security": 0,
+      "data-engineering": 35,
+      "ai-research": 0,
+      "none": 20
+    },
+    "level": "student",
+    "names": "data-engineering",
+    "duties": 8,
+    "needs": 8,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "31",
+    "employer": 31,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 65,
+      "ai-programs": 0,
+      "ai-engineering": 5,
+      "machine-learning": 10,
+      "data-analytics": 20,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 8,
+    "needs": 16,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "32",
+    "employer": 32,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 55,
+      "ai-programs": 0,
+      "data-science": 35,
+      "ai-engineering": 0,
+      "machine-learning": 10,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 5,
+    "needs": 11,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "33",
+    "employer": 33,
+    "student": true,
+    "votes": [
+      "security",
+      "security"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "security",
+    "shares": {
+      "security": 90,
+      "ai-programs": 5,
+      "data-science": 0,
+      "ai-engineering": 5,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "security",
+    "duties": 8,
+    "needs": 13,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "34",
+    "employer": 34,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 85,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 10,
+      "data-analytics": 5,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 8,
+    "needs": 19,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "35",
+    "employer": 35,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 90,
+      "ai-programs": 0,
+      "data-science": 0,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 10,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 21,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "36",
+    "employer": 36,
+    "student": true,
+    "votes": [
+      "data-engineering",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-engineering",
+    "shares": {
+      "data-engineering": 65,
+      "ai-programs": 0,
+      "data-science": 15,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "data-analytics": 10,
+      "security": 0,
+      "ai-research": 0,
+      "none": 10
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 3,
+    "needs": 9,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "37",
+    "employer": 37,
+    "student": true,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 45,
+      "data-science": 0,
+      "ai-engineering": 35,
+      "machine-learning": 0,
+      "data-analytics": 15,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 5
+    },
+    "level": "student",
+    "names": "ai-programs",
+    "duties": 8,
+    "needs": 8,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "38",
+    "employer": 38,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 75,
+      "ai-programs": 0,
+      "ai-engineering": 0,
+      "machine-learning": 5,
+      "data-analytics": 10,
+      "security": 0,
+      "data-engineering": 10,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 3,
+    "needs": 3,
+    "eligibility": [],
+    "dropped": 12
+  },
+  {
+    "id": "39",
+    "employer": 39,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 30,
+      "ai-programs": 10,
+      "data-science": 10,
+      "ai-engineering": 15,
+      "machine-learning": 5,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 30
+    },
+    "level": "student",
+    "names": "security",
+    "duties": 8,
+    "needs": 14,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "40",
+    "employer": 40,
+    "student": true,
+    "votes": [
+      "none",
+      "none"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 40,
+      "data-science": 2,
+      "ai-engineering": 15,
+      "machine-learning": 0,
+      "data-analytics": 8,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 35
+    },
+    "level": "student",
+    "names": "ai-programs",
+    "duties": 4,
+    "needs": 13,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "41",
+    "employer": 41,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 77,
+      "ai-programs": 2,
+      "data-science": 2,
+      "machine-learning": 16,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 2,
+      "ai-research": 1,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 17,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "42",
+    "employer": 42,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 55,
+      "ai-programs": 0,
+      "ai-engineering": 10,
+      "machine-learning": 20,
+      "data-analytics": 5,
+      "security": 0,
+      "data-engineering": 10,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 6,
+    "needs": 16,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "43",
+    "employer": 43,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 96,
+      "ai-programs": 0,
+      "data-science": 2,
+      "ai-engineering": 0,
+      "machine-learning": 0,
+      "security": 0,
+      "data-engineering": 2,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-analytics",
+    "duties": 8,
+    "needs": 16,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "44",
+    "employer": 44,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 96,
+      "ai-programs": 1,
+      "data-science": 0,
+      "machine-learning": 2,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 1
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 24,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "45",
+    "employer": 45,
+    "student": true,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 85,
+      "data-science": 0,
+      "ai-engineering": 10,
+      "machine-learning": 0,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 5
+    },
+    "level": "student",
+    "names": "ai-programs",
+    "duties": 8,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "46",
+    "employer": 46,
+    "student": true,
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-programs",
+    "shares": {
+      "ai-programs": 50,
+      "data-science": 3,
+      "ai-engineering": 37,
+      "machine-learning": 3,
+      "data-analytics": 4,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 1,
+      "none": 2
+    },
+    "level": "student",
+    "names": "ai-programs",
+    "duties": 8,
+    "needs": 21,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "47",
+    "employer": 47,
+    "student": true,
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-analytics",
+    "shares": {
+      "data-analytics": 45,
+      "ai-programs": 0,
+      "data-science": 25,
+      "ai-engineering": 25,
+      "machine-learning": 2,
+      "security": 0,
+      "data-engineering": 3,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 7,
+    "needs": 17,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "48",
+    "employer": 48,
+    "student": true,
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "data-science",
+    "shares": {
+      "data-science": 82,
+      "ai-programs": 0,
+      "ai-engineering": 2,
+      "machine-learning": 10,
+      "data-analytics": 6,
+      "security": 0,
+      "data-engineering": 0,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "data-science",
+    "duties": 8,
+    "needs": 20,
+    "eligibility": [],
+    "dropped": 0
+  },
+  {
+    "id": "49",
+    "employer": 49,
+    "student": true,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "levels": [
+      "student",
+      "student"
+    ],
+    "ours": "ai-engineering",
+    "shares": {
+      "ai-engineering": 89,
+      "ai-programs": 0,
+      "data-science": 1,
+      "machine-learning": 8,
+      "data-analytics": 0,
+      "security": 0,
+      "data-engineering": 2,
+      "ai-research": 0,
+      "none": 0
+    },
+    "level": "student",
+    "names": "ai-engineering",
+    "duties": 8,
+    "needs": 15,
+    "eligibility": [],
+    "dropped": 0
+  }
+]

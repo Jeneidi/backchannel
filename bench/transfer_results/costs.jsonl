@@ -1,0 +1,5 @@
+{"name": "dev", "model": "gpt-6-luna", "cost": 0.0026779, "input": 26629, "cached": 0, "out": 30}
+{"name": "luna", "model": "gpt-6-luna", "cost": 0.00109992, "input": 5853, "cached": 26112, "out": 507}
+{"name": "astra", "model": "gpt-6.3-astra", "cost": 0.254224, "input": 28286, "cached": 3840, "out": 660}
+{"name": "opus", "model": "claude-opus-5-6", "cost": 0.155608, "input": 2, "out": 2908, "cached": 0, "write": 12180}
+{"name": "lunarepair", "model": "gpt-6-luna", "cost": 0.0031705, "input": 27870, "cached": 0, "out": 767}

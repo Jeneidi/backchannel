@@ -19,7 +19,11 @@ test = ["pytest"]
 backchannel = "backchannel.cli:main"
 
 [tool.setuptools]
-packages = ["backchannel"]
+packages = ["backchannel", "ats"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+backchannel = ["profiles.json"]
+ats = ["*.md", "_shared/*", "roles/*/*.*", "roles/*/check/*", "stages/*/*", "_template-role/*.*", "_template-role/check/*"]

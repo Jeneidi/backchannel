@@ -1,0 +1,10 @@
+{
+  "split": "development",
+  "threshold": 6.377,
+  "people": 12,
+  "first": 11,
+  "lead": 12,
+  "negative": 123,
+  "false_pass": 4,
+  "missed": 3
+}

@@ -1,0 +1,638 @@
+{
+  "page4000": [
+    "Readers split between machine-learning and data-science."
+  ],
+  "page4002": [
+    "names chose data-science outside the reader labels.",
+    "tfidf chose none outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4004": [
+    "previous chose ai-research outside the reader labels.",
+    "ai-research passed on 5 duties with 40 points."
+  ],
+  "page4005": [
+    "Readers split between data-science and security.",
+    "ours chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4006": [
+    "previous chose machine-learning outside the reader labels.",
+    "ai-programs passed on 3 duties with 30 points."
+  ],
+  "page4008": [
+    "names chose security outside the reader labels."
+  ],
+  "page4010": [
+    "Readers split between data-analytics and machine-learning.",
+    "ours chose ai-research outside the reader labels.",
+    "tfidf chose none outside the reader labels."
+  ],
+  "page4011": [
+    "names chose data-analytics outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4012": [
+    "Readers split between machine-learning and data-science."
+  ],
+  "page4013": [
+    "tfidf chose data-science outside the reader labels."
+  ],
+  "page4014": [
+    "ours chose machine-learning outside the reader labels.",
+    "names chose data-engineering outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose data-engineering outside the reader labels.",
+    "machine-learning passed on 3 duties with 40 points.",
+    "Refused data-science, outside lead at 0 points."
+  ],
+  "page4016": [
+    "previous chose data-analytics outside the reader labels."
+  ],
+  "page4017": [
+    "Readers split between security and ai-programs.",
+    "names chose data-science outside the reader labels.",
+    "tfidf chose data-science outside the reader labels.",
+    "previous chose data-science outside the reader labels."
+  ],
+  "page4018": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 25 points."
+  ],
+  "page4020": [
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4021": [
+    "tfidf chose ai-engineering outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4024": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 45 points.",
+    "Refused data-science, outside lead at 20 points."
+  ],
+  "page4026": [
+    "ours chose data-analytics outside the reader labels.",
+    "names chose data-engineering outside the reader labels.",
+    "tfidf chose data-engineering outside the reader labels.",
+    "previous chose ai-programs outside the reader labels.",
+    "data-analytics passed on 2 duties with 30 points.",
+    "data-engineering passed on 4 duties with 25 points.",
+    "Refused data-science, outside lead at 15 points."
+  ],
+  "page4027": [
+    "tfidf chose ai-programs outside the reader labels."
+  ],
+  "page4028": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose none outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "Refused data-science, outside lead at 0 points."
+  ],
+  "page4029": [
+    "Readers split between machine-learning and data-science.",
+    "names chose data-analytics outside the reader labels."
+  ],
+  "page4030": [
+    "previous chose data-science outside the reader labels.",
+    "data-science passed on 6 duties with 50 points."
+  ],
+  "page4032": [
+    "names chose data-science outside the reader labels.",
+    "previous chose data-analytics outside the reader labels."
+  ],
+  "page4033": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4034": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4035": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 45 points."
+  ],
+  "page4036": [
+    "Readers split between security and ai-programs.",
+    "names chose ai-engineering outside the reader labels."
+  ],
+  "page4037": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "machine-learning passed on 2 duties with 25 points."
+  ],
+  "page4038": [
+    "names chose security outside the reader labels."
+  ],
+  "page4041": [
+    "ours chose data-analytics outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "data-analytics passed on 2 duties with 40 points.",
+    "Refused data-science, outside lead at 30 points."
+  ],
+  "page4042": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 30 points."
+  ],
+  "page4044": [
+    "ours chose none outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4046": [
+    "tfidf chose data-engineering outside the reader labels.",
+    "previous chose data-engineering outside the reader labels."
+  ],
+  "page4047": [
+    "Readers split between data-analytics and data-science.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4050": [
+    "Readers split between ai-programs and data-science.",
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4051": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4053": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "Refused security, only 0 duties."
+  ],
+  "page4054": [
+    "ours chose data-science outside the reader labels.",
+    "names chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "data-science passed on 4 duties with 30 points.",
+    "machine-learning passed on 2 duties with 25 points.",
+    "Refused ai-research, only 1 duties."
+  ],
+  "page4055": [
+    "tfidf chose data-science outside the reader labels."
+  ],
+  "page4056": [
+    "previous chose data-analytics outside the reader labels."
+  ],
+  "page4057": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4059": [
+    "tfidf chose security outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4060": [
+    "tfidf chose security outside the reader labels."
+  ],
+  "page4061": [
+    "names chose ai-engineering outside the reader labels.",
+    "tfidf chose ai-engineering outside the reader labels.",
+    "ai-engineering passed on 4 duties with 30 points."
+  ],
+  "page4062": [
+    "Readers split between machine-learning and ai-research."
+  ],
+  "page4063": [
+    "tfidf chose ai-programs outside the reader labels."
+  ],
+  "page4065": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4066": [
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4068": [
+    "Readers split between machine-learning and data-analytics."
+  ],
+  "page4071": [
+    "Readers split between data-science and data-analytics."
+  ],
+  "page4072": [
+    "Readers split between data-science and data-analytics.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4073": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4074": [
+    "names chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4082": [
+    "data-science passed on 2 duties with 40 points."
+  ],
+  "page4083": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4085": [
+    "Readers split between security and data-science.",
+    "ours chose none outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4086": [
+    "ours chose none outside the reader labels.",
+    "Refused machine-learning, outside lead at 25 points."
+  ],
+  "page4087": [
+    "security passed on 2 duties with 35 points."
+  ],
+  "page4088": [
+    "Readers split between security and data-analytics.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose ai-research outside the reader labels."
+  ],
+  "page4090": [
+    "previous chose ai-programs outside the reader labels."
+  ],
+  "page4091": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "Refused data-analytics, only 1 duties."
+  ],
+  "page4093": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 60 points.",
+    "Refused data-science, outside lead at 15 points."
+  ],
+  "page4095": [
+    "Readers split between ai-engineering and data-engineering."
+  ],
+  "page4097": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 45 points."
+  ],
+  "page4098": [
+    "ours chose none outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "Refused data-analytics, outside lead at 20 points."
+  ],
+  "page4099": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4100": [
+    "ours chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 40 points.",
+    "Refused data-engineering, only 1 duties."
+  ],
+  "page4102": [
+    "ours chose none outside the reader labels.",
+    "tfidf chose ai-research outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "Refused data-analytics, only 0 duties."
+  ],
+  "page4103": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4105": [
+    "Readers split between data-engineering and data-science.",
+    "ours chose none outside the reader labels.",
+    "names chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4106": [
+    "ours chose data-analytics outside the reader labels.",
+    "names chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "data-analytics passed on 4 duties with 30 points."
+  ],
+  "page4107": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4108": [
+    "ours chose machine-learning outside the reader labels.",
+    "names chose data-analytics outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose machine-learning outside the reader labels.",
+    "data-analytics passed on 3 duties with 40 points.",
+    "Refused data-science, only 1 duties."
+  ],
+  "page4109": [
+    "names chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4110": [
+    "Readers split between security and data-engineering."
+  ],
+  "page4112": [
+    "previous chose machine-learning outside the reader labels."
+  ],
+  "page4114": [
+    "Readers split between machine-learning and data-analytics.",
+    "ours chose none outside the reader labels."
+  ],
+  "page4115": [
+    "names chose machine-learning outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "Refused ai-programs, only 1 duties."
+  ],
+  "page4116": [
+    "machine-learning passed on 2 duties with 25 points."
+  ],
+  "page4118": [
+    "Readers split between security and data-engineering."
+  ],
+  "page4121": [
+    "Readers split between data-engineering and machine-learning."
+  ],
+  "page4122": [
+    "tfidf chose ai-engineering outside the reader labels."
+  ],
+  "page4123": [
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose data-science outside the reader labels."
+  ],
+  "page4125": [
+    "tfidf chose ai-engineering outside the reader labels."
+  ],
+  "page4127": [
+    "Readers split between data-analytics and ai-programs.",
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4129": [
+    "Readers split between machine-learning and ai-programs."
+  ],
+  "page4132": [
+    "ours chose none outside the reader labels."
+  ],
+  "page4133": [
+    "names chose data-engineering outside the reader labels.",
+    "tfidf chose data-engineering outside the reader labels.",
+    "data-engineering passed on 2 duties with 25 points.",
+    "ai-research passed on 2 duties with 25 points."
+  ],
+  "page4134": [
+    "Readers split between data-analytics and ai-programs.",
+    "names chose data-engineering outside the reader labels.",
+    "previous chose data-engineering outside the reader labels."
+  ],
+  "page4135": [
+    "previous chose ai-programs outside the reader labels."
+  ],
+  "page4136": [
+    "tfidf chose data-engineering outside the reader labels."
+  ],
+  "page4137": [
+    "ours chose ai-programs outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "ai-programs passed on 7 duties with 25 points.",
+    "data-science passed on 3 duties with 20 points."
+  ],
+  "page4138": [
+    "names chose data-engineering outside the reader labels.",
+    "tfidf chose data-engineering outside the reader labels.",
+    "previous chose data-engineering outside the reader labels.",
+    "ai-programs passed on 3 duties with 30 points."
+  ],
+  "page4140": [
+    "tfidf chose ai-engineering outside the reader labels."
+  ],
+  "page4141": [
+    "ai-research passed on 4 duties with 25 points."
+  ],
+  "page4142": [
+    "Readers split between data-science and security."
+  ],
+  "page4144": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4145": [
+    "Readers split between data-analytics and data-science.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "previous chose ai-programs outside the reader labels."
+  ],
+  "page4146": [
+    "ours chose ai-research outside the reader labels.",
+    "ai-research passed on 2 duties with 25 points.",
+    "Refused machine-learning, outside lead at 10 points."
+  ],
+  "page4149": [
+    "ours chose ai-programs outside the reader labels.",
+    "tfidf chose machine-learning outside the reader labels.",
+    "ai-programs passed on 3 duties with 40 points.",
+    "Refused data-science, outside lead at 30 points."
+  ],
+  "page4150": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4151": [
+    "tfidf chose ai-engineering outside the reader labels.",
+    "previous chose ai-engineering outside the reader labels."
+  ],
+  "page4153": [
+    "Readers split between data-engineering and machine-learning.",
+    "ours chose none outside the reader labels."
+  ],
+  "page4154": [
+    "names chose ai-engineering outside the reader labels.",
+    "tfidf chose ai-engineering outside the reader labels.",
+    "previous chose ai-engineering outside the reader labels."
+  ],
+  "page4155": [
+    "tfidf chose machine-learning outside the reader labels."
+  ],
+  "page4157": [
+    "names chose data-engineering outside the reader labels.",
+    "tfidf chose data-analytics outside the reader labels.",
+    "previous chose data-engineering outside the reader labels.",
+    "data-analytics passed on 4 duties with 20 points.",
+    "data-engineering passed on 5 duties with 25 points."
+  ],
+  "page4159": [
+    "previous chose machine-learning outside the reader labels.",
+    "machine-learning passed on 3 duties with 25 points."
+  ],
+  "post0": [
+    "Preferred direct. Strong vision and predictive modeling plus agent development.",
+    "Preferred direct. Vision, ML, agent and language breadth"
+  ],
+  "post3": [
+    "Dropped 1 unsupported citations."
+  ],
+  "post4": [
+    "Preferred direct. Dashboard, pricing, demand analysis and predictive modeling"
+  ],
+  "post5": [
+    "Readers split on ai-research / ai-engineering."
+  ],
+  "post6": [
+    "Preferred direct. Balances model evaluation, validation, automation, and database engineering.",
+    "Preferred direct. Broader engineering, validation and tested ML evidence"
+  ],
+  "post7": [
+    "Preferred direct. Combines comparative experiments, literature synthesis, and deployed monitoring.",
+    "Preferred direct. Neural experiments plus deployed monitoring, no filler"
+  ],
+  "post10": [
+    "Dropped 2 unsupported citations."
+  ],
+  "post11": [
+    "Read data-science for data-analytics.",
+    "Dropped 1 unsupported citations."
+  ],
+  "post12": [
+    "Read ai-engineering for ai-programs.",
+    "Preferred direct. Leads with measurable user value before rigorous AI evaluation."
+  ],
+  "post14": [
+    "Dropped 1 unsupported citations."
+  ],
+  "post16": [
+    "Read machine-learning for data-science."
+  ],
+  "post17": [
+    "Read None for ai-engineering.",
+    "ours missing or invalid proposal.",
+    "Preferred tfidf. Combines reliable data integration with validated predictive models.",
+    "Preferred tfidf. Combines shipped data service with modeling breadth"
+  ],
+  "post20": [
+    "Readers split on none / ai-engineering."
+  ],
+  "post21": [
+    "Read none for machine-learning."
+  ],
+  "post23": [
+    "Readers split on ai-research / machine-learning."
+  ],
+  "post25": [
+    "Dropped 7 unsupported citations.",
+    "Preferred direct. Leads with client-facing insight, then modeling and delivery breadth"
+  ],
+  "post26": [
+    "Dropped 9 unsupported citations."
+  ],
+  "post27": [
+    "Dropped 9 unsupported citations."
+  ],
+  "post28": [
+    "Dropped 10 unsupported citations.",
+    "Preferred direct. Operational dashboards lead, complemented by forecasting and predictive analytics.",
+    "Preferred direct. Dashboards first, plus forecasting and predictive modeling depth"
+  ],
+  "post29": [
+    "Dropped 10 unsupported citations.",
+    "Preferred direct. Combines remediation, security exercises, access detection, and alert engineering.",
+    "Preferred direct. Three measurable security projects plus alerting pipeline"
+  ],
+  "post30": [
+    "Dropped 1 unsupported citations."
+  ],
+  "post31": [
+    "Dropped 1 unsupported citations."
+  ],
+  "post32": [
+    "Preferred direct. Human-reviewed predictions, validated models, and text processing demonstrate breadth."
+  ],
+  "post36": [
+    "Read machine-learning for ai-engineering.",
+    "Dropped 1 unsupported citations.",
+    "Preferred direct. Covers LLM, classification, embeddings; fewer weak results"
+  ],
+  "post37": [
+    "Dropped 1 unsupported citations."
+  ],
+  "post38": [
+    "Preferred direct. Reliable ingestion, schema validation, warehouse optimization, and downstream analytics.",
+    "Preferred direct. Core pipelines first; avoids the abandoned scraper"
+  ],
+  "post39": [
+    "Dropped 2 unsupported citations."
+  ],
+  "post42": [
+    "Read ai-engineering for ai-programs.",
+    "Preferred direct. Retrieval assistant first; stronger model behavior evidence"
+  ],
+  "post43": [
+    "Preferred direct. Broader applied ML, including language model extraction"
+  ],
+  "post44": [
+    "Dropped 1 unsupported citations.",
+    "Preferred direct. Chatbot first, prompt testing, stronger customer segment analysis"
+  ],
+  "post46": [
+    "Preferred direct. Prioritizes validated classification and backtesting before weaker fine-tuning evidence.",
+    "Preferred direct. Validated supervised models precede weakly tested fine-tuning"
+  ],
+  "post48": [
+    "Preferred direct. Unstructured-data AI plus broader applied ML evidence"
+  ],
+  "post50": [
+    "Read ai-engineering for ai-programs."
+  ],
+  "post54": [
+    "Readers split on none / ai-engineering."
+  ],
+  "post59": [
+    "Read ai-engineering for ai-programs."
+  ],
+  "target901": [
+    "-1.5 vs direct for data-science. Different projects with no added reader credit."
+  ],
+  "target905": [
+    "+0 vs direct for security. Same projects."
+  ],
+  "target906": [
+    "+0 vs direct for data-engineering. Same projects."
+  ],
+  "target907": [
+    "+0 vs direct for ai-research. Same projects."
+  ],
+  "target908": [
+    "-4 vs direct for ai-programs. Different projects with no added reader credit."
+  ],
+  "target910": [
+    "+0 vs direct for ai-engineering. Same projects."
+  ],
+  "target911": [
+    "+0 vs direct for machine-learning. Same projects."
+  ],
+  "target915": [
+    "+0 vs direct for ai-research. Same projects."
+  ],
+  "target917": [
+    "-3.5 vs direct for data-science. Different projects with no added reader credit."
+  ],
+  "target919": [
+    "+0 vs direct for machine-learning. Same projects."
+  ],
+  "target922": [
+    "+0 vs direct for data-engineering. Same projects."
+  ],
+  "target924": [
+    "-16 vs direct for ai-programs. Different projects with no added reader credit.",
+    "+0 vs other for ai-programs. Different projects with no added reader credit."
+  ],
+  "target930": [
+    "-5 vs direct for data-engineering. Same projects."
+  ],
+  "target932": [
+    "+0 vs direct for ai-programs. Different projects with no added reader credit.",
+    "+0 vs other for ai-programs. Different projects with no added reader credit."
+  ],
+  "target934": [
+    "+0 vs direct for ai-engineering. Same projects."
+  ],
+  "target935": [
+    "+0 vs direct for machine-learning. Same projects."
+  ],
+  "target939": [
+    "-11 vs direct for ai-research. Same projects."
+  ]
+}

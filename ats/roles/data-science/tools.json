@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 33,
+      "required": 31,
+      "preferred": 2,
+      "lift": 1.182
+    },
+    "student": {
+      "companies": 59,
+      "required": 48,
+      "preferred": 11,
+      "lift": 1.241
+    }
+  },
+  {
+    "name": "R",
+    "experienced": {
+      "companies": 17,
+      "required": 16,
+      "preferred": 1,
+      "lift": 6.178
+    },
+    "student": {
+      "companies": 31,
+      "required": 26,
+      "preferred": 5,
+      "lift": 3.825
+    }
+  },
+  {
+    "name": "SQL",
+    "experienced": {
+      "companies": 33,
+      "required": 32,
+      "preferred": 1,
+      "lift": 1.855
+    },
+    "student": {
+      "companies": 47,
+      "required": 38,
+      "preferred": 9,
+      "lift": 1.721
+    }
+  },
+  {
+    "name": "pandas",
+    "experienced": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 2.746
+    },
+    "student": {
+      "companies": 15,
+      "required": 12,
+      "preferred": 3,
+      "lift": 3.825
+    }
+  },
+  {
+    "name": "NumPy",
+    "experienced": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 4.942
+    },
+    "student": {
+      "companies": 12,
+      "required": 10,
+      "preferred": 2,
+      "lift": 5.085
+    }
+  },
+  {
+    "name": "SciPy",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 8.237
+    },
+    "student": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 8.606
+    }
+  },
+  {
+    "name": "scikit-learn",
+    "experienced": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 2.246
+    },
+    "student": {
+      "companies": 11,
+      "required": 7,
+      "preferred": 4,
+      "lift": 2.347
+    }
+  },
+  {
+    "name": "Jupyter",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 16.474
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 1.229
+    }
+  },
+  {
+    "name": "Tableau",
+    "experienced": {
+      "companies": 7,
+      "required": 7,
+      "preferred": 0,
+      "lift": 2.865
+    },
+    "student": {
+      "companies": 10,
+      "required": 6,
+      "preferred": 4,
+      "lift": 1.214
+    }
+  },
+  {
+    "name": "Statistical Analysis System",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 1.373
+    },
+    "student": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 1.434
+    }
+  },
+  {
+    "name": "statsmodels",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 8.237
+    },
+    "student": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 4.303
+    }
+  }
+]

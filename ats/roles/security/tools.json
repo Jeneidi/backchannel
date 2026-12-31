@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 45,
+      "required": 45,
+      "preferred": 0,
+      "lift": 1.055
+    },
+    "student": {
+      "companies": 20,
+      "required": 15,
+      "preferred": 5,
+      "lift": 0.742
+    }
+  },
+  {
+    "name": "Linux",
+    "experienced": {
+      "companies": 19,
+      "required": 16,
+      "preferred": 3,
+      "lift": 6.877
+    },
+    "student": {
+      "companies": 6,
+      "required": 4,
+      "preferred": 2,
+      "lift": 10.176
+    }
+  },
+  {
+    "name": "Splunk",
+    "experienced": {
+      "companies": 6,
+      "required": 5,
+      "preferred": 1,
+      "lift": 18.053
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 8.722
+    }
+  },
+  {
+    "name": "AWS",
+    "experienced": {
+      "companies": 47,
+      "required": 46,
+      "preferred": 1,
+      "lift": 2.846
+    },
+    "student": {
+      "companies": 9,
+      "required": 8,
+      "preferred": 1,
+      "lift": 1.856
+    }
+  },
+  {
+    "name": "Azure",
+    "experienced": {
+      "companies": 27,
+      "required": 25,
+      "preferred": 2,
+      "lift": 3.903
+    },
+    "student": {
+      "companies": 5,
+      "required": 4,
+      "preferred": 1,
+      "lift": 1.006
+    }
+  },
+  {
+    "name": "Wireshark",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 10.316
+    },
+    "student": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 17.444
+    }
+  },
+  {
+    "name": "SIEM",
+    "experienced": {
+      "companies": 27,
+      "required": 24,
+      "preferred": 3,
+      "lift": 48.14
+    },
+    "student": {
+      "companies": 3,
+      "required": 3,
+      "preferred": 0,
+      "lift": 17.444
+    }
+  },
+  {
+    "name": "PowerShell",
+    "experienced": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 7.737
+    },
+    "student": {
+      "companies": 5,
+      "required": 3,
+      "preferred": 2,
+      "lift": 17.444
+    }
+  },
+  {
+    "name": "SQL",
+    "experienced": {
+      "companies": 15,
+      "required": 14,
+      "preferred": 1,
+      "lift": 0.488
+    },
+    "student": {
+      "companies": 7,
+      "required": 5,
+      "preferred": 2,
+      "lift": 0.436
+    }
+  },
+  {
+    "name": "Sentinel",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 10.316
+    },
+    "student": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 17.444
+    }
+  }
+]

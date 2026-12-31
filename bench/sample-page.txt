@@ -1,0 +1,20 @@
+Mira Hale
+EDUCATION
+Example College
+EXPERIENCE
+Student Assistant, Service Desk | 2025
+- Prepared weekly reports and reviewed the totals with the shift lead.
+SELECTED PROJECTS
+Inbox | Python, FastAPI
+- Built a retrieval agent that returns citations with its answers.
+- Compared answer quality on a fixed test set before and after a change, from 72% to 86%.
+- Deployed the service for 42 active users and monitored latency.
+Trends | R, SQL
+- Designed a randomized trial and estimated a treatment effect with confidence intervals.
+- Checked the sample size and fitted a regression to compare enrollment outcomes.
+Relay | Airflow, Spark
+- Built data pipelines that load a warehouse and replay late events.
+- Added schema checks and freshness alerts for daily loads.
+Pulse | Tableau
+- Created a dashboard to compare sales trends for business stakeholders.
+- Reconciled weekly totals and documented metric definitions.

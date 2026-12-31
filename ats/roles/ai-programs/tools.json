@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 15,
+      "required": 10,
+      "preferred": 5,
+      "lift": 0.724
+    },
+    "student": {
+      "companies": 30,
+      "required": 23,
+      "preferred": 7,
+      "lift": 0.702
+    }
+  },
+  {
+    "name": "Excel",
+    "experienced": {
+      "companies": 3,
+      "required": 3,
+      "preferred": 0,
+      "lift": 1.214
+    },
+    "student": {
+      "companies": 23,
+      "required": 21,
+      "preferred": 2,
+      "lift": 2.299
+    }
+  },
+  {
+    "name": "Power Automate",
+    "experienced": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 23.071
+    },
+    "student": {
+      "companies": 12,
+      "required": 9,
+      "preferred": 3,
+      "lift": 8.716
+    }
+  },
+  {
+    "name": "Copilot",
+    "experienced": {
+      "companies": 3,
+      "required": 3,
+      "preferred": 0,
+      "lift": 3.845
+    },
+    "student": {
+      "companies": 19,
+      "required": 15,
+      "preferred": 4,
+      "lift": 6.705
+    }
+  },
+  {
+    "name": "Power BI",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 3.845
+    },
+    "student": {
+      "companies": 8,
+      "required": 5,
+      "preferred": 3,
+      "lift": 1.097
+    }
+  },
+  {
+    "name": "Zapier",
+    "experienced": {
+      "companies": 3,
+      "required": 2,
+      "preferred": 1,
+      "lift": 5.768
+    },
+    "student": {
+      "companies": 2,
+      "required": 1,
+      "preferred": 1,
+      "lift": 16.091
+    }
+  },
+  {
+    "name": "SQL",
+    "experienced": {
+      "companies": 9,
+      "required": 7,
+      "preferred": 2,
+      "lift": 0.659
+    },
+    "student": {
+      "companies": 16,
+      "required": 11,
+      "preferred": 5,
+      "lift": 0.604
+    }
+  },
+  {
+    "name": "ChatGPT",
+    "experienced": {
+      "companies": 2,
+      "required": 2,
+      "preferred": 0,
+      "lift": 1.505
+    },
+    "student": {
+      "companies": 4,
+      "required": 4,
+      "preferred": 0,
+      "lift": 2.98
+    }
+  },
+  {
+    "name": "n8n",
+    "experienced": {
+      "companies": 1,
+      "required": 1,
+      "preferred": 0,
+      "lift": 2.884
+    },
+    "student": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 2.682
+    }
+  },
+  {
+    "name": "SharePoint",
+    "experienced": {
+      "companies": 0,
+      "required": 0,
+      "preferred": 0,
+      "lift": 11.536
+    },
+    "student": {
+      "companies": 9,
+      "required": 8,
+      "preferred": 1,
+      "lift": 10.727
+    }
+  }
+]

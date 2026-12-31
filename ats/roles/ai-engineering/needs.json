@@ -1,0 +1,316 @@
+{
+  "order": 2,
+  "title": "AI engineering",
+  "needs": [
+    {
+      "name": "Implement an agent that plans and acts",
+      "experienced": {
+        "companies": 60,
+        "required": 60,
+        "preferred": 0,
+        "lift": 1.367
+      },
+      "student": {
+        "companies": 44,
+        "required": 42,
+        "preferred": 2,
+        "lift": 2.882
+      }
+    },
+    {
+      "name": "Retrieve passages before answering",
+      "experienced": {
+        "companies": 33,
+        "required": 29,
+        "preferred": 4,
+        "lift": 2.878
+      },
+      "student": {
+        "companies": 30,
+        "required": 29,
+        "preferred": 1,
+        "lift": 5.461
+      }
+    },
+    {
+      "name": "Ground generated answers in sources",
+      "experienced": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 7.619
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 14.797
+      }
+    },
+    {
+      "name": "Connect a language model to an application",
+      "experienced": {
+        "companies": 57,
+        "required": 57,
+        "preferred": 0,
+        "lift": 1.533
+      },
+      "student": {
+        "companies": 48,
+        "required": 44,
+        "preferred": 4,
+        "lift": 2.441
+      }
+    },
+    {
+      "name": "Call tools and verify their results",
+      "experienced": {
+        "companies": 44,
+        "required": 41,
+        "preferred": 3,
+        "lift": 3.881
+      },
+      "student": {
+        "companies": 16,
+        "required": 15,
+        "preferred": 1,
+        "lift": 5.989
+      }
+    },
+    {
+      "name": "Build a test set and grade model answers",
+      "experienced": {
+        "companies": 53,
+        "required": 53,
+        "preferred": 0,
+        "lift": 1.679
+      },
+      "student": {
+        "companies": 30,
+        "required": 28,
+        "preferred": 2,
+        "lift": 2.389
+      }
+    },
+    {
+      "name": "Deploy a service used by real people",
+      "experienced": {
+        "companies": 61,
+        "required": 61,
+        "preferred": 0,
+        "lift": 1.249
+      },
+      "student": {
+        "companies": 37,
+        "required": 36,
+        "preferred": 1,
+        "lift": 1.912
+      }
+    },
+    {
+      "name": "Discover a customer problem and implement a fix",
+      "experienced": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 6.4
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 4.932
+      }
+    },
+    {
+      "name": "Run a conversational assistant",
+      "experienced": {
+        "companies": 16,
+        "required": 13,
+        "preferred": 3,
+        "lift": 3.886
+      },
+      "student": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 7.892
+      }
+    },
+    {
+      "name": "Extract structured fields from documents",
+      "experienced": {
+        "companies": 11,
+        "required": 10,
+        "preferred": 1,
+        "lift": 6.857
+      },
+      "student": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 17.263
+      }
+    },
+    {
+      "name": "Design prompts and test revisions",
+      "experienced": {
+        "companies": 38,
+        "required": 36,
+        "preferred": 2,
+        "lift": 2.786
+      },
+      "student": {
+        "companies": 26,
+        "required": 25,
+        "preferred": 1,
+        "lift": 3.415
+      }
+    },
+    {
+      "name": "Index documents for semantic search",
+      "experienced": {
+        "companies": 23,
+        "required": 22,
+        "preferred": 1,
+        "lift": 2.813
+      },
+      "student": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 6.028
+      }
+    },
+    {
+      "name": "Connect a service to external APIs",
+      "experienced": {
+        "companies": 53,
+        "required": 53,
+        "preferred": 0,
+        "lift": 1.657
+      },
+      "student": {
+        "companies": 33,
+        "required": 29,
+        "preferred": 4,
+        "lift": 2.207
+      }
+    },
+    {
+      "name": "Track response time under load",
+      "experienced": {
+        "companies": 42,
+        "required": 42,
+        "preferred": 0,
+        "lift": 2.34
+      },
+      "student": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 1.879
+      }
+    },
+    {
+      "name": "Trace model errors in service logs",
+      "experienced": {
+        "companies": 46,
+        "required": 44,
+        "preferred": 2,
+        "lift": 2.387
+      },
+      "student": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 5.919
+      }
+    },
+    {
+      "name": "Route uncertain answers to a reviewer",
+      "experienced": {
+        "companies": 37,
+        "required": 35,
+        "preferred": 2,
+        "lift": 1.888
+      },
+      "student": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 3.415
+      }
+    },
+    {
+      "name": "Catch regressions from real failures",
+      "experienced": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 2.032
+      },
+      "student": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 3.946
+      }
+    },
+    {
+      "name": "Convert speech into actionable requests",
+      "experienced": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 2.612
+      },
+      "student": {
+        "companies": 3,
+        "required": 2,
+        "preferred": 1,
+        "lift": 1.644
+      }
+    },
+    {
+      "name": "Generate drafts or summaries for review",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 1.247
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 1.138
+      }
+    },
+    {
+      "name": "Coordinate multiple actions in a workflow",
+      "experienced": {
+        "companies": 44,
+        "required": 39,
+        "preferred": 5,
+        "lift": 1.758
+      },
+      "student": {
+        "companies": 10,
+        "required": 9,
+        "preferred": 1,
+        "lift": 3.875
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 647,
+    "companies": 61,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 84,
+    "companies": 57,
+    "borrowed": false
+  }
+}

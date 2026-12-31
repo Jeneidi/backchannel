@@ -1,0 +1,14 @@
+{
+ "14.2": ["0", "Retrieval and evaluation alone need not use machine learning."],
+ "14.6": ["3", "The agent evaluation work explicitly improved recall by nine points."],
+ "21.11": ["3", "SOC threat detection is security work and the false positive reduction measures it."],
+ "26.13": ["2", "Shipping to actual customers establishes delivery beyond a prototype. No operational result given."],
+ "32.10": ["2", "Same customer delivery as case 26. Count as live use."],
+ "38.1": ["0", "A prompt workflow does not identify the model family."],
+ "55.4": ["2", "Building a CUDA benchmark is concrete GPU work. The throughput comparison lacks a hardware baseline."],
+ "55.27": ["0", "Tuning could change settings at inference time. Training is not stated."],
+ "73.5": ["2", "Deployment with a real wait-time change supports live use. The result describes the API."],
+ "84.10": ["2", "An Airflow ETL pipeline implements workflow automation."],
+ "90.3": ["2", "Same Airflow ETL work as case 84."],
+ "100.10": ["2", "A tool comparing monthly costs uses a specific business metric."]
+}

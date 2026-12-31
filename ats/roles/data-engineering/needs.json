@@ -1,0 +1,316 @@
+{
+  "order": 6,
+  "title": "Data engineering",
+  "needs": [
+    {
+      "name": "Build a pipeline from source to table",
+      "experienced": {
+        "companies": 46,
+        "required": 45,
+        "preferred": 1,
+        "lift": 1.283
+      },
+      "student": {
+        "companies": 24,
+        "required": 23,
+        "preferred": 1,
+        "lift": 2.957
+      }
+    },
+    {
+      "name": "Ingest records from multiple sources",
+      "experienced": {
+        "companies": 30,
+        "required": 30,
+        "preferred": 0,
+        "lift": 4.054
+      },
+      "student": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 5.88
+      }
+    },
+    {
+      "name": "Transform raw records into modeled datasets",
+      "experienced": {
+        "companies": 19,
+        "required": 17,
+        "preferred": 2,
+        "lift": 2.008
+      },
+      "student": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 3.185
+      }
+    },
+    {
+      "name": "Load and maintain a warehouse",
+      "experienced": {
+        "companies": 37,
+        "required": 35,
+        "preferred": 2,
+        "lift": 4.36
+      },
+      "student": {
+        "companies": 11,
+        "required": 8,
+        "preferred": 3,
+        "lift": 6.499
+      }
+    },
+    {
+      "name": "Schedule and coordinate recurring jobs",
+      "experienced": {
+        "companies": 37,
+        "required": 34,
+        "preferred": 3,
+        "lift": 1.942
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 4.116
+      }
+    },
+    {
+      "name": "Process events as they arrive",
+      "experienced": {
+        "companies": 35,
+        "required": 33,
+        "preferred": 2,
+        "lift": 2.663
+      },
+      "student": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 2.119
+      }
+    },
+    {
+      "name": "Handle delayed or missing data",
+      "experienced": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 5.623
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 10.29
+      }
+    },
+    {
+      "name": "Check table quality after loading",
+      "experienced": {
+        "companies": 33,
+        "required": 33,
+        "preferred": 0,
+        "lift": 2.655
+      },
+      "student": {
+        "companies": 20,
+        "required": 20,
+        "preferred": 0,
+        "lift": 6.174
+      }
+    },
+    {
+      "name": "Replay failed batches safely",
+      "experienced": {
+        "companies": 11,
+        "required": 10,
+        "preferred": 1,
+        "lift": 2.327
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 3.43
+      }
+    },
+    {
+      "name": "Track changes and load increments",
+      "experienced": {
+        "companies": 15,
+        "required": 12,
+        "preferred": 3,
+        "lift": 2.499
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 1.715
+      }
+    },
+    {
+      "name": "Partition large tables for efficient reads",
+      "experienced": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 7.229
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 5.145
+      }
+    },
+    {
+      "name": "Detect stale tables and failed loads",
+      "experienced": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 6.56
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 20.581
+      }
+    },
+    {
+      "name": "Handle evolving schemas",
+      "experienced": {
+        "companies": 27,
+        "required": 27,
+        "preferred": 0,
+        "lift": 4.373
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 5.145
+      }
+    },
+    {
+      "name": "Optimize query execution",
+      "experienced": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 3.46
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 6.86
+      }
+    },
+    {
+      "name": "Design a reusable data model",
+      "experienced": {
+        "companies": 31,
+        "required": 31,
+        "preferred": 0,
+        "lift": 2.856
+      },
+      "student": {
+        "companies": 11,
+        "required": 10,
+        "preferred": 1,
+        "lift": 4.939
+      }
+    },
+    {
+      "name": "Trace data lineage",
+      "experienced": {
+        "companies": 13,
+        "required": 12,
+        "preferred": 1,
+        "lift": 3.748
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 2.94
+      }
+    },
+    {
+      "name": "Migrate old datasets to a new platform",
+      "experienced": {
+        "companies": 13,
+        "required": 12,
+        "preferred": 1,
+        "lift": 2.018
+      },
+      "student": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 5.88
+      }
+    },
+    {
+      "name": "Process large batches across machines",
+      "experienced": {
+        "companies": 25,
+        "required": 24,
+        "preferred": 1,
+        "lift": 1.68
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 1.513
+      }
+    },
+    {
+      "name": "Govern access to datasets",
+      "experienced": {
+        "companies": 15,
+        "required": 13,
+        "preferred": 2,
+        "lift": 1.764
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 2.708
+      }
+    },
+    {
+      "name": "Publish datasets for downstream consumers",
+      "experienced": {
+        "companies": 42,
+        "required": 42,
+        "preferred": 0,
+        "lift": 2.717
+      },
+      "student": {
+        "companies": 12,
+        "required": 11,
+        "preferred": 1,
+        "lift": 5.574
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 122,
+    "companies": 51,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 30,
+    "companies": 29,
+    "borrowed": false
+  }
+}

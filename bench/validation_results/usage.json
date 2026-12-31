@@ -1,0 +1,2024 @@
+{
+  "previous": 0.41678032,
+  "prior_opus": 0.155608,
+  "calls": [
+    {
+      "name": "extract-security",
+      "model": "gpt-6-luna",
+      "cost": 0.0057724000000000004,
+      "usage": {
+        "input_tokens": 53759,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 793,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 22.44
+    },
+    {
+      "name": "extract-data-science",
+      "model": "gpt-6-luna",
+      "cost": 0.0057374,
+      "usage": {
+        "input_tokens": 53429,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 789,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 24.523
+    },
+    {
+      "name": "extract-data-analytics",
+      "model": "gpt-6-luna",
+      "cost": 0.0052418000000000005,
+      "usage": {
+        "input_tokens": 48423,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 799,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 33.131
+    },
+    {
+      "name": "writer0",
+      "model": "gpt-6-luna",
+      "cost": 0.0043709,
+      "usage": {
+        "input_tokens": 33389,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2064,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 52.737
+    },
+    {
+      "name": "devpages0-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0044274,
+      "usage": {
+        "input_tokens": 33494,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2156,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 54.82
+    },
+    {
+      "name": "devpages1-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0043806,
+      "usage": {
+        "input_tokens": 33486,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2064,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 53.434
+    },
+    {
+      "name": "devpages2-0",
+      "model": "gpt-6-luna",
+      "cost": 0.00211282,
+      "usage": {
+        "input_tokens": 33525,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1760,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 50.221
+    },
+    {
+      "name": "devpages3-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0045031,
+      "usage": {
+        "input_tokens": 33486,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2309,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 58.779
+    },
+    {
+      "name": "edition0-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0037131000000000004,
+      "usage": {
+        "input_tokens": 33486,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 729,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 34.219
+    },
+    {
+      "name": "edition1-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0044156,
+      "usage": {
+        "input_tokens": 33486,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2134,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 59.3
+    },
+    {
+      "name": "edition0-1",
+      "model": "gpt-6-luna",
+      "cost": 0.0043824,
+      "usage": {
+        "input_tokens": 33474,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2070,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 52.186
+    },
+    {
+      "name": "needs2ai-programs",
+      "model": "gpt-6-luna",
+      "cost": 0.005170800000000001,
+      "usage": {
+        "input_tokens": 49268,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 488,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 25.393
+    },
+    {
+      "name": "edition2-0",
+      "model": "gpt-6-luna",
+      "cost": 0.004573600000000001,
+      "usage": {
+        "input_tokens": 33511,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2445,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 62.048
+    },
+    {
+      "name": "needs2data-science",
+      "model": "gpt-6-luna",
+      "cost": 0.004062280000000001,
+      "usage": {
+        "input_tokens": 49377,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 461,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 22.036
+    },
+    {
+      "name": "edition3-0",
+      "model": "gpt-6-luna",
+      "cost": 0.004722100000000001,
+      "usage": {
+        "input_tokens": 33476,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2749,
+        "reasoning_output_tokens": 206
+      },
+      "seconds": 65.214
+    },
+    {
+      "name": "needs2ai-engineering",
+      "model": "gpt-6-luna",
+      "cost": 0.00333254,
+      "usage": {
+        "input_tokens": 51717,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 538,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 23.635
+    },
+    {
+      "name": "needs2machine-learning",
+      "model": "gpt-6-luna",
+      "cost": 0.00324082,
+      "usage": {
+        "input_tokens": 50750,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 571,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 28.906
+    },
+    {
+      "name": "edition4-0",
+      "model": "gpt-6-luna",
+      "cost": 0.005169700000000001,
+      "usage": {
+        "input_tokens": 33462,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3647,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 82.468
+    },
+    {
+      "name": "needs2data-analytics",
+      "model": "gpt-6-luna",
+      "cost": 0.005464700000000001,
+      "usage": {
+        "input_tokens": 52222,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 485,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 25.977
+    },
+    {
+      "name": "edition5-0",
+      "model": "gpt-6-luna",
+      "cost": 0.00344498,
+      "usage": {
+        "input_tokens": 33494,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2403,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 61.918
+    },
+    {
+      "name": "needs2security",
+      "model": "gpt-6-luna",
+      "cost": 0.005519,
+      "usage": {
+        "input_tokens": 52780,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 482,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 25.826
+    },
+    {
+      "name": "needs2data-engineering",
+      "model": "gpt-6-luna",
+      "cost": 0.00324642,
+      "usage": {
+        "input_tokens": 51301,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 472,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 28.414
+    },
+    {
+      "name": "edition6-0",
+      "model": "gpt-6-luna",
+      "cost": 0.00337768,
+      "usage": {
+        "input_tokens": 33506,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2266,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 61.882
+    },
+    {
+      "name": "edition7-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0022169200000000003,
+      "usage": {
+        "input_tokens": 33486,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1976,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 50.267
+    },
+    {
+      "name": "needs2ai-research",
+      "model": "gpt-6-luna",
+      "cost": 0.0032332399999999996,
+      "usage": {
+        "input_tokens": 51104,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 462,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 21.752
+    },
+    {
+      "name": "edition8-0",
+      "model": "gpt-6-luna",
+      "cost": 0.004324,
+      "usage": {
+        "input_tokens": 33490,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1950,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 52.875
+    },
+    {
+      "name": "edition6-1",
+      "model": "gpt-6-luna",
+      "cost": 0.00231832,
+      "usage": {
+        "input_tokens": 33510,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2174,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 58.397
+    },
+    {
+      "name": "hiringcheck2",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.030481,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4165,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1050
+      },
+      "seconds": 10.795
+    },
+    {
+      "name": "edition9-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0036440800000000005,
+      "usage": {
+        "input_tokens": 33490,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2802,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 65.753
+    },
+    {
+      "name": "edition10-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0023693200000000003,
+      "usage": {
+        "input_tokens": 33500,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2278,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 55.342
+    },
+    {
+      "name": "edition11-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0023828400000000002,
+      "usage": {
+        "input_tokens": 33470,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2288,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 58.295
+    },
+    {
+      "name": "edition12-0",
+      "model": "gpt-6-luna",
+      "cost": 0.00212892,
+      "usage": {
+        "input_tokens": 33516,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1794,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 47.332
+    },
+    {
+      "name": "devjudge0plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0126094,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10196,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6750
+      },
+      "seconds": 30.783
+    },
+    {
+      "name": "edition13-0",
+      "model": "gpt-6-luna",
+      "cost": 0.0044665,
+      "usage": {
+        "input_tokens": 33470,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2239,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 53.632
+    },
+    {
+      "name": "devjudge0guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.013624800000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11313,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6872
+      },
+      "seconds": 33.074
+    },
+    {
+      "name": "edition14-0",
+      "model": "gpt-6-luna",
+      "cost": 0.00230312,
+      "usage": {
+        "input_tokens": 33498,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2146,
+        "reasoning_output_tokens": 213
+      },
+      "seconds": 53.679
+    },
+    {
+      "name": "devjudge3plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.013757,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11359,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6640
+      },
+      "seconds": 31.362
+    },
+    {
+      "name": "devjudge3guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0149655,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 12474,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7179
+      },
+      "seconds": 33.305
+    },
+    {
+      "name": "devjudge6plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0101044,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8346,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4832
+      },
+      "seconds": 23.191
+    },
+    {
+      "name": "devjudge6guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0117331,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9467,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6209
+      },
+      "seconds": 27.548
+    },
+    {
+      "name": "devjudge9plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0128868,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11253,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5692
+      },
+      "seconds": 26.421
+    },
+    {
+      "name": "devjudge9guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.014246600000000002,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 12367,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6494
+      },
+      "seconds": 31.976
+    },
+    {
+      "name": "devjudge12plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0104286,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7367,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7036
+      },
+      "seconds": 32.943
+    },
+    {
+      "name": "devjudge12guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0108348,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8483,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5930
+      },
+      "seconds": 28.157
+    },
+    {
+      "name": "needgrade0claude-sonnet-5-6",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.06797,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9614,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2286
+      },
+      "seconds": 16.811
+    },
+    {
+      "name": "needgrade0gpt-6.3-astra",
+      "model": "gpt-6.3-astra",
+      "cost": 0.312504,
+      "usage": {
+        "input_tokens": 38243,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164,
+        "reasoning_output_tokens": 31
+      },
+      "seconds": 21.942
+    },
+    {
+      "name": "needgrade0claude-haiku-5-5",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0112342,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9610,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5324
+      },
+      "seconds": 25.772
+    },
+    {
+      "name": "needgrade32claude-sonnet-5-6",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.06274199999999999,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9439,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1834
+      },
+      "seconds": 14.362
+    },
+    {
+      "name": "needgrade32gpt-6.3-astra",
+      "model": "gpt-6.3-astra",
+      "cost": 0.311248,
+      "usage": {
+        "input_tokens": 38251,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 17.018
+    },
+    {
+      "name": "needgrade32claude-haiku-5-5",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0106096,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9437,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4160
+      },
+      "seconds": 19.241
+    },
+    {
+      "name": "needgrade64claude-sonnet-5-6",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.065726,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10166,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1794
+      },
+      "seconds": 15.279
+    },
+    {
+      "name": "needgrade64gpt-6.3-astra",
+      "model": "gpt-6.3-astra",
+      "cost": 0.315544,
+      "usage": {
+        "input_tokens": 38788,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 23.884
+    },
+    {
+      "name": "needgrade64claude-haiku-5-5",
+      "model": "claude-haiku-5-5",
+      "cost": 0.011696999999999999,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10169,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5090
+      },
+      "seconds": 22.607
+    },
+    {
+      "name": "readB0plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.011953,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10424,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5120
+      },
+      "seconds": 24.075
+    },
+    {
+      "name": "readB0guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.013591,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11544,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6486
+      },
+      "seconds": 30.501
+    },
+    {
+      "name": "readB27plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0131459,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11991,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4367
+      },
+      "seconds": 18.997
+    },
+    {
+      "name": "readB27guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.014630800000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13113,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5416
+      },
+      "seconds": 24.756
+    },
+    {
+      "name": "readB54plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0097798,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9033,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3078
+      },
+      "seconds": 14.392
+    },
+    {
+      "name": "readB54guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0110967,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10150,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3813
+      },
+      "seconds": 16.814
+    },
+    {
+      "name": "readB81plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0125713,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 11798,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4155
+      },
+      "seconds": 22.2
+    },
+    {
+      "name": "heldwrite0v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00209732,
+      "usage": {
+        "input_tokens": 33360,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1762,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 49.471
+    },
+    {
+      "name": "heldwrite8v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0041988,
+      "usage": {
+        "input_tokens": 33368,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1724,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 49.808
+    },
+    {
+      "name": "readB81guided",
+      "model": "claude-haiku-5-5",
+      "cost": 0.014211000000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 12909,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5518
+      },
+      "seconds": 26.585
+    },
+    {
+      "name": "heldwrite16v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00205544,
+      "usage": {
+        "input_tokens": 33366,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1654,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 50.058
+    },
+    {
+      "name": "heldwrite24v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00210332,
+      "usage": {
+        "input_tokens": 33380,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1770,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 53.317
+    },
+    {
+      "name": "missingB81plain",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0017455,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1134,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 411
+      },
+      "seconds": 5.741
+    },
+    {
+      "name": "heldwrite32v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0019889400000000002,
+      "usage": {
+        "input_tokens": 33361,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1522,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 42.868
+    },
+    {
+      "name": "heldwrite40v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00203574,
+      "usage": {
+        "input_tokens": 33369,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1614,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 45.705
+    },
+    {
+      "name": "heldwrite48v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0041221,
+      "usage": {
+        "input_tokens": 33361,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1572,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 41.497
+    },
+    {
+      "name": "heldwrite56v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00313898,
+      "usage": {
+        "input_tokens": 33364,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1817,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 47.736
+    },
+    {
+      "name": "heldwrite64v0",
+      "model": "gpt-6-luna",
+      "cost": 0.004018600000000001,
+      "usage": {
+        "input_tokens": 33126,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1412,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 38.745
+    },
+    {
+      "name": "heldwrite72v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0042532,
+      "usage": {
+        "input_tokens": 33382,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1830,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 56.563
+    },
+    {
+      "name": "heldwrite80v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0040526,
+      "usage": {
+        "input_tokens": 33366,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1432,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 41.007
+    },
+    {
+      "name": "heldwrite88v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00348871,
+      "usage": {
+        "input_tokens": 67414,
+        "cached_input_tokens": 45641,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1710,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 42.824
+    },
+    {
+      "name": "heldwrite96v0",
+      "model": "gpt-6-luna",
+      "cost": 0.004277100000000001,
+      "usage": {
+        "input_tokens": 33371,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1880,
+        "reasoning_output_tokens": 207
+      },
+      "seconds": 45.54
+    },
+    {
+      "name": "heldwrite104v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0031731800000000003,
+      "usage": {
+        "input_tokens": 33381,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1882,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 44.816
+    },
+    {
+      "name": "heldwrite112v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00203264,
+      "usage": {
+        "input_tokens": 33363,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1609,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 39.744
+    },
+    {
+      "name": "heldwrite120v0",
+      "model": "gpt-6-luna",
+      "cost": 0.004110600000000001,
+      "usage": {
+        "input_tokens": 33356,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1550,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.24
+    },
+    {
+      "name": "heldwrite128v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00196424,
+      "usage": {
+        "input_tokens": 33349,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1475,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 39.323
+    },
+    {
+      "name": "heldwrite136v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0042163,
+      "usage": {
+        "input_tokens": 33383,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1756,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 45.116
+    },
+    {
+      "name": "heldwrite144v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00326178,
+      "usage": {
+        "input_tokens": 33382,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2059,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 48.612
+    },
+    {
+      "name": "heldwrite152v0",
+      "model": "gpt-6-luna",
+      "cost": 0.003386,
+      "usage": {
+        "input_tokens": 33370,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 98,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 17.69
+    },
+    {
+      "name": "heldwrite160v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0040723,
+      "usage": {
+        "input_tokens": 33373,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1470,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 42.952
+    },
+    {
+      "name": "heldwrite152v1",
+      "model": "gpt-6-luna",
+      "cost": 0.0020236200000000003,
+      "usage": {
+        "input_tokens": 33368,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1613,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 44.481
+    },
+    {
+      "name": "heldwrite160v1",
+      "model": "gpt-6-luna",
+      "cost": 0.00130582,
+      "usage": {
+        "input_tokens": 32970,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 257,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 28.576
+    },
+    {
+      "name": "heldwrite168v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00201762,
+      "usage": {
+        "input_tokens": 33378,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1599,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 51.502
+    },
+    {
+      "name": "heldwrite176v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00298918,
+      "usage": {
+        "input_tokens": 33371,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1516,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 38.53
+    },
+    {
+      "name": "heldwrite184v0",
+      "model": "gpt-6-luna",
+      "cost": 0.004139899999999999,
+      "usage": {
+        "input_tokens": 33364,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1607,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 43.005
+    },
+    {
+      "name": "heldwrite176v1",
+      "model": "gpt-6-luna",
+      "cost": 0.0022910800000000005,
+      "usage": {
+        "input_tokens": 32975,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 199,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 15.853
+    },
+    {
+      "name": "heldwrite192v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00309938,
+      "usage": {
+        "input_tokens": 33363,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1738,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 47.307
+    },
+    {
+      "name": "heldwrite200v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0029357800000000002,
+      "usage": {
+        "input_tokens": 33362,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1411,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 38.347
+    },
+    {
+      "name": "heldwrite208v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00197624,
+      "usage": {
+        "input_tokens": 33369,
+        "cached_input_tokens": 23424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1495,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 37.753
+    },
+    {
+      "name": "heldwrite216v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00312888,
+      "usage": {
+        "input_tokens": 33363,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1797,
+        "reasoning_output_tokens": 131
+      },
+      "seconds": 48.908
+    },
+    {
+      "name": "b2resume0ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.357888,
+      "usage": {
+        "input_tokens": 41811,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 585,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 28.768
+    },
+    {
+      "name": "heldwrite224v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0030748800000000003,
+      "usage": {
+        "input_tokens": 33363,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1689,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 39.672
+    },
+    {
+      "name": "b2resume0or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.164214,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15674,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1380
+      },
+      "seconds": 12.081
+    },
+    {
+      "name": "heldwrite232v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00301748,
+      "usage": {
+        "input_tokens": 33389,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1569,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.795
+    },
+    {
+      "name": "b2resume0pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0097343,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8743,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3335
+      },
+      "seconds": 15.459
+    },
+    {
+      "name": "b2jplain0r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.024466599999999998,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23982,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 7042
+      },
+      "seconds": 28.703
+    },
+    {
+      "name": "b2resume40ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.354784,
+      "usage": {
+        "input_tokens": 41548,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 560,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 18.605
+    },
+    {
+      "name": "heldwrite240v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0042999,
+      "usage": {
+        "input_tokens": 33379,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1924,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 42.345
+    },
+    {
+      "name": "b2resume40or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.174362,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15201,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2093
+      },
+      "seconds": 16.251
+    },
+    {
+      "name": "b2job0Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.35,
+      "usage": {
+        "input_tokens": 43385,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 73,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.627
+    },
+    {
+      "name": "heldwrite248v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00303038,
+      "usage": {
+        "input_tokens": 33363,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1600,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.258
+    },
+    {
+      "name": "b2job0Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.104214,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 18107,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1942
+      },
+      "seconds": 13.264
+    },
+    {
+      "name": "b2resume40pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0124242,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10955,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4776
+      },
+      "seconds": 21.248
+    },
+    {
+      "name": "b2jplain13r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.023732499999999997,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23209,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6471
+      },
+      "seconds": 25.04
+    },
+    {
+      "name": "heldwrite256v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0030778800000000003,
+      "usage": {
+        "input_tokens": 33383,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1691,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 35.644
+    },
+    {
+      "name": "b2resume80ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.355072,
+      "usage": {
+        "input_tokens": 41479,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 581,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 17.205
+    },
+    {
+      "name": "heldwrite264v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00309848,
+      "usage": {
+        "input_tokens": 33384,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1732,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.8
+    },
+    {
+      "name": "b2job13Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.349128,
+      "usage": {
+        "input_tokens": 43256,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 77,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 7.267
+    },
+    {
+      "name": "b2resume80or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.162588,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15095,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1559
+      },
+      "seconds": 12.635
+    },
+    {
+      "name": "b2job13Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.100226,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17258,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1913
+      },
+      "seconds": 13.199
+    },
+    {
+      "name": "heldwrite272v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00297048,
+      "usage": {
+        "input_tokens": 33404,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1472,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 31.716
+    },
+    {
+      "name": "b2resume80pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.007262599999999999,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5872,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3322
+      },
+      "seconds": 16.205
+    },
+    {
+      "name": "b2jplain26r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0231651,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23697,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4533
+      },
+      "seconds": 20.443
+    },
+    {
+      "name": "heldwrite280v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00297398,
+      "usage": {
+        "input_tokens": 33379,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1484,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 31.643
+    },
+    {
+      "name": "b2resume120ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.356696,
+      "usage": {
+        "input_tokens": 41647,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 588,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 17.317
+    },
+    {
+      "name": "b2job26Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.3466,
+      "usage": {
+        "input_tokens": 42950,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 75,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 8.279
+    },
+    {
+      "name": "heldwrite288v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0031046800000000003,
+      "usage": {
+        "input_tokens": 33396,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1742,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.899
+    },
+    {
+      "name": "b2resume120or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.168964,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15305,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1780
+      },
+      "seconds": 13.892
+    },
+    {
+      "name": "b2job26Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.097045,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 16910,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1758
+      },
+      "seconds": 13.484
+    },
+    {
+      "name": "heldwrite296v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0029552800000000002,
+      "usage": {
+        "input_tokens": 33367,
+        "cached_input_tokens": 12288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1449,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 31.59
+    },
+    {
+      "name": "b2resume120pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.010484400000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 9141,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4126
+      },
+      "seconds": 16.84
+    },
+    {
+      "name": "b2jplain39r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0239131,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23972,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5453
+      },
+      "seconds": 23.658
+    },
+    {
+      "name": "heldwrite304v0",
+      "model": "gpt-6-luna",
+      "cost": 0.00199402,
+      "usage": {
+        "input_tokens": 33392,
+        "cached_input_tokens": 23552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1549,
+        "reasoning_output_tokens": 153
+      },
+      "seconds": 34.748
+    },
+    {
+      "name": "b2resume160ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.353976,
+      "usage": {
+        "input_tokens": 41357,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 18.076
+    },
+    {
+      "name": "heldwrite312v0",
+      "model": "gpt-6-luna",
+      "cost": 0.0041818,
+      "usage": {
+        "input_tokens": 33383,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1687,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 36.132
+    },
+    {
+      "name": "b2job39Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.347064,
+      "usage": {
+        "input_tokens": 42998,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 77,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 9.314
+    },
+    {
+      "name": "b2job39Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.09495200000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 16931,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1537
+      },
+      "seconds": 12.174
+    },
+    {
+      "name": "b2resume160or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.16264,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 14642,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1753
+      },
+      "seconds": 14.013
+    },
+    {
+      "name": "b2jplain52r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.023183299999999997,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23473,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 4787
+      },
+      "seconds": 20.695
+    },
+    {
+      "name": "b2resume160pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0093298,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7998,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3786
+      },
+      "seconds": 16.284
+    },
+    {
+      "name": "b2job52Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.34732,
+      "usage": {
+        "input_tokens": 43035,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.478
+    },
+    {
+      "name": "b2resume200ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.351136,
+      "usage": {
+        "input_tokens": 41032,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 572,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 21.04
+    },
+    {
+      "name": "b2FneedA0r0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.331056,
+      "usage": {
+        "input_tokens": 40407,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.736
+    },
+    {
+      "name": "b2job52Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.096361,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 16916,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1676
+      },
+      "seconds": 13.105
+    },
+    {
+      "name": "b2FneedC0r0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.079575,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13247,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1709
+      },
+      "seconds": 15.748
+    },
+    {
+      "name": "b2resume200or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.15483599999999997,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 14027,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1626
+      },
+      "seconds": 13.453
+    },
+    {
+      "name": "b2jplain65r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0224538,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23653,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3136
+      },
+      "seconds": 15.649
+    },
+    {
+      "name": "b2FneedH0r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.014879200000000002,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13250,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5462
+      },
+      "seconds": 22.469
+    },
+    {
+      "name": "b2resume200pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0063336,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4832,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3020
+      },
+      "seconds": 13.79
+    },
+    {
+      "name": "b2job65Ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.348632,
+      "usage": {
+        "input_tokens": 43194,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 77,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 14.634
+    },
+    {
+      "name": "b2resume240ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.356232,
+      "usage": {
+        "input_tokens": 41664,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 573,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 24.528
+    },
+    {
+      "name": "b2FneedA32r0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.325944,
+      "usage": {
+        "input_tokens": 39768,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.1
+    },
+    {
+      "name": "b2job65Sr0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.099588,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17203,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1870
+      },
+      "seconds": 16.084
+    },
+    {
+      "name": "b2FneedC32r0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.080147,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13061,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1859
+      },
+      "seconds": 15.182
+    },
+    {
+      "name": "b2resume240or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.163862,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15401,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1483
+      },
+      "seconds": 13.371
+    },
+    {
+      "name": "b2FneedH32r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0151416,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13057,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6442
+      },
+      "seconds": 27.78
+    },
+    {
+      "name": "repeat0step1",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0016803999999999999,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1076,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 470
+      },
+      "seconds": 5.544
+    },
+    {
+      "name": "repeat0step2",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0031988,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1458,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2744
+      },
+      "seconds": 14.94
+    },
+    {
+      "name": "b2resume240pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0079891,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7037,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2803
+      },
+      "seconds": 14.481
+    },
+    {
+      "name": "repeat1step1",
+      "model": "claude-haiku-5-5",
+      "cost": 0.00147916,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 401,
+        "cache_read_input_tokens": 676,
+        "output_tokens": 274
+      },
+      "seconds": 5.711
+    },
+    {
+      "name": "b2resume280ar0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.351944,
+      "usage": {
+        "input_tokens": 41163,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 566,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 29.357
+    },
+    {
+      "name": "b2FneedA64r0",
+      "model": "gpt-6.3-astra",
+      "cost": 0.331408,
+      "usage": {
+        "input_tokens": 40451,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 17.486
+    },
+    {
+      "name": "repeat1step2",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0023503,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 400,
+        "cache_read_input_tokens": 1060,
+        "output_tokens": 1469
+      },
+      "seconds": 9.804
+    },
+    {
+      "name": "b2FneedC64r0",
+      "model": "claude-sonnet-5-6",
+      "cost": 0.08218600000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13355,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1927
+      },
+      "seconds": 16.252
+    },
+    {
+      "name": "b2resume280or0",
+      "model": "claude-opus-5-6",
+      "cost": 0.15826500000000002,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 14366,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1653
+      },
+      "seconds": 17.766
+    },
+    {
+      "name": "b2FneedH64r0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.014848100000000001,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13362,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5377
+      },
+      "seconds": 25.399
+    },
+    {
+      "name": "b2resume280pr0",
+      "model": "claude-haiku-5-5",
+      "cost": 0.0092145,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 8144,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3315
+      },
+      "seconds": 16.113
+    }
+  ],
+  "total": 10.43212561,
+  "opus": 1.465339
+}

@@ -1,0 +1,5705 @@
+{
+  "78246650": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "none"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-programs threshold"
+    ]
+  },
+  "10593794": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "85319688": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "78345883": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "project evidence tie or lower coverage",
+      "role ranked below data-analytics",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "63071982": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "87928156": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "72066698": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "52047100": {
+    "brief": "ai-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "87667601": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "61572011": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "53410296": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "66922062": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "68088110": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "62691253": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "67110332": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "25673969": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "67696357": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "88328072": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "18690466": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "39153435": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 7
+    },
+    "findings": []
+  },
+  "65716420": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "ai-programs",
+      "plain": "ai-programs",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "21824340": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "ai-programs",
+      "plain": "data-engineering",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "67783116": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "71590831": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "17237846": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "86826752": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "39223284": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "74928130": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "48021378": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "89422930": {
+    "brief": "data-analytics",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "32162242": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "83775468": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "37846297": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 3
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "unrecovered title",
+      "insufficient coverage for security"
+    ]
+  },
+  "25110507": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "86861348": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 3
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "unrecovered title",
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "19021573": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 4
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "intended specialty differs from reader reference",
+      "prompt shifted correct local choice",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "28114124": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "34581134": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "41912416": {
+    "brief": "data-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "85707409": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 3
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "intended specialty differs from reader reference",
+      "prompt shifted correct local choice",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none",
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "18917054": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-programs",
+      "plain": "ai-programs",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "25902912": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "44630980": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "none"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "31913953": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "intended specialty differs from reader reference",
+      "prompt shifted correct local choice",
+      "brief and primary reading differ",
+      "role ranked below none",
+      "cross-role or weak proof exceeded ai-programs threshold"
+    ]
+  },
+  "69114027": {
+    "brief": "data-science",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "33365190": {
+    "brief": "data-analytics",
+    "reference": "none",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "17201327": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "none",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-science threshold"
+    ]
+  },
+  "17324342": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 5
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-analytics threshold"
+    ]
+  },
+  "21394687": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 5
+    },
+    "findings": [
+      "intended specialty differs from reader reference",
+      "local and prompt both missed intended specialty",
+      "brief and primary reading differ",
+      "role ranked below none"
+    ]
+  },
+  "12105199": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 5
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for security"
+    ]
+  },
+  "85468701": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "ai-programs",
+      "plain": "ai-programs",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 6
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage"
+    ]
+  },
+  "89844341": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "42236059": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "64587145": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "11526967": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "16698787": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "80907578": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-engineering threshold"
+    ]
+  },
+  "49300649": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "61399198": {
+    "brief": "data-science",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "34802490": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "readers disagree"
+    ]
+  },
+  "64276222": {
+    "brief": "machine-learning",
+    "reference": "none",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "19500816": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "89303161": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "27422344": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "14414406": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "64770547": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "67711957": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "60311434": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "65256330": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "43662112": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "85524385": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "40974368": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "data-analytics",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "24370896": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "59367942": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "83293455": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "64854475": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "selected",
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "prompt shifted correct local choice",
+      "Haiku also missed",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "53977873": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "none"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "83845685": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "22421855": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "28987593": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "33425640": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "87527802": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "48594444": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "66802413": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "51188519": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "86638741": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "10853592": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 5
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage"
+    ]
+  },
+  "88007420": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "27119637": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "54793711": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "44614009": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "89319991": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "60286244": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "55160633": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "security",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "44813304": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "role ranked below ai-research",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "23579014": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "47713581": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "82860100": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "39213532": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "local and prompt both missed intended specialty",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "16299534": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "26887475": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "50195826": {
+    "brief": "data-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 5
+    },
+    "findings": []
+  },
+  "52941677": {
+    "brief": "data-science",
+    "reference": "none",
+    "predictions": {
+      "local": "data-science",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3,
+      "experience": 2
+    },
+    "findings": []
+  },
+  "82314288": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "37151785": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "selected",
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "prompt shifted correct local choice",
+      "Haiku also missed",
+      "role ranked below none"
+    ]
+  },
+  "21472153": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "intended specialty differs from reader reference",
+      "local and prompt both missed intended specialty",
+      "brief and primary reading differ",
+      "project evidence tie or lower coverage",
+      "role ranked below none",
+      "cross-role or weak proof exceeded ai-programs threshold"
+    ]
+  },
+  "12143501": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "22891373": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "46643285": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "32410232": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "31832519": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "none"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "77335636": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "15100688": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "role ranked below ai-engineering",
+      "insufficient coverage for ai-programs",
+      "cross-role or weak proof exceeded ai-engineering threshold"
+    ]
+  },
+  "64487303": {
+    "brief": "machine-learning",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "35707260": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "70811940": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "66186003": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "41164548": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "39589757": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "37627851": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "86012092": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "50315017": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": []
+  },
+  "61402792": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "52040429": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "14417764": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "plain"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 4
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "unrecovered title",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "41436076": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "16354369": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "15341498": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "27085264": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 3
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "unrecovered title"
+    ]
+  },
+  "78405602": {
+    "brief": "data-analytics",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "41642076": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "intended specialty differs from reader reference",
+      "prompt shifted correct local choice",
+      "brief and primary reading differ",
+      "role ranked below none",
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "67333770": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "22175768": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "43833665": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "80175467": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "25410693": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "42275172": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "67512120": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "77315087": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "61653076": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "13143195": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "41887435": {
+    "brief": "ai-programs",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "readers disagree",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "31075204": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "50608048": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "54925955": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "65210329": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "74219614": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "17528190": {
+    "brief": "data-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "none",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 2,
+      "projects": 4
+    },
+    "findings": [
+      "combined scores overturned prompt",
+      "cross-role or weak proof exceeded data-engineering threshold"
+    ]
+  },
+  "14269490": {
+    "brief": "ai-research",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 6
+    },
+    "findings": []
+  },
+  "25096848": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "14011021": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "under experience",
+    "blocks": {
+      "experience": 5
+    },
+    "findings": [
+      "lead unavailable: under experience",
+      "unrecovered title",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "83494911": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "32435789": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "24881982": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "65666532": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-science threshold"
+    ]
+  },
+  "12397169": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "45724821": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "11648756": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "17558731": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "77179682": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "17611409": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "58667557": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "55604653": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "62274317": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "77321353": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "45681201": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "62812749": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "57499432": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "47303266": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "35305358": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "22248516": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-analytics",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "40833418": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "14207581": {
+    "brief": "data-analytics",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "27694357": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "intended specialty differs from reader reference",
+      "local and prompt both missed intended specialty",
+      "brief and primary reading differ",
+      "project evidence tie or lower coverage",
+      "role ranked below none"
+    ]
+  },
+  "32653908": {
+    "brief": "ai-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-engineering"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": []
+  },
+  "80719650": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "18595172": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "88399681": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "17154605": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "67223360": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "77008680": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "85789658": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "16685228": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "33928357": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "79844659": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "role ranked below data-engineering",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "74840484": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "none"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "experience": 2
+    },
+    "findings": []
+  },
+  "43020800": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "13344958": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "46010947": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-science threshold"
+    ]
+  },
+  "24916931": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "74163776": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "12889412": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "81475682": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "24778056": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "82353574": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-engineering threshold",
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "19188670": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "65666838": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "52455401": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-engineering threshold"
+    ]
+  },
+  "19075881": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-analytics",
+      "plain": "data-analytics",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "43694080": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "63951940": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "48819148": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "10813018": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "73240255": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "16667124": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "71072820": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "12451762": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "68687110": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "ai-programs",
+      "plain": "ai-programs",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "78510392": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "49382882": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "71860520": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "26859638": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "intended specialty differs from reader reference",
+      "no work recovered from layout",
+      "brief and primary reading differ",
+      "unrecovered title",
+      "role ranked below none"
+    ]
+  },
+  "84912981": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "45531761": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 1
+    },
+    "findings": []
+  },
+  "64170678": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "41290315": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "Haiku also missed"
+    ]
+  },
+  "50599747": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "66881970": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "65322306": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "machine-learning",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-engineering threshold"
+    ]
+  },
+  "12492565": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "machine-learning",
+      "plain": "machine-learning",
+      "tfidf": "machine-learning"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "28020021": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-analytics threshold"
+    ]
+  },
+  "46012476": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "75478951": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-science"
+    ]
+  },
+  "31997317": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "28229335": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "22151434": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-engineering"
+    ]
+  },
+  "38748714": {
+    "brief": "ai-programs",
+    "reference": "ai-programs",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-programs"
+    ]
+  },
+  "77586715": {
+    "brief": "data-science",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "40382011": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "79706423": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "68291993": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "40818681": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  },
+  "58686517": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "16894379": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "security",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {
+      "projects": 2
+    },
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "local and prompt both missed intended specialty",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "43225482": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "63194605": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-engineering"
+    ]
+  },
+  "49832654": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "80613138": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for security"
+    ]
+  },
+  "41595440": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded ai-programs threshold",
+      "cross-role or weak proof exceeded ai-engineering threshold"
+    ]
+  },
+  "69740007": {
+    "brief": "ai-engineering",
+    "reference": "ai-engineering",
+    "predictions": {
+      "local": "ai-engineering",
+      "selected": "ai-engineering",
+      "plain": "ai-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "38931975": {
+    "brief": "data-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "26803819": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "58409332": {
+    "brief": "machine-learning",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 3
+    },
+    "findings": []
+  },
+  "29603486": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "ai-research",
+      "selected": "ai-research",
+      "plain": "ai-research",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 4
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-science threshold"
+    ]
+  },
+  "41272744": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "none",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "local"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for security"
+    ]
+  },
+  "64173559": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "84623095": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "65980908": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "eligible lead lost on work coverage or tie order",
+      "project evidence tie or lower coverage",
+      "insufficient coverage for data-science"
+    ]
+  },
+  "34257164": {
+    "brief": "machine-learning",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-research"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": []
+  },
+  "84919908": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "19586355": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "20653034": {
+    "brief": "machine-learning",
+    "reference": "machine-learning",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for machine-learning"
+    ]
+  },
+  "83132761": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "18793957": {
+    "brief": "data-analytics",
+    "reference": "data-analytics",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for data-analytics"
+    ]
+  },
+  "52385547": {
+    "brief": "ai-research",
+    "reference": "ai-research",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "selected",
+      "plain",
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": [
+      "lead unavailable: heading not recovered",
+      "no work recovered from layout",
+      "Haiku also missed",
+      "unrecovered title",
+      "role ranked below none",
+      "insufficient coverage for ai-research"
+    ]
+  },
+  "77246258": {
+    "brief": "none",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "77948784": {
+    "brief": "ai-engineering",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "heading not recovered",
+    "blocks": {},
+    "findings": []
+  },
+  "72839097": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": []
+  },
+  "51610104": {
+    "brief": "data-engineering",
+    "reference": "data-engineering",
+    "predictions": {
+      "local": "data-engineering",
+      "selected": "data-engineering",
+      "plain": "data-engineering",
+      "tfidf": "data-engineering"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for data-engineering",
+      "cross-role or weak proof exceeded ai-research threshold"
+    ]
+  },
+  "45048371": {
+    "brief": "data-science",
+    "reference": "data-science",
+    "predictions": {
+      "local": "data-science",
+      "selected": "data-science",
+      "plain": "data-science",
+      "tfidf": "data-science"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "cross-role or weak proof exceeded data-analytics threshold"
+    ]
+  },
+  "25403028": {
+    "brief": "security",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": []
+  },
+  "38041474": {
+    "brief": "ai-programs",
+    "reference": "none",
+    "predictions": {
+      "local": "ai-programs",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "ai-programs"
+    },
+    "wrong_against_reader": [
+      "local",
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "intended specialty differs from reader reference",
+      "prompt shifted correct local choice",
+      "brief and primary reading differ",
+      "role ranked below none"
+    ]
+  },
+  "58053191": {
+    "brief": "data-analytics",
+    "reference": "none",
+    "predictions": {
+      "local": "none",
+      "selected": "none",
+      "plain": "none",
+      "tfidf": "data-analytics"
+    },
+    "wrong_against_reader": [
+      "tfidf"
+    ],
+    "lead_state": "eligible",
+    "blocks": {
+      "experience": 1,
+      "projects": 4
+    },
+    "findings": []
+  },
+  "44560317": {
+    "brief": "security",
+    "reference": "security",
+    "predictions": {
+      "local": "security",
+      "selected": "security",
+      "plain": "security",
+      "tfidf": "security"
+    },
+    "wrong_against_reader": [],
+    "lead_state": "eligible",
+    "blocks": {
+      "projects": 3
+    },
+    "findings": [
+      "insufficient coverage for security"
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "comparisons": [
+    {
+      "loss": 0.196701,
+      "macro_f1": 0.935267,
+      "accuracy": 0.935185,
+      "brier": 0.096622,
+      "temperature": 0.25,
+      "parts": [
+        "tfidf",
+        "folder",
+        "posts",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.197702,
+      "macro_f1": 0.944526,
+      "accuracy": 0.944444,
+      "brier": 0.092825,
+      "temperature": 0.25,
+      "parts": [
+        "tfidf",
+        "folder",
+        "posts",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.19996,
+      "macro_f1": 0.926469,
+      "accuracy": 0.925926,
+      "brier": 0.106197,
+      "temperature": 0.25,
+      "parts": [
+        "folder",
+        "posts",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.209829,
+      "macro_f1": 0.927614,
+      "accuracy": 0.925926,
+      "brier": 0.106113,
+      "temperature": 0.3,
+      "parts": [
+        "folder",
+        "posts",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.224334,
+      "macro_f1": 0.926469,
+      "accuracy": 0.925926,
+      "brier": 0.107731,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf",
+        "folder",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.226256,
+      "macro_f1": 0.935729,
+      "accuracy": 0.935185,
+      "brier": 0.101664,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf",
+        "folder",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.234029,
+      "macro_f1": 0.918354,
+      "accuracy": 0.916667,
+      "brier": 0.123709,
+      "temperature": 0.4,
+      "parts": [
+        "folder",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.242913,
+      "macro_f1": 0.920793,
+      "accuracy": 0.916667,
+      "brier": 0.123527,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf",
+        "folder",
+        "posts",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.249134,
+      "macro_f1": 0.919717,
+      "accuracy": 0.916667,
+      "brier": 0.123546,
+      "temperature": 0.4,
+      "parts": [
+        "folder",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.253788,
+      "macro_f1": 0.920793,
+      "accuracy": 0.916667,
+      "brier": 0.126262,
+      "temperature": 0.4,
+      "parts": [
+        "folder",
+        "posts",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.258653,
+      "macro_f1": 0.920793,
+      "accuracy": 0.916667,
+      "brier": 0.127917,
+      "temperature": 0.4,
+      "parts": [
+        "tfidf",
+        "folder",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.272321,
+      "macro_f1": 0.920793,
+      "accuracy": 0.916667,
+      "brier": 0.135356,
+      "temperature": 0.5,
+      "parts": [
+        "folder",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.404178,
+      "macro_f1": 0.854281,
+      "accuracy": 0.851852,
+      "brier": 0.195975,
+      "temperature": 0.2,
+      "parts": [
+        "tfidf",
+        "folder",
+        "posts"
+      ]
+    },
+    {
+      "loss": 0.413977,
+      "macro_f1": 0.903978,
+      "accuracy": 0.898148,
+      "brier": 0.172471,
+      "temperature": 0.25,
+      "parts": [
+        "tfidf",
+        "posts",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.425997,
+      "macro_f1": 0.908808,
+      "accuracy": 0.907407,
+      "brier": 0.170967,
+      "temperature": 0.4,
+      "parts": [
+        "tfidf",
+        "posts",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.448567,
+      "macro_f1": 0.910655,
+      "accuracy": 0.907407,
+      "brier": 0.176048,
+      "temperature": 0.5,
+      "parts": [
+        "tfidf",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.451127,
+      "macro_f1": 0.903978,
+      "accuracy": 0.898148,
+      "brier": 0.177947,
+      "temperature": 0.4,
+      "parts": [
+        "tfidf",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.461963,
+      "macro_f1": 0.857753,
+      "accuracy": 0.851852,
+      "brier": 0.21173,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf",
+        "folder"
+      ]
+    },
+    {
+      "loss": 0.463864,
+      "macro_f1": 0.908772,
+      "accuracy": 0.907407,
+      "brier": 0.179318,
+      "temperature": 0.4,
+      "parts": [
+        "posts",
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.480972,
+      "macro_f1": 0.860215,
+      "accuracy": 0.851852,
+      "brier": 0.219674,
+      "temperature": 0.25,
+      "parts": [
+        "folder",
+        "posts"
+      ]
+    },
+    {
+      "loss": 0.484896,
+      "macro_f1": 0.903978,
+      "accuracy": 0.898148,
+      "brier": 0.187091,
+      "temperature": 0.4,
+      "parts": [
+        "posts",
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.494399,
+      "macro_f1": 0.90046,
+      "accuracy": 0.898148,
+      "brier": 0.186711,
+      "temperature": 0.65,
+      "parts": [
+        "guided",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.497878,
+      "macro_f1": 0.869883,
+      "accuracy": 0.87037,
+      "brier": 0.212894,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf",
+        "posts",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.546258,
+      "macro_f1": 0.869883,
+      "accuracy": 0.87037,
+      "brier": 0.222398,
+      "temperature": 0.4,
+      "parts": [
+        "tfidf",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.546293,
+      "macro_f1": 0.903978,
+      "accuracy": 0.898148,
+      "brier": 0.192945,
+      "temperature": 0.65,
+      "parts": [
+        "guided"
+      ]
+    },
+    {
+      "loss": 0.571626,
+      "macro_f1": 0.838678,
+      "accuracy": 0.824074,
+      "brier": 0.266978,
+      "temperature": 0.5,
+      "parts": [
+        "folder"
+      ]
+    },
+    {
+      "loss": 0.58742,
+      "macro_f1": 0.869883,
+      "accuracy": 0.87037,
+      "brier": 0.232168,
+      "temperature": 0.4,
+      "parts": [
+        "posts",
+        "plain"
+      ]
+    },
+    {
+      "loss": 0.658502,
+      "macro_f1": 0.869883,
+      "accuracy": 0.87037,
+      "brier": 0.241283,
+      "temperature": 0.8,
+      "parts": [
+        "plain"
+      ]
+    },
+    {
+      "loss": 1.081721,
+      "macro_f1": 0.544974,
+      "accuracy": 0.564815,
+      "brier": 0.543845,
+      "temperature": 0.2,
+      "parts": [
+        "tfidf",
+        "posts"
+      ]
+    },
+    {
+      "loss": 1.221362,
+      "macro_f1": 0.58602,
+      "accuracy": 0.611111,
+      "brier": 0.57134,
+      "temperature": 0.3,
+      "parts": [
+        "tfidf"
+      ]
+    },
+    {
+      "loss": 1.654618,
+      "macro_f1": 0.366128,
+      "accuracy": 0.425926,
+      "brier": 0.724669,
+      "temperature": 0.3,
+      "parts": [
+        "posts"
+      ]
+    }
+  ],
+  "errors": [
+    [
+      "21",
+      "machine-learning",
+      "data-engineering",
+      "Finch",
+      "Finch"
+    ],
+    [
+      "32",
+      "ai-research",
+      "machine-learning",
+      "Juniper",
+      "Juniper"
+    ],
+    [
+      "40",
+      "ai-engineering",
+      "none",
+      "Cedar",
+      "Juniper"
+    ],
+    [
+      "51",
+      "machine-learning",
+      "ai-engineering",
+      "Pebble",
+      "Pebble"
+    ],
+    [
+      "50",
+      "ai-engineering",
+      "none",
+      "Scout",
+      "Scout"
+    ],
+    [
+      "62",
+      "ai-research",
+      "ai-engineering",
+      "Marigold",
+      "Marigold"
+    ],
+    [
+      "107",
+      "ai-programs",
+      "none",
+      "Drift",
+      "Drift"
+    ]
+  ],
+  "roles": {
+    "ai-programs": {
+      "threshold": 6.377,
+      "people": 12,
+      "first": 11,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 4,
+      "missed": 3
+    },
+    "data-science": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 12,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 4,
+      "missed": 3
+    },
+    "ai-engineering": {
+      "threshold": 4.6316,
+      "people": 12,
+      "first": 10,
+      "lead": 11,
+      "negative": 123,
+      "false_pass": 5,
+      "missed": 8
+    },
+    "machine-learning": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 10,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 2,
+      "missed": 4
+    },
+    "data-analytics": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 12,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 1,
+      "missed": 3
+    },
+    "security": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 12,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 3,
+      "missed": 3
+    },
+    "data-engineering": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 12,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 3,
+      "missed": 3
+    },
+    "ai-research": {
+      "threshold": 1e-05,
+      "people": 12,
+      "first": 10,
+      "lead": 12,
+      "negative": 123,
+      "false_pass": 2,
+      "missed": 1
+    }
+  }
+}

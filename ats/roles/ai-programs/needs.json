@@ -1,0 +1,316 @@
+{
+  "order": 0,
+  "title": "AI programs and automation",
+  "needs": [
+    {
+      "name": "Automate a repeated business task",
+      "experienced": {
+        "companies": 15,
+        "required": 15,
+        "preferred": 0,
+        "lift": 2.461
+      },
+      "student": {
+        "companies": 21,
+        "required": 19,
+        "preferred": 2,
+        "lift": 5.9
+      }
+    },
+    {
+      "name": "Teach staff to use an assistant",
+      "experienced": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 3.076
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 1.463
+      }
+    },
+    {
+      "name": "Measure adoption after rollout",
+      "experienced": {
+        "companies": 21,
+        "required": 20,
+        "preferred": 1,
+        "lift": 1.952
+      },
+      "student": {
+        "companies": 22,
+        "required": 22,
+        "preferred": 0,
+        "lift": 3.979
+      }
+    },
+    {
+      "name": "Identify where AI could help a team",
+      "experienced": {
+        "companies": 16,
+        "required": 16,
+        "preferred": 0,
+        "lift": 1.886
+      },
+      "student": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 2.029
+      }
+    },
+    {
+      "name": "Pilot an assistant with end users",
+      "experienced": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 3.549
+      },
+      "student": {
+        "companies": 9,
+        "required": 9,
+        "preferred": 0,
+        "lift": 26.818
+      }
+    },
+    {
+      "name": "Map the steps in a business process",
+      "experienced": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 5.768
+      },
+      "student": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 4.981
+      }
+    },
+    {
+      "name": "Route exceptions to a person",
+      "experienced": {
+        "companies": 15,
+        "required": 15,
+        "preferred": 0,
+        "lift": 2.074
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 1.49
+      }
+    },
+    {
+      "name": "Quantify manual effort saved",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 2.233
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 4.597
+      }
+    },
+    {
+      "name": "Create reusable prompt guides",
+      "experienced": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 1.709
+      },
+      "student": {
+        "companies": 6,
+        "required": 3,
+        "preferred": 3,
+        "lift": 1.707
+      }
+    },
+    {
+      "name": "Connect an assistant to office systems",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 2.036
+      },
+      "student": {
+        "companies": 21,
+        "required": 17,
+        "preferred": 4,
+        "lift": 5.13
+      }
+    },
+    {
+      "name": "Document operating instructions",
+      "experienced": {
+        "companies": 18,
+        "required": 18,
+        "preferred": 0,
+        "lift": 1.544
+      },
+      "student": {
+        "companies": 24,
+        "required": 24,
+        "preferred": 0,
+        "lift": 2.394
+      }
+    },
+    {
+      "name": "Compare AI products for a business task",
+      "experienced": {
+        "companies": 16,
+        "required": 16,
+        "preferred": 0,
+        "lift": 1.783
+      },
+      "student": {
+        "companies": 20,
+        "required": 20,
+        "preferred": 0,
+        "lift": 2.209
+      }
+    },
+    {
+      "name": "Check automated output for errors",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 1.648
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 1.532
+      }
+    },
+    {
+      "name": "Protect team data when using AI",
+      "experienced": {
+        "companies": 9,
+        "required": 6,
+        "preferred": 3,
+        "lift": 1.989
+      },
+      "student": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 3.952
+      }
+    },
+    {
+      "name": "Collect feedback from pilot users",
+      "experienced": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 2.163
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 2.145
+      }
+    },
+    {
+      "name": "Turn team needs into a rollout plan",
+      "experienced": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 3.741
+      },
+      "student": {
+        "companies": 4,
+        "required": 3,
+        "preferred": 1,
+        "lift": 2.063
+      }
+    },
+    {
+      "name": "Route forms and reminders between teams",
+      "experienced": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 2.538
+      },
+      "student": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 4.172
+      }
+    },
+    {
+      "name": "Track progress with an operations report",
+      "experienced": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 1.442
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 2.682
+      }
+    },
+    {
+      "name": "Build a bot for internal questions",
+      "experienced": {
+        "companies": 3,
+        "required": 1,
+        "preferred": 2,
+        "lift": 1.775
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 5.364
+      }
+    },
+    {
+      "name": "Coordinate a rollout across departments",
+      "experienced": {
+        "companies": 20,
+        "required": 19,
+        "preferred": 1,
+        "lift": 1.317
+      },
+      "student": {
+        "companies": 14,
+        "required": 13,
+        "preferred": 1,
+        "lift": 1.257
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 60,
+    "companies": 26,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 55,
+    "companies": 53,
+    "borrowed": false
+  }
+}

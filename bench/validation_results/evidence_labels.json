@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "81475682",
+    "role": "security",
+    "questions": [
+      "Recognize and report deceptive messages",
+      "Inspect logs for threats"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "12451762",
+    "role": "data-analytics",
+    "questions": [
+      "Analyze financial performance",
+      "Maintain a semantic reporting layer"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "88399681",
+    "role": "data-science",
+    "questions": [
+      "Model time until an event",
+      "Segment users by behavior"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "22151434",
+    "role": "data-engineering",
+    "questions": [
+      "Load and maintain a warehouse",
+      "Migrate old datasets to a new platform"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "87075646",
+    "role": "ai-research",
+    "questions": [
+      "Measure variability across runs",
+      "Study alignment and safety"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "51341419",
+    "role": "security",
+    "questions": [
+      "Recognize and report deceptive messages",
+      "Write rules for suspicious events"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "82353574",
+    "role": "machine-learning",
+    "questions": [
+      "Reduce compute cost of inference",
+      "Train a prediction model on examples"
+    ],
+    "rules": "10",
+    "astra": "11",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "70811940",
+    "role": "ai-programs",
+    "questions": [
+      "Map the steps in a business process",
+      "Route exceptions to a person"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "68088110",
+    "role": "machine-learning",
+    "questions": [
+      "Learn to rank or recommend items",
+      "Build repeatable training pipelines"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "82314288",
+    "role": "ai-engineering",
+    "questions": [
+      "Implement an agent that plans and acts",
+      "Build a test set and grade model answers"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "19500816",
+    "role": "ai-programs",
+    "questions": [
+      "Route exceptions to a person",
+      "Measure adoption after rollout"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "84912981",
+    "role": "security",
+    "questions": [
+      "Analyze threat intelligence",
+      "Audit cloud configuration"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "10"
+  },
+  {
+    "id": "54793711",
+    "role": "machine-learning",
+    "questions": [
+      "Balance speed against model performance",
+      "Serve predictions on new requests"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "77885859",
+    "role": "machine-learning",
+    "questions": [
+      "Adapt a pretrained model",
+      "Build a classifier for labeled inputs"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "64587145",
+    "role": "data-analytics",
+    "questions": [
+      "Query and join multiple tables",
+      "Reconcile totals to source records"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "11"
+  },
+  {
+    "id": "45531761",
+    "role": "ai-research",
+    "questions": [
+      "Investigate learning algorithms",
+      "Write a research paper or preprint"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "87928156",
+    "role": "ai-research",
+    "questions": [
+      "Report findings to a research group",
+      "Investigate scaling behavior"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "70138505",
+    "role": "ai-engineering",
+    "questions": [
+      "Retrieve passages before answering",
+      "Convert speech into actionable requests"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "58686517",
+    "role": "security",
+    "questions": [
+      "Measure noisy detections",
+      "Inspect logs for threats"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "28987593",
+    "role": "data-analytics",
+    "questions": [
+      "Collect reporting requirements",
+      "Automate recurring reports"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "52455401",
+    "role": "machine-learning",
+    "questions": [
+      "Engineer features for prediction",
+      "Reduce compute cost of inference"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "25373307",
+    "role": "data-engineering",
+    "questions": [
+      "Build a pipeline from source to table",
+      "Handle evolving schemas"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "79357712",
+    "role": "ai-programs",
+    "questions": [
+      "Document operating instructions",
+      "Protect team data when using AI"
+    ],
+    "rules": "10",
+    "astra": "11",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "58667557",
+    "role": "data-engineering",
+    "questions": [
+      "Trace data lineage",
+      "Replay failed batches safely"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "65980908",
+    "role": "data-science",
+    "questions": [
+      "Model risk with probability distributions",
+      "Choose a sample size for a study"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "67783116",
+    "role": "data-engineering",
+    "questions": [
+      "Optimize query execution",
+      "Publish datasets for downstream consumers"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "88328072",
+    "role": "ai-engineering",
+    "questions": [
+      "Catch regressions from real failures",
+      "Ground generated answers in sources"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "71860520",
+    "role": "ai-programs",
+    "questions": [
+      "Map the steps in a business process",
+      "Automate a repeated business task"
+    ],
+    "rules": "00",
+    "astra": "11",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "37587427",
+    "role": "machine-learning",
+    "questions": [
+      "Measure precision and recall",
+      "Learn to rank or recommend items"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "39213532",
+    "role": "ai-programs",
+    "questions": [
+      "Automate a repeated business task",
+      "Turn team needs into a rollout plan"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "74219614",
+    "role": "security",
+    "questions": [
+      "Recognize and report deceptive messages",
+      "Verify a fix after code review"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "01"
+  },
+  {
+    "id": "17324342",
+    "role": "data-engineering",
+    "questions": [
+      "Ingest records from multiple sources",
+      "Optimize query execution"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "44813304",
+    "role": "ai-programs",
+    "questions": [
+      "Identify where AI could help a team",
+      "Map the steps in a business process"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "24916931",
+    "role": "ai-engineering",
+    "questions": [
+      "Coordinate multiple actions in a workflow",
+      "Discover a customer problem and implement a fix"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "00",
+    "haiku": "01"
+  },
+  {
+    "id": "71590831",
+    "role": "ai-engineering",
+    "questions": [
+      "Route uncertain answers to a reviewer",
+      "Call tools and verify their results"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "65666532",
+    "role": "ai-research",
+    "questions": [
+      "Measure variability across runs",
+      "Investigate scaling behavior"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "24881982",
+    "role": "data-engineering",
+    "questions": [
+      "Schedule and coordinate recurring jobs",
+      "Load and maintain a warehouse"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "10853592",
+    "role": "data-science",
+    "questions": [
+      "Explore distributions before modeling",
+      "Clean and join study datasets"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "10"
+  },
+  {
+    "id": "77335636",
+    "role": "data-analytics",
+    "questions": [
+      "Create self-service reports",
+      "Compare customer cohorts"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "79729591",
+    "role": "machine-learning",
+    "questions": [
+      "Build neural network architectures",
+      "Build a classifier for labeled inputs"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "10593794",
+    "role": "data-analytics",
+    "questions": [
+      "Explain a finding to business stakeholders",
+      "Track business performance over time"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "53410296",
+    "role": "ai-research",
+    "questions": [
+      "Study learning from rewards",
+      "Report findings to a research group"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "32410232",
+    "role": "data-science",
+    "questions": [
+      "Estimate how an intervention changes outcomes",
+      "Choose a sample size for a study"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "46643285",
+    "role": "data-science",
+    "questions": [
+      "Test whether a change is statistically significant",
+      "Segment users by behavior"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "65210329",
+    "role": "ai-programs",
+    "questions": [
+      "Collect feedback from pilot users",
+      "Track progress with an operations report"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "11"
+  },
+  {
+    "id": "85467235",
+    "role": "data-engineering",
+    "questions": [
+      "Handle delayed or missing data",
+      "Check table quality after loading"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "86425794",
+    "role": "ai-research",
+    "questions": [
+      "Compare against established baselines",
+      "Investigate learning algorithms"
+    ],
+    "rules": "10",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "11"
+  },
+  {
+    "id": "16698787",
+    "role": "data-engineering",
+    "questions": [
+      "Load and maintain a warehouse",
+      "Optimize query execution"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "69740007",
+    "role": "ai-engineering",
+    "questions": [
+      "Extract structured fields from documents",
+      "Track response time under load"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "68291993",
+    "role": "data-science",
+    "questions": [
+      "Fit and interpret a regression",
+      "Design a controlled test and choose its outcome"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "32435789",
+    "role": "data-science",
+    "questions": [
+      "Fit and interpret a regression",
+      "Forecast outcomes over time"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "17154605",
+    "role": "data-engineering",
+    "questions": [
+      "Migrate old datasets to a new platform",
+      "Process large batches across machines"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "80175467",
+    "role": "data-analytics",
+    "questions": [
+      "Create self-service reports",
+      "Measure operational demand and capacity"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "40974368",
+    "role": "security",
+    "questions": [
+      "Review access permissions and remove excess",
+      "Investigate and contain an incident"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "62812749",
+    "role": "ai-research",
+    "questions": [
+      "Study the effect of training examples",
+      "Study alignment and safety"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "20653034",
+    "role": "machine-learning",
+    "questions": [
+      "Train a prediction model on examples",
+      "Engineer features for prediction"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "41642076",
+    "role": "ai-research",
+    "questions": [
+      "Write a research paper or preprint",
+      "Compare against established baselines"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "24058159",
+    "role": "data-analytics",
+    "questions": [
+      "Summarize spreadsheets for analysis",
+      "Analyze a conversion funnel"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "37151785",
+    "role": "ai-programs",
+    "questions": [
+      "Route forms and reminders between teams",
+      "Create reusable prompt guides"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "10"
+  },
+  {
+    "id": "64770547",
+    "role": "ai-programs",
+    "questions": [
+      "Coordinate a rollout across departments",
+      "Check automated output for errors"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "81387160",
+    "role": "data-engineering",
+    "questions": [
+      "Ingest records from multiple sources",
+      "Track changes and load increments"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "50608048",
+    "role": "data-science",
+    "questions": [
+      "Explore distributions before modeling",
+      "Segment users by behavior"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "11526967",
+    "role": "data-analytics",
+    "questions": [
+      "Analyze a conversion funnel",
+      "Maintain a semantic reporting layer"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "86826752",
+    "role": "ai-research",
+    "questions": [
+      "Propose a new learning method",
+      "Report findings to a research group"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "45681201",
+    "role": "machine-learning",
+    "questions": [
+      "Balance speed against model performance",
+      "Build neural network architectures"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "63194605",
+    "role": "ai-engineering",
+    "questions": [
+      "Run a conversational assistant",
+      "Catch regressions from real failures"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "65256330",
+    "role": "ai-programs",
+    "questions": [
+      "Automate a repeated business task",
+      "Build a bot for internal questions"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "00"
+  },
+  {
+    "id": "87667601",
+    "role": "machine-learning",
+    "questions": [
+      "Build repeatable training pipelines",
+      "Refresh a model as data changes"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "68687110",
+    "role": "ai-programs",
+    "questions": [
+      "Compare AI products for a business task",
+      "Connect an assistant to office systems"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "50599747",
+    "role": "ai-research",
+    "questions": [
+      "Probe learned representations",
+      "Build experimental research infrastructure"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "72066698",
+    "role": "ai-engineering",
+    "questions": [
+      "Retrieve passages before answering",
+      "Build a test set and grade model answers"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "85707409",
+    "role": "ai-research",
+    "questions": [
+      "Write a research paper or preprint",
+      "Isolate a component with an ablation"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "26859638",
+    "role": "ai-programs",
+    "questions": [
+      "Build a bot for internal questions",
+      "Document operating instructions"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "60311434",
+    "role": "data-science",
+    "questions": [
+      "Fit and interpret a regression",
+      "Segment users by behavior"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "78675668",
+    "role": "security",
+    "questions": [
+      "Model threats to a design",
+      "Recognize and report deceptive messages"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "01"
+  },
+  {
+    "id": "87527802",
+    "role": "security",
+    "questions": [
+      "Verify a fix after code review",
+      "Investigate and contain an incident"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "22891373",
+    "role": "security",
+    "questions": [
+      "Check defensive controls against policy",
+      "Review access permissions and remove excess"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "00"
+  },
+  {
+    "id": "45724821",
+    "role": "data-science",
+    "questions": [
+      "Measure relationships between variables",
+      "Check sensitivity to assumptions"
+    ],
+    "rules": "01",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "01"
+  },
+  {
+    "id": "35972221",
+    "role": "machine-learning",
+    "questions": [
+      "Engineer features for prediction",
+      "Reduce compute cost of inference"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "83845685",
+    "role": "ai-engineering",
+    "questions": [
+      "Index documents for semantic search",
+      "Discover a customer problem and implement a fix"
+    ],
+    "rules": "00",
+    "astra": "01",
+    "sonnet": "00",
+    "haiku": "01"
+  },
+  {
+    "id": "48594444",
+    "role": "security",
+    "questions": [
+      "Write rules for suspicious events",
+      "Document an incident response procedure"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "79844659",
+    "role": "ai-engineering",
+    "questions": [
+      "Index documents for semantic search",
+      "Route uncertain answers to a reviewer"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "74928130",
+    "role": "machine-learning",
+    "questions": [
+      "Serve predictions on new requests",
+      "Adapt a pretrained model"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "85524385",
+    "role": "security",
+    "questions": [
+      "Review access permissions and remove excess",
+      "Test recovery procedures"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "10"
+  },
+  {
+    "id": "26315345",
+    "role": "data-analytics",
+    "questions": [
+      "Analyze financial performance",
+      "Explain a finding to business stakeholders"
+    ],
+    "rules": "10",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "51610104",
+    "role": "data-engineering",
+    "questions": [
+      "Transform raw records into modeled datasets",
+      "Load and maintain a warehouse"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "13953931",
+    "role": "ai-engineering",
+    "questions": [
+      "Convert speech into actionable requests",
+      "Ground generated answers in sources"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "35213550",
+    "role": "data-science",
+    "questions": [
+      "Model time until an event",
+      "Analyze patterns in observational data"
+    ],
+    "rules": "10",
+    "astra": "11",
+    "sonnet": "11",
+    "haiku": "11"
+  },
+  {
+    "id": "46010947",
+    "role": "ai-research",
+    "questions": [
+      "Design a research evaluation suite",
+      "Test a hypothesis about model behavior"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "24414681",
+    "role": "ai-engineering",
+    "questions": [
+      "Run a conversational assistant",
+      "Generate drafts or summaries for review"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "18595172",
+    "role": "data-analytics",
+    "questions": [
+      "Summarize spreadsheets for analysis",
+      "Measure operational demand and capacity"
+    ],
+    "rules": "00",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "55604653",
+    "role": "data-science",
+    "questions": [
+      "Segment users by behavior",
+      "Quantify uncertainty in an estimate"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "40818681",
+    "role": "security",
+    "questions": [
+      "Investigate and contain an incident",
+      "Teach staff safe practices"
+    ],
+    "rules": "00",
+    "astra": "00",
+    "sonnet": "00",
+    "haiku": "00"
+  },
+  {
+    "id": "27085264",
+    "role": "data-engineering",
+    "questions": [
+      "Trace data lineage",
+      "Partition large tables for efficient reads"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  },
+  {
+    "id": "66603492",
+    "role": "data-analytics",
+    "questions": [
+      "Build a dashboard for decision makers",
+      "Analyze a conversion funnel"
+    ],
+    "rules": "10",
+    "astra": "10",
+    "sonnet": "10",
+    "haiku": "10"
+  },
+  {
+    "id": "70328006",
+    "role": "data-analytics",
+    "questions": [
+      "Measure operational demand and capacity",
+      "Visualize trends for an audience"
+    ],
+    "rules": "01",
+    "astra": "01",
+    "sonnet": "01",
+    "haiku": "01"
+  }
+]

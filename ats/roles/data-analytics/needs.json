@@ -1,0 +1,316 @@
+{
+  "order": 4,
+  "title": "Data analytics",
+  "needs": [
+    {
+      "name": "Build a dashboard for decision makers",
+      "experienced": {
+        "companies": 32,
+        "required": 32,
+        "preferred": 0,
+        "lift": 2.736
+      },
+      "student": {
+        "companies": 29,
+        "required": 29,
+        "preferred": 0,
+        "lift": 4.103
+      }
+    },
+    {
+      "name": "Track business performance over time",
+      "experienced": {
+        "companies": 20,
+        "required": 20,
+        "preferred": 0,
+        "lift": 5.224
+      },
+      "student": {
+        "companies": 7,
+        "required": 6,
+        "preferred": 1,
+        "lift": 6.292
+      }
+    },
+    {
+      "name": "Automate recurring reports",
+      "experienced": {
+        "companies": 39,
+        "required": 39,
+        "preferred": 0,
+        "lift": 2.331
+      },
+      "student": {
+        "companies": 27,
+        "required": 27,
+        "preferred": 0,
+        "lift": 3.388
+      }
+    },
+    {
+      "name": "Visualize trends for an audience",
+      "experienced": {
+        "companies": 30,
+        "required": 30,
+        "preferred": 0,
+        "lift": 2.133
+      },
+      "student": {
+        "companies": 40,
+        "required": 36,
+        "preferred": 4,
+        "lift": 3.108
+      }
+    },
+    {
+      "name": "Explain a finding to business stakeholders",
+      "experienced": {
+        "companies": 40,
+        "required": 40,
+        "preferred": 0,
+        "lift": 1.403
+      },
+      "student": {
+        "companies": 29,
+        "required": 29,
+        "preferred": 0,
+        "lift": 1.463
+      }
+    },
+    {
+      "name": "Recommend an operational change from data",
+      "experienced": {
+        "companies": 40,
+        "required": 37,
+        "preferred": 3,
+        "lift": 1.678
+      },
+      "student": {
+        "companies": 28,
+        "required": 27,
+        "preferred": 1,
+        "lift": 1.644
+      }
+    },
+    {
+      "name": "Query and join multiple tables",
+      "experienced": {
+        "companies": 33,
+        "required": 33,
+        "preferred": 0,
+        "lift": 1.122
+      },
+      "student": {
+        "companies": 26,
+        "required": 26,
+        "preferred": 0,
+        "lift": 1.011
+      }
+    },
+    {
+      "name": "Reconcile totals to source records",
+      "experienced": {
+        "companies": 18,
+        "required": 18,
+        "preferred": 0,
+        "lift": 3.964
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 5.393
+      }
+    },
+    {
+      "name": "Analyze a conversion funnel",
+      "experienced": {
+        "companies": 11,
+        "required": 11,
+        "preferred": 0,
+        "lift": 3.105
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 1.258
+      }
+    },
+    {
+      "name": "Compare customer cohorts",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 1.94
+      },
+      "student": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 1.398
+      }
+    },
+    {
+      "name": "Investigate a change in business results",
+      "experienced": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 2.587
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 3.146
+      }
+    },
+    {
+      "name": "Maintain a semantic reporting layer",
+      "experienced": {
+        "companies": 15,
+        "required": 13,
+        "preferred": 2,
+        "lift": 3.044
+      },
+      "student": {
+        "companies": 2,
+        "required": 2,
+        "preferred": 0,
+        "lift": 4.719
+      }
+    },
+    {
+      "name": "Model tables for business reporting",
+      "experienced": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 4.158
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 12.583
+      }
+    },
+    {
+      "name": "Standardize metric definitions",
+      "experienced": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 6.468
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 4.194
+      }
+    },
+    {
+      "name": "Review data quality before reporting",
+      "experienced": {
+        "companies": 18,
+        "required": 18,
+        "preferred": 0,
+        "lift": 1.463
+      },
+      "student": {
+        "companies": 16,
+        "required": 16,
+        "preferred": 0,
+        "lift": 2.609
+      }
+    },
+    {
+      "name": "Collect reporting requirements",
+      "experienced": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 2.239
+      },
+      "student": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 3.009
+      }
+    },
+    {
+      "name": "Create self-service reports",
+      "experienced": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 1.006
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 1.573
+      }
+    },
+    {
+      "name": "Summarize spreadsheets for analysis",
+      "experienced": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 4.704
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 7.865
+      }
+    },
+    {
+      "name": "Analyze financial performance",
+      "experienced": {
+        "companies": 21,
+        "required": 21,
+        "preferred": 0,
+        "lift": 1.735
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 1.85
+      }
+    },
+    {
+      "name": "Measure operational demand and capacity",
+      "experienced": {
+        "companies": 14,
+        "required": 12,
+        "preferred": 2,
+        "lift": 1.329
+      },
+      "student": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 1.618
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 115,
+    "companies": 45,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 48,
+    "companies": 46,
+    "borrowed": false
+  }
+}

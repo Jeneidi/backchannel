@@ -1,0 +1,14 @@
+{
+  "method": "shares",
+  "reliability": {
+    "close": 0.698019801980198,
+    "split": 0.9086021505376344,
+    "strong": 0.953125,
+    "clear": 0.953125
+  },
+  "winner_only": [
+    "data-science",
+    "machine-learning",
+    "data-engineering"
+  ]
+}

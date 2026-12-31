@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Python",
+    "experienced": {
+      "companies": 29,
+      "required": 29,
+      "preferred": 0,
+      "lift": 1.025
+    },
+    "student": {
+      "companies": 34,
+      "required": 29,
+      "preferred": 5,
+      "lift": 1.271
+    }
+  },
+  {
+    "name": "PyTorch",
+    "experienced": {
+      "companies": 26,
+      "required": 25,
+      "preferred": 1,
+      "lift": 6.739
+    },
+    "student": {
+      "companies": 23,
+      "required": 15,
+      "preferred": 8,
+      "lift": 5.971
+    }
+  },
+  {
+    "name": "TensorFlow",
+    "experienced": {
+      "companies": 20,
+      "required": 19,
+      "preferred": 1,
+      "lift": 11.532
+    },
+    "student": {
+      "companies": 18,
+      "required": 12,
+      "preferred": 6,
+      "lift": 7.654
+    }
+  },
+  {
+    "name": "JAX",
+    "experienced": {
+      "companies": 5,
+      "required": 5,
+      "preferred": 0,
+      "lift": 3.089
+    },
+    "student": {
+      "companies": 6,
+      "required": 6,
+      "preferred": 0,
+      "lift": 4.23
+    }
+  },
+  {
+    "name": "CUDA",
+    "experienced": {
+      "companies": 6,
+      "required": 3,
+      "preferred": 3,
+      "lift": 5.242
+    },
+    "student": {
+      "companies": 5,
+      "required": 2,
+      "preferred": 3,
+      "lift": 12.689
+    }
+  },
+  {
+    "name": "scikit-learn",
+    "experienced": {
+      "companies": 8,
+      "required": 7,
+      "preferred": 1,
+      "lift": 14.826
+    },
+    "student": {
+      "companies": 14,
+      "required": 7,
+      "preferred": 7,
+      "lift": 6.679
+    }
+  },
+  {
+    "name": "ONNX",
+    "experienced": {
+      "companies": 3,
+      "required": 2,
+      "preferred": 1,
+      "lift": 16.474
+    },
+    "student": {
+      "companies": 1,
+      "required": 0,
+      "preferred": 1,
+      "lift": 16.919
+    }
+  },
+  {
+    "name": "Kubernetes",
+    "experienced": {
+      "companies": 9,
+      "required": 6,
+      "preferred": 3,
+      "lift": 0.876
+    },
+    "student": {
+      "companies": 3,
+      "required": 1,
+      "preferred": 2,
+      "lift": 3.76
+    }
+  },
+  {
+    "name": "Docker",
+    "experienced": {
+      "companies": 6,
+      "required": 3,
+      "preferred": 3,
+      "lift": 1.802
+    },
+    "student": {
+      "companies": 3,
+      "required": 2,
+      "preferred": 1,
+      "lift": 3.76
+    }
+  },
+  {
+    "name": "AWS",
+    "experienced": {
+      "companies": 12,
+      "required": 10,
+      "preferred": 2,
+      "lift": 0.878
+    },
+    "student": {
+      "companies": 9,
+      "required": 5,
+      "preferred": 4,
+      "lift": 1.8
+    }
+  },
+  {
+    "name": "MLflow",
+    "experienced": {
+      "companies": 7,
+      "required": 5,
+      "preferred": 2,
+      "lift": 9.414
+    },
+    "student": {
+      "companies": 5,
+      "required": 4,
+      "preferred": 1,
+      "lift": 50.757
+    }
+  }
+]

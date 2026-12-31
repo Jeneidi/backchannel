@@ -1,0 +1,376 @@
+{
+  "order": 7,
+  "title": "AI research",
+  "needs": [
+    {
+      "name": "Reproduce a published model result",
+      "experienced": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 1.962
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 1.067
+      }
+    },
+    {
+      "name": "Isolate a component with an ablation",
+      "experienced": {
+        "companies": 8,
+        "required": 7,
+        "preferred": 1,
+        "lift": 9.0
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 4.267
+      }
+    },
+    {
+      "name": "Propose a new learning method",
+      "experienced": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 6.857
+      },
+      "student": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 8.533
+      }
+    },
+    {
+      "name": "Write a research paper or preprint",
+      "experienced": {
+        "companies": 26,
+        "required": 25,
+        "preferred": 1,
+        "lift": 2.602
+      },
+      "student": {
+        "companies": 17,
+        "required": 15,
+        "preferred": 2,
+        "lift": 6.621
+      }
+    },
+    {
+      "name": "Compare against established baselines",
+      "experienced": {
+        "companies": 24,
+        "required": 23,
+        "preferred": 1,
+        "lift": 2.222
+      },
+      "student": {
+        "companies": 10,
+        "required": 10,
+        "preferred": 0,
+        "lift": 4.513
+      }
+    },
+    {
+      "name": "Probe learned representations",
+      "experienced": {
+        "companies": 12,
+        "required": 12,
+        "preferred": 0,
+        "lift": 2.737
+      },
+      "student": {
+        "companies": 5,
+        "required": 5,
+        "preferred": 0,
+        "lift": 6.4
+      }
+    },
+    {
+      "name": "Test a hypothesis about model behavior",
+      "experienced": {
+        "companies": 16,
+        "required": 16,
+        "preferred": 0,
+        "lift": 2.72
+      },
+      "student": {
+        "companies": 8,
+        "required": 8,
+        "preferred": 0,
+        "lift": 4.174
+      }
+    },
+    {
+      "name": "Design a learning objective",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 2.286
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 10.667
+      }
+    },
+    {
+      "name": "Measure variability across runs",
+      "experienced": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 4.0
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 10.667
+      }
+    },
+    {
+      "name": "Study learning from rewards",
+      "experienced": {
+        "companies": 27,
+        "required": 25,
+        "preferred": 2,
+        "lift": 2.309
+      },
+      "student": {
+        "companies": 18,
+        "required": 17,
+        "preferred": 1,
+        "lift": 2.598
+      }
+    },
+    {
+      "name": "Study alignment and safety",
+      "experienced": {
+        "companies": 19,
+        "required": 17,
+        "preferred": 2,
+        "lift": 1.633
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 3.556
+      }
+    },
+    {
+      "name": "Investigate scaling behavior",
+      "experienced": {
+        "companies": 3,
+        "required": 3,
+        "preferred": 0,
+        "lift": 4.571
+      },
+      "student": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 21.333
+      }
+    },
+    {
+      "name": "Evaluate a foundation model",
+      "experienced": {
+        "companies": 24,
+        "required": 24,
+        "preferred": 0,
+        "lift": 2.985
+      },
+      "student": {
+        "companies": 15,
+        "required": 15,
+        "preferred": 0,
+        "lift": 13.128
+      }
+    },
+    {
+      "name": "Develop self-supervised learning methods",
+      "experienced": {
+        "companies": 1,
+        "required": 1,
+        "preferred": 0,
+        "lift": 4.0
+      },
+      "student": {
+        "companies": 0,
+        "required": 0,
+        "preferred": 0,
+        "lift": 1.185
+      }
+    },
+    {
+      "name": "Study the effect of training examples",
+      "experienced": {
+        "companies": 13,
+        "required": 13,
+        "preferred": 0,
+        "lift": 3.862
+      },
+      "student": {
+        "companies": 4,
+        "required": 3,
+        "preferred": 1,
+        "lift": 17.778
+      }
+    },
+    {
+      "name": "Design a research evaluation suite",
+      "experienced": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 1.123
+      },
+      "student": {
+        "companies": 4,
+        "required": 4,
+        "preferred": 0,
+        "lift": 6.667
+      }
+    },
+    {
+      "name": "Study optimization dynamics",
+      "experienced": {
+        "companies": 23,
+        "required": 21,
+        "preferred": 2,
+        "lift": 1.574
+      },
+      "student": {
+        "companies": 12,
+        "required": 11,
+        "preferred": 1,
+        "lift": 3.225
+      }
+    },
+    {
+      "name": "Report findings to a research group",
+      "experienced": {
+        "companies": 15,
+        "required": 14,
+        "preferred": 1,
+        "lift": 3.282
+      },
+      "student": {
+        "companies": 7,
+        "required": 7,
+        "preferred": 0,
+        "lift": 7.111
+      }
+    },
+    {
+      "name": "Build experimental research infrastructure",
+      "experienced": {
+        "companies": 22,
+        "required": 22,
+        "preferred": 0,
+        "lift": 11.5
+      },
+      "student": {
+        "companies": 6,
+        "required": 6,
+        "preferred": 0,
+        "lift": 18.667
+      }
+    },
+    {
+      "name": "Investigate learning algorithms",
+      "experienced": {
+        "companies": 13,
+        "required": 12,
+        "preferred": 1,
+        "lift": 5.895
+      },
+      "student": {
+        "companies": 12,
+        "required": 10,
+        "preferred": 2,
+        "lift": 5.333
+      }
+    },
+    {
+      "name": "Compare model behavior under controlled input changes",
+      "student": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      },
+      "experienced": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      }
+    },
+    {
+      "name": "Check a finding across conditions or repeated splits",
+      "student": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      },
+      "experienced": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      }
+    },
+    {
+      "name": "Analyze failures to explain a method's limits",
+      "student": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      },
+      "experienced": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      }
+    },
+    {
+      "name": "Document a model study and its limitations",
+      "student": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      },
+      "experienced": {
+        "companies": 0,
+        "preferred": 0,
+        "required": 0,
+        "lift": 0
+      }
+    }
+  ],
+  "experienced": {
+    "posts": 188,
+    "companies": 37,
+    "borrowed": false
+  },
+  "student": {
+    "posts": 41,
+    "companies": 28,
+    "borrowed": false
+  }
+}

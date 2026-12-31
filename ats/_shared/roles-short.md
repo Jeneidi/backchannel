@@ -1,0 +1,10 @@
+Decide by the WORK the person did (projects and jobs), what they produced and how they judged it. Ignore job titles, course names, clubs and tool lists.
+ai-programs: brings existing AI into how a team or business works. Output: a changed process, a pilot, training, a no-code or light automation, adoption and time-saved numbers. Comparing writing assistants for staff corrections or choosing one for rollout belongs here, even with a controlled trial. An ordinary digitized approval form alone may have no AI component.
+ai-engineering: builds software around existing models: agents, retrieval, tool calling, prompts, guardrails, evaluation of an LLM application, serving. The model is used, not trained. Output: a working AI application or its tests.
+machine-learning: ships a model trained or tuned to predict, rank or classify new cases, including the work to serve and monitor it.
+data-science: answers a question with statistics or experiments, including forecasts and fitted models used to estimate an effect or inform a decision.
+data-analytics: delivers a report, metric or dashboard that others use to track what happened, reconcile numbers or choose an action.
+data-engineering: moves and shapes data reliably: pipelines, warehouses, streaming, schemas, quality checks, backfills, orchestration. Output: tables and pipelines others use.
+security: finds, prevents or responds to attacks: testing, detection, hardening, access control, incident work, malware, also attacks on AI systems when attack and defence is the point. Ordinary delivery or reliability alerts alone are outside security.
+ai-research: asks an open question about models or learning and tests it: hypothesis, baselines, ablations, reproduction, paper. Output: evidence about a method.
+none: the main work is something else, such as general web, mobile or backend software, design, marketing, nursing, finance, or there is no relevant work beyond lists or vague intentions. Distinguish a focused unfinished study from a bare course name. Role fit and proof of completion are separate.

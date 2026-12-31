@@ -1,0 +1,2641 @@
+[
+  {
+    "id": 0,
+    "employer": 0,
+    "role": "none",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p8",
+        "p9",
+        "p2",
+        "p3"
+      ],
+      "plain": [
+        "p8",
+        "p9",
+        "p2",
+        "p3"
+      ],
+      "tfidf": [
+        "p5",
+        "p2",
+        "p10",
+        "p6"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 1,
+    "employer": 1,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p5",
+        "p0",
+        "p8"
+      ],
+      "plain": [
+        "p5",
+        "p0",
+        "p2",
+        "p9"
+      ],
+      "tfidf": [
+        "p3",
+        "p9",
+        "p7",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 2,
+    "employer": 2,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p2",
+        "p0",
+        "p1",
+        "p4"
+      ],
+      "tfidf": [
+        "p1",
+        "p6",
+        "p2",
+        "p9"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 1.0,
+    "plain": 0.0
+  },
+  {
+    "id": 3,
+    "employer": 3,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p9",
+        "p11",
+        "p10"
+      ],
+      "plain": [
+        "p3",
+        "p9",
+        "p11",
+        "p10"
+      ],
+      "tfidf": [
+        "p3",
+        "p11",
+        "p4",
+        "p8"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "ours": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 4,
+    "employer": 4,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p2",
+        "p9",
+        "p0",
+        "p4"
+      ],
+      "plain": [
+        "p4",
+        "p2",
+        "p10",
+        "p11"
+      ],
+      "tfidf": [
+        "p3",
+        "p6",
+        "p7",
+        "p9"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 1.0,
+    "tfidf": 0.0,
+    "plain": 0.0
+  },
+  {
+    "id": 5,
+    "employer": 5,
+    "role": "data-science",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p8",
+        "p1",
+        "p10",
+        "p6"
+      ],
+      "plain": [
+        "p6",
+        "p1",
+        "p8",
+        "p2"
+      ],
+      "tfidf": [
+        "p6",
+        "p9",
+        "p1",
+        "p2"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 6,
+    "employer": 6,
+    "role": "data-analytics",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p7"
+      ],
+      "plain": [
+        "p1",
+        "p7",
+        "p0",
+        "p2"
+      ],
+      "tfidf": [
+        "p9",
+        "p5",
+        "p11",
+        "p2"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 7,
+    "employer": 7,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p9",
+        "p10"
+      ],
+      "plain": [
+        "p0",
+        "p1",
+        "p9",
+        "p10"
+      ],
+      "tfidf": [
+        "p8",
+        "p0",
+        "p1",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "tfidf"
+    ],
+    "plain": 0.25,
+    "tfidf": 0.5,
+    "ours": 0.25
+  },
+  {
+    "id": 8,
+    "employer": 8,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p11",
+        "p3",
+        "p6",
+        "p5"
+      ],
+      "plain": [
+        "p6",
+        "p11",
+        "p5",
+        "p3"
+      ],
+      "tfidf": [
+        "p4",
+        "p0",
+        "p8",
+        "p11"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.0,
+    "ours": 1.0
+  },
+  {
+    "id": 9,
+    "employer": 9,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p5",
+        "p7",
+        "p6",
+        "p10"
+      ],
+      "plain": [
+        "p5",
+        "p7",
+        "p10",
+        "p6"
+      ],
+      "tfidf": [
+        "p7",
+        "p10",
+        "p2",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "plain"
+    ],
+    "ours": 0.5,
+    "tfidf": 0.0,
+    "plain": 0.5
+  },
+  {
+    "id": 10,
+    "employer": 10,
+    "role": "none",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p6",
+        "p7",
+        "p10"
+      ],
+      "plain": [
+        "p7",
+        "p2",
+        "p0",
+        "p3"
+      ],
+      "tfidf": [
+        "p2",
+        "p9",
+        "p10",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 11,
+    "employer": 11,
+    "role": "data-engineering",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "plain": [
+        "p3",
+        "p6",
+        "p5",
+        "p4"
+      ],
+      "tfidf": [
+        "p1",
+        "p11",
+        "p10",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 12,
+    "employer": 12,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p11",
+        "p8",
+        "p5",
+        "p3"
+      ],
+      "plain": [
+        "p5",
+        "p1",
+        "p4",
+        "p10"
+      ],
+      "tfidf": [
+        "p4",
+        "p2",
+        "p3",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 13,
+    "employer": 13,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p8",
+        "p11",
+        "p4"
+      ],
+      "plain": [
+        "p0",
+        "p8",
+        "p11",
+        "p4"
+      ],
+      "tfidf": [
+        "p9",
+        "p4",
+        "p6",
+        "p0"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "plain": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 14,
+    "employer": 14,
+    "role": "ai-programs",
+    "votes": [
+      "ai-programs",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p5",
+        "p7",
+        "p3",
+        "p2"
+      ],
+      "plain": [
+        "p1",
+        "p5",
+        "p7",
+        "p2"
+      ],
+      "tfidf": [
+        "p6",
+        "p8",
+        "p11",
+        "p10"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 15,
+    "employer": 15,
+    "role": "data-engineering",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p9",
+        "p3"
+      ],
+      "plain": [
+        "p0",
+        "p9",
+        "p1",
+        "p6"
+      ],
+      "tfidf": [
+        "p6",
+        "p5",
+        "p8",
+        "p9"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 16,
+    "employer": 16,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": null,
+      "plain": [],
+      "tfidf": [
+        "p5",
+        "p6",
+        "p11",
+        "p7"
+      ]
+    },
+    "choices": [
+      "tfidf",
+      "tfidf"
+    ],
+    "plain": 0.0,
+    "tfidf": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 17,
+    "employer": 17,
+    "role": "ai-engineering",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p2",
+        "p3",
+        "p6",
+        "p11"
+      ],
+      "plain": [
+        "p2",
+        "p3",
+        "p6",
+        "p11"
+      ],
+      "tfidf": [
+        "p9",
+        "p7",
+        "p4",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 18,
+    "employer": 18,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p11",
+        "p4",
+        "p1",
+        "p2"
+      ],
+      "tfidf": [
+        "p2",
+        "p9",
+        "p3",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 19,
+    "employer": 19,
+    "role": "none",
+    "votes": [
+      "none",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p2",
+        "p5",
+        "p8",
+        "p6"
+      ],
+      "plain": [
+        "p11",
+        "p6",
+        "p7",
+        "p2"
+      ],
+      "tfidf": [
+        "p5",
+        "p8",
+        "p0",
+        "p11"
+      ]
+    },
+    "choices": [
+      "ours",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 20,
+    "employer": 20,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p6",
+        "p9",
+        "p0",
+        "p8"
+      ],
+      "plain": [
+        "p6",
+        "p9",
+        "p0",
+        "p8"
+      ],
+      "tfidf": [
+        "p11",
+        "p10",
+        "p4",
+        "p9"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 21,
+    "employer": 21,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p1",
+        "p2",
+        "p4",
+        "p3"
+      ],
+      "tfidf": [
+        "p6",
+        "p3",
+        "p5",
+        "p11"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 22,
+    "employer": 22,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p1",
+        "p10",
+        "p8"
+      ],
+      "plain": [
+        "p4",
+        "p1",
+        "p10",
+        "p8"
+      ],
+      "tfidf": [
+        "p0",
+        "p8",
+        "p6",
+        "p2"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "tfidf": 0.0,
+    "plain": 0.5
+  },
+  {
+    "id": 23,
+    "employer": 23,
+    "role": "data-science",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p1",
+        "p10",
+        "p3",
+        "p6"
+      ],
+      "plain": [
+        "p6",
+        "p1",
+        "p8",
+        "p10"
+      ],
+      "tfidf": [
+        "p0",
+        "p11",
+        "p10",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 24,
+    "employer": 24,
+    "role": null,
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": null,
+      "plain": [
+        "p4",
+        "p8",
+        "p9",
+        "p1"
+      ],
+      "tfidf": [
+        "p0",
+        "p4",
+        "p2",
+        "p3"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 25,
+    "employer": 2,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p2",
+        "p9",
+        "p0",
+        "p3"
+      ],
+      "plain": [
+        "p2",
+        "p9",
+        "p0",
+        "p3"
+      ],
+      "tfidf": [
+        "p5",
+        "p4",
+        "p6",
+        "p3"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "tfidf": 0.0,
+    "plain": 0.5
+  },
+  {
+    "id": 26,
+    "employer": 3,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "plain": [
+        "p0",
+        "p3",
+        "p4",
+        "p11"
+      ],
+      "tfidf": [
+        "p8",
+        "p1",
+        "p5",
+        "p7"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 27,
+    "employer": 5,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p8",
+        "p1",
+        "p10"
+      ],
+      "plain": [
+        "p4",
+        "p8",
+        "p1",
+        "p10"
+      ],
+      "tfidf": [
+        "p4",
+        "p2",
+        "p1",
+        "p3"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 28,
+    "employer": 8,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p1",
+        "p0",
+        "p10",
+        "p5"
+      ],
+      "plain": [
+        "p1",
+        "p0",
+        "p10",
+        "p5"
+      ],
+      "tfidf": [
+        "p4",
+        "p11",
+        "p5",
+        "p10"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "tfidf": 0.0,
+    "plain": 0.5
+  },
+  {
+    "id": 29,
+    "employer": 9,
+    "role": "data-engineering",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p10",
+        "p9",
+        "p1",
+        "p2"
+      ],
+      "plain": [
+        "p10",
+        "p9",
+        "p1",
+        "p2"
+      ],
+      "tfidf": [
+        "p3",
+        "p5",
+        "p2",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 30,
+    "employer": 10,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p0",
+        "p4",
+        "p1",
+        "p10"
+      ],
+      "tfidf": [
+        "p0",
+        "p6",
+        "p1",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 31,
+    "employer": 11,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p8",
+        "p10",
+        "p6",
+        "p3"
+      ],
+      "plain": [
+        "p8",
+        "p10",
+        "p6",
+        "p3"
+      ],
+      "tfidf": [
+        "p9",
+        "p8",
+        "p10",
+        "p1"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 32,
+    "employer": 13,
+    "role": "none",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p9",
+        "p6",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p6",
+        "p2",
+        "p1",
+        "p0"
+      ],
+      "tfidf": [
+        "p0",
+        "p2",
+        "p5",
+        "p3"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 33,
+    "employer": 14,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p10",
+        "p1",
+        "p4",
+        "p0"
+      ],
+      "plain": [
+        "p1",
+        "p5",
+        "p9",
+        "p0"
+      ],
+      "tfidf": [
+        "p1",
+        "p7",
+        "p5",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 34,
+    "employer": 15,
+    "role": "data-analytics",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p10",
+        "p9",
+        "p0"
+      ],
+      "plain": [
+        "p3",
+        "p10",
+        "p9",
+        "p0"
+      ],
+      "tfidf": [
+        "p0",
+        "p5",
+        "p8",
+        "p6"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "plain": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 35,
+    "employer": 16,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p7",
+        "p0",
+        "p3"
+      ],
+      "plain": [
+        "p4",
+        "p8",
+        "p0",
+        "p5"
+      ],
+      "tfidf": [
+        "p3",
+        "p1",
+        "p4",
+        "p10"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 36,
+    "employer": 17,
+    "role": null,
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": null,
+      "plain": [
+        "p1",
+        "p7",
+        "p10",
+        "p4"
+      ],
+      "tfidf": [
+        "p4",
+        "p8",
+        "p7",
+        "p10"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 37,
+    "employer": 18,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p11",
+        "p7",
+        "p4",
+        "p8"
+      ],
+      "plain": [
+        "p11",
+        "p7",
+        "p4",
+        "p8"
+      ],
+      "tfidf": [
+        "p7",
+        "p5",
+        "p8",
+        "p10"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 38,
+    "employer": 19,
+    "role": "ai-research",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "plain": [
+        "p4",
+        "p3",
+        "p0",
+        "p5"
+      ],
+      "tfidf": [
+        "p10",
+        "p8",
+        "p1",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 39,
+    "employer": 20,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p8",
+        "p0",
+        "p4"
+      ],
+      "plain": [
+        "p7",
+        "p8",
+        "p2",
+        "p1"
+      ],
+      "tfidf": [
+        "p8",
+        "p6",
+        "p9",
+        "p7"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 40,
+    "employer": 21,
+    "role": "none",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p1",
+        "p4",
+        "p10"
+      ],
+      "plain": [
+        "p1",
+        "p11",
+        "p10",
+        "p6"
+      ],
+      "tfidf": [
+        "p8",
+        "p1",
+        "p4",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 41,
+    "employer": 23,
+    "role": "data-science",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p6",
+        "p8",
+        "p2",
+        "p10"
+      ],
+      "plain": [
+        "p6",
+        "p8",
+        "p2",
+        "p10"
+      ],
+      "tfidf": [
+        "p4",
+        "p10",
+        "p1",
+        "p9"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "tfidf": 0.0,
+    "plain": 0.5
+  },
+  {
+    "id": 42,
+    "employer": 3,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p4",
+        "p7",
+        "p2"
+      ],
+      "plain": [
+        "p0",
+        "p7",
+        "p4",
+        "p11"
+      ],
+      "tfidf": [
+        "p7",
+        "p5",
+        "p6",
+        "p8"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 43,
+    "employer": 5,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p11",
+        "p8",
+        "p7"
+      ],
+      "plain": [
+        "p3",
+        "p11",
+        "p8",
+        "p7"
+      ],
+      "tfidf": [
+        "p2",
+        "p5",
+        "p7",
+        "p3"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 44,
+    "employer": 9,
+    "role": "data-science",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p7",
+        "p11",
+        "p6"
+      ],
+      "plain": [
+        "p11",
+        "p9",
+        "p7",
+        "p6"
+      ],
+      "tfidf": [
+        "p9",
+        "p4",
+        "p0",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 45,
+    "employer": 10,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p5"
+      ],
+      "plain": [
+        "p2",
+        "p7",
+        "p5",
+        "p0"
+      ],
+      "tfidf": [
+        "p11",
+        "p10",
+        "p3",
+        "p8"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 46,
+    "employer": 11,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p2",
+        "p4",
+        "p0"
+      ],
+      "plain": [
+        "p3",
+        "p2",
+        "p4",
+        "p0"
+      ],
+      "tfidf": [
+        "p3",
+        "p2",
+        "p5",
+        "p8"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 47,
+    "employer": 13,
+    "role": "ai-programs",
+    "votes": [
+      "ai-programs",
+      "ai-programs"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p2",
+        "p6",
+        "p10"
+      ],
+      "plain": [
+        "p3",
+        "p8",
+        "p0",
+        "p11"
+      ],
+      "tfidf": [
+        "p2",
+        "p10",
+        "p6",
+        "p7"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 48,
+    "employer": 14,
+    "role": "data-science",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p9",
+        "p10",
+        "p8",
+        "p4"
+      ],
+      "plain": [
+        "p9",
+        "p10",
+        "p8",
+        "p4"
+      ],
+      "tfidf": [
+        "p8",
+        "p4",
+        "p7",
+        "p2"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 49,
+    "employer": 15,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p11",
+        "p5",
+        "p2"
+      ],
+      "plain": [
+        "p2",
+        "p7",
+        "p0",
+        "p3"
+      ],
+      "tfidf": [
+        "p9",
+        "p2",
+        "p7",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "plain": 0.0,
+    "ours": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 50,
+    "employer": 17,
+    "role": "ai-engineering",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p3",
+        "p8",
+        "p5"
+      ],
+      "plain": [
+        "p7",
+        "p3",
+        "p4",
+        "p1"
+      ],
+      "tfidf": [
+        "p0",
+        "p3",
+        "p6",
+        "p11"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 51,
+    "employer": 18,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p2",
+        "p9",
+        "p3",
+        "p1"
+      ],
+      "plain": [
+        "p2",
+        "p9",
+        "p3",
+        "p1"
+      ],
+      "tfidf": [
+        "p10",
+        "p3",
+        "p6",
+        "p0"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "ours": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 52,
+    "employer": 19,
+    "role": "ai-research",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p6",
+        "p9",
+        "p5"
+      ],
+      "plain": [
+        "p5",
+        "p9",
+        "p6",
+        "p4"
+      ],
+      "tfidf": [
+        "p2",
+        "p7",
+        "p5",
+        "p3"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 1.0,
+    "ours": 0.0
+  },
+  {
+    "id": 53,
+    "employer": 20,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p11",
+        "p10",
+        "p0",
+        "p4"
+      ],
+      "plain": [
+        "p11",
+        "p10",
+        "p0",
+        "p4"
+      ],
+      "tfidf": [
+        "p9",
+        "p8",
+        "p6",
+        "p10"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 54,
+    "employer": 21,
+    "role": "none",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p10",
+        "p1",
+        "p2"
+      ],
+      "plain": [
+        "p0",
+        "p2",
+        "p5",
+        "p1"
+      ],
+      "tfidf": [
+        "p0",
+        "p2",
+        "p6",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 55,
+    "employer": 23,
+    "role": null,
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "orders": {
+      "ours": null,
+      "plain": [
+        "p1",
+        "p0",
+        "p2",
+        "p9"
+      ],
+      "tfidf": [
+        "p1",
+        "p4",
+        "p6",
+        "p0"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 56,
+    "employer": 3,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p8",
+        "p7",
+        "p10",
+        "p3"
+      ],
+      "plain": [
+        "p8",
+        "p7",
+        "p10",
+        "p3"
+      ],
+      "tfidf": [
+        "p7",
+        "p3",
+        "p9",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 57,
+    "employer": 9,
+    "role": "none",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p8",
+        "p6",
+        "p1"
+      ],
+      "plain": [
+        "p7",
+        "p8",
+        "p6",
+        "p1"
+      ],
+      "tfidf": [
+        "p8",
+        "p0",
+        "p4",
+        "p9"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 58,
+    "employer": 11,
+    "role": "data-engineering",
+    "votes": [
+      "data-engineering",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p3",
+        "p2",
+        "p11",
+        "p5"
+      ],
+      "plain": [
+        "p3",
+        "p11",
+        "p2",
+        "p5"
+      ],
+      "tfidf": [
+        "p3",
+        "p0",
+        "p4",
+        "p9"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 1.0,
+    "plain": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 59,
+    "employer": 13,
+    "role": "machine-learning",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p5",
+        "p9",
+        "p3"
+      ],
+      "plain": [
+        "p7",
+        "p5",
+        "p9",
+        "p3"
+      ],
+      "tfidf": [
+        "p1",
+        "p7",
+        "p10",
+        "p2"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "plain": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 60,
+    "employer": 14,
+    "role": "none",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p1",
+        "p6",
+        "p0",
+        "p4"
+      ],
+      "plain": [
+        "p1",
+        "p9",
+        "p0",
+        "p8"
+      ],
+      "tfidf": [
+        "p11",
+        "p1",
+        "p4",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 61,
+    "employer": 17,
+    "role": "ai-engineering",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p11",
+        "p9",
+        "p5",
+        "p7"
+      ],
+      "plain": [
+        "p11",
+        "p9",
+        "p5",
+        "p7"
+      ],
+      "tfidf": [
+        "p8",
+        "p3",
+        "p1",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 62,
+    "employer": 18,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p6",
+        "p4",
+        "p9",
+        "p1"
+      ],
+      "plain": [
+        "p1",
+        "p9",
+        "p6",
+        "p11"
+      ],
+      "tfidf": [
+        "p1",
+        "p6",
+        "p3",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "tfidf": 0.0,
+    "plain": 1.0
+  },
+  {
+    "id": 63,
+    "employer": 19,
+    "role": "ai-research",
+    "votes": [
+      "ai-research",
+      "ai-research"
+    ],
+    "orders": {
+      "ours": [
+        "p9",
+        "p5",
+        "p3",
+        "p2"
+      ],
+      "plain": [
+        "p9",
+        "p5",
+        "p3",
+        "p2"
+      ],
+      "tfidf": [
+        "p3",
+        "p10",
+        "p4",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.5,
+    "plain": 0.5
+  },
+  {
+    "id": 64,
+    "employer": 20,
+    "role": "security",
+    "votes": [
+      "security",
+      "security"
+    ],
+    "orders": {
+      "ours": [
+        "p7",
+        "p1",
+        "p4",
+        "p6"
+      ],
+      "plain": [
+        "p4",
+        "p6",
+        "p7",
+        "p1"
+      ],
+      "tfidf": [
+        "p0",
+        "p6",
+        "p4",
+        "p3"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 65,
+    "employer": 21,
+    "role": "none",
+    "votes": [
+      "none",
+      "data-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p10",
+        "p4",
+        "p0",
+        "p11"
+      ],
+      "plain": [
+        "p10",
+        "p4",
+        "p0",
+        "p11"
+      ],
+      "tfidf": [
+        "p1",
+        "p7",
+        "p9",
+        "p5"
+      ]
+    },
+    "choices": [
+      "ours",
+      "ours"
+    ],
+    "ours": 0.5,
+    "plain": 0.5,
+    "tfidf": 0.0
+  },
+  {
+    "id": 66,
+    "employer": 23,
+    "role": "none",
+    "votes": [
+      "data-analytics",
+      "data-analytics"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p7",
+        "p10",
+        "p2"
+      ],
+      "plain": [
+        "p0",
+        "p7",
+        "p10",
+        "p2"
+      ],
+      "tfidf": [
+        "p3",
+        "p8",
+        "p1",
+        "p7"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 67,
+    "employer": 9,
+    "role": "none",
+    "votes": [
+      "none",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p10",
+        "p7",
+        "p0"
+      ],
+      "plain": [
+        "p4",
+        "p10",
+        "p7",
+        "p0"
+      ],
+      "tfidf": [
+        "p11",
+        "p0",
+        "p2",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 68,
+    "employer": 11,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p6",
+        "p11",
+        "p2"
+      ],
+      "plain": [
+        "p0",
+        "p6",
+        "p11",
+        "p2"
+      ],
+      "tfidf": [
+        "p9",
+        "p7",
+        "p6",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "plain": 0.5,
+    "ours": 0.5
+  },
+  {
+    "id": 69,
+    "employer": 13,
+    "role": "ai-engineering",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p6",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "plain": [
+        "p2",
+        "p4",
+        "p7",
+        "p9"
+      ],
+      "tfidf": [
+        "p10",
+        "p2",
+        "p9",
+        "p6"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "tfidf": 0.0,
+    "ours": 0.0
+  },
+  {
+    "id": 70,
+    "employer": 14,
+    "role": "none",
+    "votes": [
+      "none",
+      "none"
+    ],
+    "orders": {
+      "ours": [
+        "p5",
+        "p4",
+        "p3",
+        "p7"
+      ],
+      "plain": [
+        "p4",
+        "p1",
+        "p7",
+        "p5"
+      ],
+      "tfidf": [
+        "p3",
+        "p7",
+        "p4",
+        "p5"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 1.0,
+    "ours": 0.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 71,
+    "employer": 18,
+    "role": "machine-learning",
+    "votes": [
+      "machine-learning",
+      "machine-learning"
+    ],
+    "orders": {
+      "ours": [
+        "p0",
+        "p1",
+        "p2",
+        "p5"
+      ],
+      "plain": [
+        "p0",
+        "p2",
+        "p5",
+        "p8"
+      ],
+      "tfidf": [
+        "p7",
+        "p6",
+        "p9",
+        "p0"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "ours": 0.0,
+    "plain": 1.0,
+    "tfidf": 0.0
+  },
+  {
+    "id": 72,
+    "employer": 19,
+    "role": "ai-engineering",
+    "votes": [
+      "ai-engineering",
+      "ai-engineering"
+    ],
+    "orders": {
+      "ours": [
+        "p10",
+        "p6",
+        "p0",
+        "p11"
+      ],
+      "plain": [
+        "p10",
+        "p6",
+        "p0",
+        "p11"
+      ],
+      "tfidf": [
+        "p8",
+        "p1",
+        "p11",
+        "p2"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "plain": 0.5,
+    "tfidf": 0.0,
+    "ours": 0.5
+  },
+  {
+    "id": 73,
+    "employer": 21,
+    "role": "none",
+    "votes": [
+      "data-science",
+      "data-science"
+    ],
+    "orders": {
+      "ours": [
+        "p4",
+        "p6",
+        "p8",
+        "p1"
+      ],
+      "plain": [
+        "p4",
+        "p8",
+        "p1",
+        "p7"
+      ],
+      "tfidf": [
+        "p0",
+        "p11",
+        "p6",
+        "p4"
+      ]
+    },
+    "choices": [
+      "plain",
+      "plain"
+    ],
+    "tfidf": 0.0,
+    "ours": 0.0,
+    "plain": 1.0
+  }
+]

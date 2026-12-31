@@ -1,0 +1,9 @@
+Applied AI Engineer Intern
+Required
+Build a retrieval agent with citations.
+Test answer quality using a fixed test set.
+Use Python.
+Preferred
+Deploy the service and monitor latency.
+Location: Hybrid
+Work authorization required.

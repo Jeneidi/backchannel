@@ -1,0 +1,9 @@
+{
+  "default": "gpt-6-luna",
+  "alternative": "claude-haiku-5-5",
+  "review": "claude-opus-5-6",
+  "reader": "gpt-6.3-astra",
+  "shares": "gpt-6.1-terra",
+  "picker": "gpt-6.1-terra",
+  "reads": 1
+}
